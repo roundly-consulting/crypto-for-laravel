@@ -876,7 +876,10 @@ final class ContractFixtures
             '{"kty":"RSA",}', '{"kty":"RSA"} x', "\t{ \"kty\" : [ true , false , null , { } ] }\r\n", '{"kty":"\x"}', '{"kty":01}', '{"kty":1.}', '{"kty":.5}', '{"kty":1e}',
             '{"kty":tru}', '{"kty":"RSA"', '{"kty"}', '{"kty":"a\u12"}', '{"a":[[[1]]]}',
         ] as $json) {
-            $jwkReject[] = ['json' => $json, 'error' => self::error(static fn (): mixed => Jwk::fromJson($json)->publicKey())];
+            // PHP 8.6 appends " near location L:C" to json_last_error_msg(); the contract pins the
+            // part every supported PHP version shares.
+            $error = self::error(static fn (): mixed => Jwk::fromJson($json)->publicKey());
+            $jwkReject[] = ['json' => $json, 'error' => (string) preg_replace('/ near location \d+:\d+\.$/', '.', $error)];
         }
 
         $jwkErrors = [];
