@@ -1,0 +1,274 @@
+{
+    "rsa": {
+        "private": "-----BEGIN PRIVATE KEY-----\nMIIEvQIBADANBgkqhkiG9w0BAQEFAASCBKcwggSjAgEAAoIBAQDCYjNMLboNVdVA\n5j4tiWUoP5mBvn4b2y5/xpTVpPW0LZdd3AR6DZaWmPoCT27fxAzpacfSvi4K7vMs\nLN84MAy8LBXjLYGYvl/eOIW6i8hFk6DOAVZUtb2rI0vTl4I/qgE3aOZy2XRPbkm9\nYysCRnMvpAW35yDjuYfrgzKUvOtpf3EY0NOK18+L6856NJ8V0vTMFVDxWa64Ioxg\ntE2upfYM1nOdVSXcSfnHt5soqn5eKpWDP1Bzl63EYn7lsnySyRf0ugyK+ZzDC56n\nvXEd/5va4xsqXyca+kjn6jQw6ySzJPaIzPhlqARwPrEmzbZbtwvEtWo531mlxNZ5\nfYjNC8TbAgMBAAECggEACKO2YEw8qOC9QIwF4ck/B+nCaAwFl+BchzerdXlw+uf3\nLSfybP2onptAVWpJZRmrcekOhWqIKlqSJU797DCP3ayJ8Sscck5X0s0pUxq+X9VJ\nauPlUzuGqWdsCdoB4yl/sgJFZ9UMFdxdhlTfhv4xmsGhXW9Lkhjfa9N3eTk9BKxz\nsdm+1KRL8F98EHFyvGHrQ1U6noo2G5ydegW+JI7ozjg1FkDiplNjR4rEubWiH87X\nU0g/TNNdRoYS9s9vaaVd7uKxFURCnQHS1IDWn3jNHCvPwJ1K4lCnUrpMM2KHXrxc\nb1i/Km8VuGhKUMQiPNQGHdmHZ4WvoT4AkajL8U0q9QKBgQDsexc9rXgjHR2oLbn/\nmzVqAj22raY8TbCrZjc8KNcI+Pm1hmVcnjci2FqO6y4wEEpTUJSL541QnP8ilhQH\nM2voKyqGWRW7QwzbmSFPudVMBNdoJbb9dFR+WYTKAtJlVIF51wyzS340F22/ZsN2\nessPTIKHzXwyZgJivs9kjGoQDwKBgQDSbZUy7bliZwiz1RVgSdqU29DW6X/55PgL\njC+RIypPqSbZJccAG/wcj/F+oICrv3GRY0qculPqlqMM5pLaOvRJYlsStxE59seo\nD8vTygSspau7xPqWDNAYvfnvcc7bLWMQy3xnzTnAdGlomP5PrBurcumqvhW9qMIa\nO0GIoBiydQKBgQDlrOs2oRs0Z1vdcoPaiEEJc6HCocb5fK8g2Qa+bB/lfALy1dPu\nb0+3jQ/vDOVwEvJNFs8fTkYGzGRTkBVlpQChngMQNsePd6CuS3x59U//JBid8ztV\n0L0bdhAtLy5u8fNKhZ21KZYqO7MAmWsv0DUV58ZC5UVBoaehhhbhXirI6wKBgCN3\ngNwyoTpqr1bQJWgzSnooioyOkpll9EDOAf5udOU0V23mJiJolRejU0rKdqV8AQJG\nP/8mkJpLhXPZMQtDQIVV5I/E90xTwdcbwnkR5bPLwKRHUQ0VX8Wrz4KCJiFfBwF/\nqpo8Ru2fMV0F3GdFVOyS07uJilSLKxwMvMDwavk5AoGASLaA9alBNeB79QLHT5nM\nUFDeWwYOZBA3BLAsEfbgUzEFgTtTkRZMgOZs//UjGLB98hnCFR4PjZT0Bm4UIbLI\nXxsM3C+kS8O5LCYOFLoGeqsh6n26BdF56kbLQGW5h+Vg6L5QQ5bB5cbw8HoKzB+e\nG77BDAn3kT6/zy8y7ex5RIc=\n-----END PRIVATE KEY-----\n",
+        "privatePkcs1": "-----BEGIN RSA PRIVATE KEY-----\nMIIEowIBAAKCAQEAwmIzTC26DVXVQOY+LYllKD+Zgb5+G9suf8aU1aT1tC2XXdwE\neg2Wlpj6Ak9u38QM6WnH0r4uCu7zLCzfODAMvCwV4y2BmL5f3jiFuovIRZOgzgFW\nVLW9qyNL05eCP6oBN2jmctl0T25JvWMrAkZzL6QFt+cg47mH64MylLzraX9xGNDT\nitfPi+vOejSfFdL0zBVQ8VmuuCKMYLRNrqX2DNZznVUl3En5x7ebKKp+XiqVgz9Q\nc5etxGJ+5bJ8kskX9LoMivmcwwuep71xHf+b2uMbKl8nGvpI5+o0MOsksyT2iMz4\nZagEcD6xJs22W7cLxLVqOd9ZpcTWeX2IzQvE2wIDAQABAoIBAAijtmBMPKjgvUCM\nBeHJPwfpwmgMBZfgXIc3q3V5cPrn9y0n8mz9qJ6bQFVqSWUZq3HpDoVqiCpakiVO\n/ewwj92sifErHHJOV9LNKVMavl/VSWrj5VM7hqlnbAnaAeMpf7ICRWfVDBXcXYZU\n34b+MZrBoV1vS5IY32vTd3k5PQSsc7HZvtSkS/BffBBxcrxh60NVOp6KNhucnXoF\nviSO6M44NRZA4qZTY0eKxLm1oh/O11NIP0zTXUaGEvbPb2mlXe7isRVEQp0B0tSA\n1p94zRwrz8CdSuJQp1K6TDNih168XG9YvypvFbhoSlDEIjzUBh3Zh2eFr6E+AJGo\ny/FNKvUCgYEA7HsXPa14Ix0dqC25/5s1agI9tq2mPE2wq2Y3PCjXCPj5tYZlXJ43\nIthajusuMBBKU1CUi+eNUJz/IpYUBzNr6CsqhlkVu0MM25khT7nVTATXaCW2/XRU\nflmEygLSZVSBedcMs0t+NBdtv2bDdnrLD0yCh818MmYCYr7PZIxqEA8CgYEA0m2V\nMu25YmcIs9UVYEnalNvQ1ul/+eT4C4wvkSMqT6km2SXHABv8HI/xfqCAq79xkWNK\nnLpT6pajDOaS2jr0SWJbErcROfbHqA/L08oErKWru8T6lgzQGL3573HO2y1jEMt8\nZ805wHRpaJj+T6wbq3Lpqr4VvajCGjtBiKAYsnUCgYEA5azrNqEbNGdb3XKD2ohB\nCXOhwqHG+XyvINkGvmwf5XwC8tXT7m9Pt40P7wzlcBLyTRbPH05GBsxkU5AVZaUA\noZ4DEDbHj3egrkt8efVP/yQYnfM7VdC9G3YQLS8ubvHzSoWdtSmWKjuzAJlrL9A1\nFefGQuVFQaGnoYYW4V4qyOsCgYAjd4DcMqE6aq9W0CVoM0p6KIqMjpKZZfRAzgH+\nbnTlNFdt5iYiaJUXo1NKynalfAECRj//JpCaS4Vz2TELQ0CFVeSPxPdMU8HXG8J5\nEeWzy8CkR1ENFV/Fq8+CgiYhXwcBf6qaPEbtnzFdBdxnRVTsktO7iYpUiyscDLzA\n8Gr5OQKBgEi2gPWpQTXge/UCx0+ZzFBQ3lsGDmQQNwSwLBH24FMxBYE7U5EWTIDm\nbP/1IxiwffIZwhUeD42U9AZuFCGyyF8bDNwvpEvDuSwmDhS6BnqrIep9ugXReepG\ny0BluYflYOi+UEOWweXG8PB6Cswfnhu+wQwJ95E+v88vMu3seUSH\n-----END RSA PRIVATE KEY-----\n",
+        "public": "-----BEGIN PUBLIC KEY-----\nMIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAwmIzTC26DVXVQOY+LYll\nKD+Zgb5+G9suf8aU1aT1tC2XXdwEeg2Wlpj6Ak9u38QM6WnH0r4uCu7zLCzfODAM\nvCwV4y2BmL5f3jiFuovIRZOgzgFWVLW9qyNL05eCP6oBN2jmctl0T25JvWMrAkZz\nL6QFt+cg47mH64MylLzraX9xGNDTitfPi+vOejSfFdL0zBVQ8VmuuCKMYLRNrqX2\nDNZznVUl3En5x7ebKKp+XiqVgz9Qc5etxGJ+5bJ8kskX9LoMivmcwwuep71xHf+b\n2uMbKl8nGvpI5+o0MOsksyT2iMz4ZagEcD6xJs22W7cLxLVqOd9ZpcTWeX2IzQvE\n2wIDAQAB\n-----END PUBLIC KEY-----\n",
+        "publicPkcs1": "-----BEGIN RSA PUBLIC KEY-----\nMIIBCgKCAQEAwmIzTC26DVXVQOY+LYllKD+Zgb5+G9suf8aU1aT1tC2XXdwEeg2W\nlpj6Ak9u38QM6WnH0r4uCu7zLCzfODAMvCwV4y2BmL5f3jiFuovIRZOgzgFWVLW9\nqyNL05eCP6oBN2jmctl0T25JvWMrAkZzL6QFt+cg47mH64MylLzraX9xGNDTitfP\ni+vOejSfFdL0zBVQ8VmuuCKMYLRNrqX2DNZznVUl3En5x7ebKKp+XiqVgz9Qc5et\nxGJ+5bJ8kskX9LoMivmcwwuep71xHf+b2uMbKl8nGvpI5+o0MOsksyT2iMz4ZagE\ncD6xJs22W7cLxLVqOd9ZpcTWeX2IzQvE2wIDAQAB\n-----END RSA PUBLIC KEY-----\n",
+        "modulus": "wmIzTC26DVXVQOY-LYllKD-Zgb5-G9suf8aU1aT1tC2XXdwEeg2Wlpj6Ak9u38QM6WnH0r4uCu7zLCzfODAMvCwV4y2BmL5f3jiFuovIRZOgzgFWVLW9qyNL05eCP6oBN2jmctl0T25JvWMrAkZzL6QFt-cg47mH64MylLzraX9xGNDTitfPi-vOejSfFdL0zBVQ8VmuuCKMYLRNrqX2DNZznVUl3En5x7ebKKp-XiqVgz9Qc5etxGJ-5bJ8kskX9LoMivmcwwuep71xHf-b2uMbKl8nGvpI5-o0MOsksyT2iMz4ZagEcD6xJs22W7cLxLVqOd9ZpcTWeX2IzQvE2w",
+        "exponent": "AQAB",
+        "jwk": {
+            "e": "AQAB",
+            "kty": "RSA",
+            "n": "wmIzTC26DVXVQOY-LYllKD-Zgb5-G9suf8aU1aT1tC2XXdwEeg2Wlpj6Ak9u38QM6WnH0r4uCu7zLCzfODAMvCwV4y2BmL5f3jiFuovIRZOgzgFWVLW9qyNL05eCP6oBN2jmctl0T25JvWMrAkZzL6QFt-cg47mH64MylLzraX9xGNDTitfPi-vOejSfFdL0zBVQ8VmuuCKMYLRNrqX2DNZznVUl3En5x7ebKKp-XiqVgz9Qc5etxGJ-5bJ8kskX9LoMivmcwwuep71xHf-b2uMbKl8nGvpI5-o0MOsksyT2iMz4ZagEcD6xJs22W7cLxLVqOd9ZpcTWeX2IzQvE2w"
+        },
+        "thumbprint": "VvkJfUlYHV8N7Je_hNvMvUNrpiOcKYkpa_xGsXx6s3s",
+        "thumbprintSha1": "gMswcs3aQHZdp4EPKSsiKpmuO-M",
+        "thumbprintSha384": "HZlxQRGhk1PiQHJ6uKOC5SbvvMP23hDhKjtRepV23a_NmKxWx-TYzWAVRfHyDbEB",
+        "thumbprintSha512": "NZOQxU4GdB4uoPSAztLAuKTRSoxJZaKci-j_y6gVC6OyRa-DoSUzJEQ7yytN6R8xM6YxfcBcW0j6Hi1CL7OGCw"
+    },
+    "ec": {
+        "P-256": {
+            "private": "-----BEGIN PRIVATE KEY-----\nMIGHAgEAMBMGByqGSM49AgEGCCqGSM49AwEHBG0wawIBAQQgHDpWNO+MWMCnsE3d\n67bE6ysZROJyn7Q6Mq2o4+TBBC+hRANCAASQ2Lj+1JLt5LfuilntVUnvfLodLnAA\n4igLBbio3G9quVfdZCyfGyNEcpfqAWM/p0xercy38hnpFza30jva/DBs\n-----END PRIVATE KEY-----\n",
+            "public": "-----BEGIN PUBLIC KEY-----\nMFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEkNi4/tSS7eS37opZ7VVJ73y6HS5w\nAOIoCwW4qNxvarlX3WQsnxsjRHKX6gFjP6dMXq3Mt/IZ6Rc2t9I72vwwbA==\n-----END PUBLIC KEY-----\n",
+            "x": "kNi4_tSS7eS37opZ7VVJ73y6HS5wAOIoCwW4qNxvark",
+            "y": "V91kLJ8bI0Ryl-oBYz-nTF6tzLfyGekXNrfSO9r8MGw",
+            "jwk": {
+                "crv": "P-256",
+                "kty": "EC",
+                "x": "kNi4_tSS7eS37opZ7VVJ73y6HS5wAOIoCwW4qNxvark",
+                "y": "V91kLJ8bI0Ryl-oBYz-nTF6tzLfyGekXNrfSO9r8MGw"
+            },
+            "thumbprint": "QhS9TqyKNLbCKqktqoFR-Xc0pzs3y7K79CdNgazchbQ"
+        },
+        "P-384": {
+            "private": "-----BEGIN PRIVATE KEY-----\nMIG2AgEAMBAGByqGSM49AgEGBSuBBAAiBIGeMIGbAgEBBDA2PSAPlvEl1UxuABJ1\nzoCG2D146cXQBmyR1o2GZLbiVKIcb+D3w/vVF12SthyHM0GhZANiAASNtV7TBFHC\nmJSNxPsvt7fovb2O57LyVC7x7z4seU8eVbxhRWmgEUNhgddPg2cs3XcBeOgMzuoY\n6fHOHa91IsgtMRsyz89DHRpCC6CP++rPmA8zlceYOn0SxTkD75alVTk=\n-----END PRIVATE KEY-----\n",
+            "public": "-----BEGIN PUBLIC KEY-----\nMHYwEAYHKoZIzj0CAQYFK4EEACIDYgAEjbVe0wRRwpiUjcT7L7e36L29juey8lQu\n8e8+LHlPHlW8YUVpoBFDYYHXT4NnLN13AXjoDM7qGOnxzh2vdSLILTEbMs/PQx0a\nQgugj/vqz5gPM5XHmDp9EsU5A++WpVU5\n-----END PUBLIC KEY-----\n",
+            "x": "jbVe0wRRwpiUjcT7L7e36L29juey8lQu8e8-LHlPHlW8YUVpoBFDYYHXT4NnLN13",
+            "y": "AXjoDM7qGOnxzh2vdSLILTEbMs_PQx0aQgugj_vqz5gPM5XHmDp9EsU5A--WpVU5",
+            "jwk": {
+                "crv": "P-384",
+                "kty": "EC",
+                "x": "jbVe0wRRwpiUjcT7L7e36L29juey8lQu8e8-LHlPHlW8YUVpoBFDYYHXT4NnLN13",
+                "y": "AXjoDM7qGOnxzh2vdSLILTEbMs_PQx0aQgugj_vqz5gPM5XHmDp9EsU5A--WpVU5"
+            },
+            "thumbprint": "nZJ1y4DPHYFzPR6hAgnxayLDsOJcSAtfIO9hG2GxPa8"
+        },
+        "P-521": {
+            "private": "-----BEGIN PRIVATE KEY-----\nMIHuAgEAMBAGByqGSM49AgEGBSuBBAAjBIHWMIHTAgEBBEIBUUibJ+UefgD8pggA\n5klAMRzKCi+ieqgElqx8ouJCoWzL9gxiuIlLFmaool4NKnhu/2QgmkeMmwzrOCZr\n0LRuSL2hgYkDgYYABAASzXKr4iOksLNr4WHeUKHHIoFUgQ0jv/QzLj9H/fh/wVmD\nU4HI0HXrvr8oLK5Ad3jXh1lkRlqZqd0JxMdwlKx7KgGQGf5LOXsf/jfGbWe9RlaI\nvVUBCzvOflacLu8UQ3bmy+5vungSzPgZXJrh4b/HTPKszMdUb3bDOmVV8eLDriHQ\nZQ==\n-----END PRIVATE KEY-----\n",
+            "public": "-----BEGIN PUBLIC KEY-----\nMIGbMBAGByqGSM49AgEGBSuBBAAjA4GGAAQAEs1yq+IjpLCza+Fh3lChxyKBVIEN\nI7/0My4/R/34f8FZg1OByNB1676/KCyuQHd414dZZEZamandCcTHcJSseyoBkBn+\nSzl7H/43xm1nvUZWiL1VAQs7zn5WnC7vFEN25svub7p4Esz4GVya4eG/x0zyrMzH\nVG92wzplVfHiw64h0GU=\n-----END PUBLIC KEY-----\n",
+            "x": "ABLNcqviI6Sws2vhYd5QoccigVSBDSO_9DMuP0f9-H_BWYNTgcjQdeu-vygsrkB3eNeHWWRGWpmp3QnEx3CUrHsq",
+            "y": "AZAZ_ks5ex_-N8ZtZ71GVoi9VQELO85-Vpwu7xRDdubL7m-6eBLM-BlcmuHhv8dM8qzMx1RvdsM6ZVXx4sOuIdBl",
+            "jwk": {
+                "crv": "P-521",
+                "kty": "EC",
+                "x": "ABLNcqviI6Sws2vhYd5QoccigVSBDSO_9DMuP0f9-H_BWYNTgcjQdeu-vygsrkB3eNeHWWRGWpmp3QnEx3CUrHsq",
+                "y": "AZAZ_ks5ex_-N8ZtZ71GVoi9VQELO85-Vpwu7xRDdubL7m-6eBLM-BlcmuHhv8dM8qzMx1RvdsM6ZVXx4sOuIdBl"
+            },
+            "thumbprint": "4Y4JZkjAuigTiojlz41xNI01GdKZi6edprnl_xFiTPA"
+        }
+    },
+    "ecSec1": {
+        "private": "-----BEGIN EC PRIVATE KEY-----\nMHcCAQEEIF/KX/M8EOBC3dNk43NhRXgThBKsgPdwZ2yQBa3r3CnZoAoGCCqGSM49\nAwEHoUQDQgAE/MXlF/1stpm2iOYUxAEzYxFhUktovApwxFOKEIkUYFK49fzom0oC\nMK03KjgsyI7JmCylUsnRNie7mzayUBbk2A==\n-----END EC PRIVATE KEY-----\n",
+        "public": "-----BEGIN PUBLIC KEY-----\nMFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAE/MXlF/1stpm2iOYUxAEzYxFhUkto\nvApwxFOKEIkUYFK49fzom0oCMK03KjgsyI7JmCylUsnRNie7mzayUBbk2A==\n-----END PUBLIC KEY-----\n",
+        "jwk": {
+            "crv": "P-256",
+            "kty": "EC",
+            "x": "_MXlF_1stpm2iOYUxAEzYxFhUktovApwxFOKEIkUYFI",
+            "y": "uPX86JtKAjCtNyo4LMiOyZgspVLJ0TYnu5s2slAW5Ng"
+        }
+    },
+    "ed25519": {
+        "secret": "2be1054274ab44788f9f22c4bb566983bfccf49dff4b45b1bac1ac9e0108658e3f24a52afc00bfc02e43e506349c9e21c5ea7c1a5fc6994eef8730ddae21747c",
+        "public": "3f24a52afc00bfc02e43e506349c9e21c5ea7c1a5fc6994eef8730ddae21747c",
+        "publicPem": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEAPySlKvwAv8AuQ+UGNJyeIcXqfBpfxplO74cw3a4hdHw=\n-----END PUBLIC KEY-----\n",
+        "jwk": {
+            "crv": "Ed25519",
+            "kty": "OKP",
+            "x": "PySlKvwAv8AuQ-UGNJyeIcXqfBpfxplO74cw3a4hdHw"
+        },
+        "thumbprint": "tOf6XJviiN0ZTp_O0tu23XhkNy6IJn8el8uXoZVK3Xk"
+    },
+    "fixtures": {
+        "acme-account-rsa": {
+            "private": "-----BEGIN PRIVATE KEY-----\nMIIEvQIBADANBgkqhkiG9w0BAQEFAASCBKcwggSjAgEAAoIBAQCuqjcP5h3Ei0lO\nvgJp2M5qsEaDBSywtUXH/6ZvItZGZQzidaltZuwrYEaQu15QyKOxeoGnZVFg7o2K\nJr6gJUhjoCRO6m7Lwg89WvBtwSzpkz1x4752M11mYkdMcsSh4NB4rTk5SoOp9Ogn\nVw1yE2lSTaLaYkQ/vpxi/xdhrtfAS7MglGweerdVXlAL0lafFd095jplb6EX4wBZ\nnOFZF3a8cONveK3fmr/JzMy5GmCkq6v4jNfwSPvpcQHJtbNmkp6iVlCN8hX086qj\n1RHIZnOHne+6bwLpppmcA+94kkHeO44YgWjIYuDWbOiSf1VOiXZ3d+UsVkVMXxT6\nO5NSMRZjAgMBAAECggEAA6DZK5H6x+yiZWnApq6jr+DhJhmc0XLo8/wIjg7dAQta\nVpEqwT4KskzGsONjh/p5anECca+PuDUpNYrgGapZZzbNakioBcDBpkmiuVtY8bIA\nUo+J+YfQBq9ywbcxauQ+3TLj/5+scOku5Wcc8Jcco5WlrpmtLatpywvd6+AnVTRB\nXkd4ixZNnYaPWELolok8E5uFFJopescvMjY4UdhJtckqYpON1Gu+P0UI5il4etpr\nMCrfxagyK9mBGOYJSeUIq+WDakgvboYbvoDAfOj9TmKQOrJ+P4QerlYNXdVUasj+\nNwpnuebje6vMBBIqCFPCuunZktM72LRClM+Izb0fyQKBgQDeTExbdlvB8U9cA/K+\n/f6yZCXHPmOwQ3txbmVK9wISLTQl7sYe06SU19eNuJMw4k49zF/8YdBHh8W9tzYf\nYX9Mn/ddB7B7YnTdJaH9YndleTvkhTmWRV0YPemTlQ9OXCxlpj2I/54tLHRBuR0v\n82+unxhoqI+DKMtRExnRUeXOpQKBgQDJJTURkTVt2E951lVMENIUFvDysnPplSKg\nhS7DKZgqXZR8aeF0iZ283PUGvZdGae3gUQUKsVcnFBGbsvxT1dqdA21CUJbNjHOe\nyAGznsh3NsLh8KnLfP4QRM4bhlZp1wO5m7Sq9kWNAplfmy7UJGthRferxjqdvurP\n/9s9Th6KZwKBgQDOZmVXXtPfhWC7/OZ8s3Syyg3Rq3oABQguz+O48RO5MMOEnOjT\nYosjsCzx53izIMyo0IQm3+L1J3lQpzXXeT0rNjQE6sjQJyB+3RxFGhHl4+TaT2Ci\nyBCiG4ouf25QwYBveSUVeNGy+92N0ITrKsp9hjaxpiBqFYyB4IxOMA6CCQKBgDBm\nraBuiqbF+EnfE2NcYNDIvG4KFu5MHqr1oU0BA0aegg52A/Rg8P3zRVq74FznPIBP\nvqDWD5ytrZcDuMgLm7FQk8fzUHZhp6i7g/1O5foZyUdI+/KlPxV3GQlyh/Sr8o+F\nMjI5VH8b8wAYfWo64UPk7DX/Wzd+K06lyIG1/I9dAoGAA0yzuaCt0yXfF/l6d5Il\naSOr+bOvL7Top+7+6f6krRq8sjarm4GyMbl8b/397HSygQh+8uU3TtMVGE54wHCD\n95xyKE2X8GxRllqz3EY9/yWyc5rI0GP+g43SGgQ3kPtv/UC8631Q+NCLI/yVyDpp\nd/8ayRGkpdureLNhm6QTbf8=\n-----END PRIVATE KEY-----\n",
+            "public": "-----BEGIN PUBLIC KEY-----\nMIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEArqo3D+YdxItJTr4CadjO\narBGgwUssLVFx/+mbyLWRmUM4nWpbWbsK2BGkLteUMijsXqBp2VRYO6Niia+oCVI\nY6AkTupuy8IPPVrwbcEs6ZM9ceO+djNdZmJHTHLEoeDQeK05OUqDqfToJ1cNchNp\nUk2i2mJEP76cYv8XYa7XwEuzIJRsHnq3VV5QC9JWnxXdPeY6ZW+hF+MAWZzhWRd2\nvHDjb3it35q/yczMuRpgpKur+IzX8Ej76XEBybWzZpKeolZQjfIV9POqo9URyGZz\nh53vum8C6aaZnAPveJJB3juOGIFoyGLg1mzokn9VTol2d3flLFZFTF8U+juTUjEW\nYwIDAQAB\n-----END PUBLIC KEY-----\n",
+            "jwk": {
+                "e": "AQAB",
+                "kty": "RSA",
+                "n": "rqo3D-YdxItJTr4CadjOarBGgwUssLVFx_-mbyLWRmUM4nWpbWbsK2BGkLteUMijsXqBp2VRYO6Niia-oCVIY6AkTupuy8IPPVrwbcEs6ZM9ceO-djNdZmJHTHLEoeDQeK05OUqDqfToJ1cNchNpUk2i2mJEP76cYv8XYa7XwEuzIJRsHnq3VV5QC9JWnxXdPeY6ZW-hF-MAWZzhWRd2vHDjb3it35q_yczMuRpgpKur-IzX8Ej76XEBybWzZpKeolZQjfIV9POqo9URyGZzh53vum8C6aaZnAPveJJB3juOGIFoyGLg1mzokn9VTol2d3flLFZFTF8U-juTUjEWYw"
+            },
+            "thumbprint": "OhZMC3VkAWpZpXknzUYp3bgjYiZmMfM5j8MQ3C7nbtg"
+        },
+        "acme-account-ec": {
+            "private": "-----BEGIN PRIVATE KEY-----\nMIGHAgEAMBMGByqGSM49AgEGCCqGSM49AwEHBG0wawIBAQQg8c7SqD4LZRZMCQBg\nxjr4WOGRrHFRa5OnhjjxFEjzUZShRANCAASCGCBUxQ/Ce+iSvBUPjDFjapuXfRsz\nGPzddnQqSzs3sl5wxM0bgI2hZ98lPpFUVd05/QHrbiH/s5edk+E8p1a0\n-----END PRIVATE KEY-----\n",
+            "public": "-----BEGIN PUBLIC KEY-----\nMFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEghggVMUPwnvokrwVD4wxY2qbl30b\nMxj83XZ0Kks7N7JecMTNG4CNoWffJT6RVFXdOf0B624h/7OXnZPhPKdWtA==\n-----END PUBLIC KEY-----\n",
+            "jwk": {
+                "crv": "P-256",
+                "kty": "EC",
+                "x": "ghggVMUPwnvokrwVD4wxY2qbl30bMxj83XZ0Kks7N7I",
+                "y": "XnDEzRuAjaFn3yU-kVRV3Tn9AetuIf-zl52T4TynVrQ"
+            },
+            "thumbprint": "DpAbuSaUplaRVIlOVIuqaTx0TmbkHsJ0Ww75jvLVhnQ"
+        },
+        "rsa-private": {
+            "private": "-----BEGIN PRIVATE KEY-----\nMIIEvgIBADANBgkqhkiG9w0BAQEFAASCBKgwggSkAgEAAoIBAQDO1vJc0lxMzIZO\ntrOvkHyENCW570M3KmA9U3y4NniPQgEmypGCNu6uRPJZa83boWfLgrrFO56/412+\nqzg2jmV2QiQMUOgIHLSxFb8UIhugK4ijbU0f9WT+LenVLAl/D56GLndxByhoWeei\nuPWbkGpwlAmM4rZvFv25+9RuRAd/gjA2hugJJ1nXfBPlIZu+mXoaLyffo3SjMLn3\nYsUprEvO5IAvKqvRGRmir4whOmKNwXZaostMoviiKK2O4YIsyGn7+yMgoXfOm3zA\nuH6TFHKQLwTTNwku1Rz4KypP8buPnn+YnLF2vxVoB1wnJkPy9cXe8ccyIVqwGWQS\nljoXazkxAgMBAAECggEAFMG30S5QEmns6X3Gsu3gPQEhrxLObz0KquTTrYXT2+Z/\nCJZH+2YJVkY3ftdFcY61RJRCK3RT9kQ6Hl3+1mS8VF2HUhAVdOjyjhnVUs8ocA6m\nV+YqWPRuld5kKp8QdeaKnUMQ+/AAs1YgW3FNvnaD4/fLLI78yVGolS8rLoSXrwki\nYMXMwvriLg+JCebUmbYa/a86PG7q6aVWyFh9zRpxe082qjfaB/DRKfsN09n5HNFJ\ncwR/RitCM02tXyCOTBh+PTrImAOaB804AhL+fzOTYhLfBecqEjrCSBkyigA1QSD6\nrg0XIzxtulZOSOEhB1Ab2L/Zki9v4WOEJZ5oQm7n9QKBgQD/Gz2NAM8Se2Q2ExVV\nNRhSFAAsy7Hrgk9mqA0CSKGbRSLm6nztFCcDVPi+TLJj+Tee/i5UduHJ6+Nr+S3N\n+svZy+Yh5xtiDoJFGr5f0FGO+oHPyKMa85qc1Y2QwGC9d/iDq4rrCxMfIQTBbiT/\nD7I6qrD52+tn1ckwRG8NZs+enQKBgQDPkGymRgGRLGbXaPmZ5zLey4Fb4My/b6KX\nQYt90orbSZIwZbI4srvXT7NT5D7HJkISl9jKsULbQR7rAPPxXCkFoqWtKhAcfPjt\nQFMFqAHbTC0hZJqlaqLULgp6OmsFYLEYSp16suHnW9ftmLXWBZmexPp2PZ6bDfOK\nPiNdWjKWpQKBgQDz5Fc0N1HBmbZ0/Emo7NoTnouMSDIRtsOyoXfOdyIKEE8N9aD6\nCApEZThqt2jVq65Bk0E3/3BeW+dRkyj3hI7f6tBaGVlUpgplhuv7Lm7LAzSYMnm9\niqiGyKRPf5z9h3VQbPCjRjNBz498XpGASMFc1VPdjSPCYeG3A7YoWeKlAQKBgGs6\nwHaR2gNmveZw6+nPYB9rYPPXSc9oW8Xqbabd2zB4bJamIxFZfOM54Hnpg2kc4at7\nWNs2AkUE+nULs/qv0t1/bjnsbhBZm7vtrDZS2kqxqusCb0YftekJtA37GgjYMAVN\nntehjEUa1I2BhAcCM5+rQX1OTh7qcTOs8FYs38+lAoGBAIM35G1WWK5MagUWB4H1\nJ4Q0ry9Ahrb7MQrumsLAZN4ZkNWr9M/I1SsZ0q0uDJ/XDADSY+wutHTmWxEhCFY3\nXdNOWtdAOAt9mZs5nfU+b9d3mm42bqyR8uRDoNis8brHRI171H/8Te1cmu9PDouv\nH0rC/m23wR+0M8MRp9cjwRIl\n-----END PRIVATE KEY-----\n",
+            "public": "-----BEGIN PUBLIC KEY-----\nMIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAztbyXNJcTMyGTrazr5B8\nhDQlue9DNypgPVN8uDZ4j0IBJsqRgjburkTyWWvN26Fny4K6xTuev+Ndvqs4No5l\ndkIkDFDoCBy0sRW/FCIboCuIo21NH/Vk/i3p1SwJfw+ehi53cQcoaFnnorj1m5Bq\ncJQJjOK2bxb9ufvUbkQHf4IwNoboCSdZ13wT5SGbvpl6Gi8n36N0ozC592LFKaxL\nzuSALyqr0RkZoq+MITpijcF2WqLLTKL4oiitjuGCLMhp+/sjIKF3zpt8wLh+kxRy\nkC8E0zcJLtUc+CsqT/G7j55/mJyxdr8VaAdcJyZD8vXF3vHHMiFasBlkEpY6F2s5\nMQIDAQAB\n-----END PUBLIC KEY-----\n",
+            "jwk": {
+                "e": "AQAB",
+                "kty": "RSA",
+                "n": "ztbyXNJcTMyGTrazr5B8hDQlue9DNypgPVN8uDZ4j0IBJsqRgjburkTyWWvN26Fny4K6xTuev-Ndvqs4No5ldkIkDFDoCBy0sRW_FCIboCuIo21NH_Vk_i3p1SwJfw-ehi53cQcoaFnnorj1m5BqcJQJjOK2bxb9ufvUbkQHf4IwNoboCSdZ13wT5SGbvpl6Gi8n36N0ozC592LFKaxLzuSALyqr0RkZoq-MITpijcF2WqLLTKL4oiitjuGCLMhp-_sjIKF3zpt8wLh-kxRykC8E0zcJLtUc-CsqT_G7j55_mJyxdr8VaAdcJyZD8vXF3vHHMiFasBlkEpY6F2s5MQ"
+            },
+            "thumbprint": "DQcDPdxfn3zkX3eVaEa4bDfJTuVeJKusnlT3qDQBdJw"
+        }
+    },
+    "hmacAccepted": [
+        "3031323334353637383961626364656630313233343536373839616263646566",
+        "30313233343536373839616263646566303132333435363738396162636465663031323334353637383961626364656630313233343536373839616263646566",
+        "6161616161616161616161616161616161616161616161616161616161616162",
+        "2d2d2d2d2d42454749582d2d2d2d2d7878787878787878787878787878787878787878"
+    ],
+    "errors": [
+        {
+            "call": "rsa.public.weak",
+            "error": "The RSA key must be at least 2048 bits; got [1024]."
+        },
+        {
+            "call": "rsa.public.huge",
+            "error": "The RSA key must be at most 8192 bits; got [9216]."
+        },
+        {
+            "call": "rsa.public.ec",
+            "error": "The public key is not an RSA key."
+        },
+        {
+            "call": "rsa.public.garbage",
+            "error": "The public key could not be read."
+        },
+        {
+            "call": "rsa.public.file",
+            "error": "The public key could not be read."
+        },
+        {
+            "call": "rsa.public.private",
+            "error": "The public key could not be read."
+        },
+        {
+            "call": "rsa.private.public",
+            "error": "The private key could not be read."
+        },
+        {
+            "call": "rsa.private.ec",
+            "error": "The private key is not an RSA key."
+        },
+        {
+            "call": "rsa.modulus.empty",
+            "error": "The public key could not be read."
+        },
+        {
+            "call": "rsa.modulus.huge",
+            "error": "The RSA key must be at most 8192 bits; got [8200]."
+        },
+        {
+            "call": "rsa.exponent.even",
+            "error": "The RSA public exponent must be an odd integer of at least 3 (65537 is the norm)."
+        },
+        {
+            "call": "rsa.exponent.one",
+            "error": "The RSA public exponent must be an odd integer of at least 3 (65537 is the norm)."
+        },
+        {
+            "call": "rsa.generate.small",
+            "error": "The RSA key must be at least 2048 bits; got [1024]."
+        },
+        {
+            "call": "rsa.generate.huge",
+            "error": "The RSA key must be at most 8192 bits; got [8193]."
+        },
+        {
+            "call": "rsa.privatePem.public",
+            "error": "The RSA key is a public key and holds no private material to export."
+        },
+        {
+            "call": "ec.public.rsa",
+            "error": "The public key is not an EC key."
+        },
+        {
+            "call": "ec.private.rsa",
+            "error": "The private key is not an EC key."
+        },
+        {
+            "call": "ec.coordinates.short",
+            "error": "The public key could not be read."
+        },
+        {
+            "call": "ec.coordinates.curve",
+            "error": "The curve [P-192] is not supported."
+        },
+        {
+            "call": "ec.generate.curve",
+            "error": "The curve [secp256k1] is not supported."
+        },
+        {
+            "call": "ec.privatePem.public",
+            "error": "The EC key is a public key and holds no private material to export."
+        },
+        {
+            "call": "okp.public.short",
+            "error": "The Ed25519 public key could not be read."
+        },
+        {
+            "call": "okp.secret.short",
+            "error": "The Ed25519 secret key could not be read."
+        },
+        {
+            "call": "okp.secret.mismatch",
+            "error": "The Ed25519 secret key's public half does not match its seed."
+        },
+        {
+            "call": "hmac.empty",
+            "error": "The HMAC secret is empty."
+        },
+        {
+            "call": "hmac.short",
+            "error": "The HMAC secret must be at least 32 random bytes; generate one with `openssl rand -base64 48`."
+        },
+        {
+            "call": "hmac.repeated",
+            "error": "The HMAC secret is a single repeated byte; use at least 32 random bytes."
+        },
+        {
+            "call": "hmac.pem",
+            "error": "A PEM-encoded key cannot be used as an HMAC secret."
+        },
+        {
+            "call": "hmac.pemBom",
+            "error": "A PEM-encoded key cannot be used as an HMAC secret."
+        },
+        {
+            "call": "hmac.der",
+            "error": "A PEM-encoded key cannot be used as an HMAC secret."
+        },
+        {
+            "call": "hmac.generate.short",
+            "error": "The HMAC secret must be at least 32 random bytes; generate one with `openssl rand -base64 48`."
+        },
+        {
+            "call": "hmac.generate.long",
+            "error": "The HMAC secret must be at most 1024 bytes; a longer key adds no security."
+        },
+        {
+            "call": "hs.short384",
+            "error": "The HS384 secret must be at least 48 bytes (the hash size, RFC 7518 \u00a73.2); got 32."
+        },
+        {
+            "call": "hs.rs256",
+            "error": "The key type is not valid for algorithm [RS256]."
+        },
+        {
+            "call": "rs.hs256",
+            "error": "The key type is not valid for algorithm [HS256]."
+        },
+        {
+            "call": "rs.sign.public",
+            "error": "The signature could not be produced."
+        },
+        {
+            "call": "es.sign.public",
+            "error": "The signature could not be produced."
+        },
+        {
+            "call": "eddsa.sign.public",
+            "error": "The signature could not be produced."
+        }
+    ]
+}

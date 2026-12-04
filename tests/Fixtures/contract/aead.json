@@ -1,0 +1,128 @@
+{
+    "encrypt": [
+        {
+            "key": "4242424242424242424242424242424242424242424242424242424242424242",
+            "nonce": "000000000000000000000000",
+            "plaintext": "",
+            "aad": "",
+            "ciphertext": "1a617befa577e0b78c66db5b289e6113"
+        },
+        {
+            "key": "4242424242424242424242424242424242424242424242424242424242424242",
+            "nonce": "010101010101010101010101",
+            "plaintext": "68656c6c6f",
+            "aad": "696e766f696365733a3432",
+            "ciphertext": "45ccda6bfbedb6b5af3d3dcc4e2b933eca33fadf9f"
+        },
+        {
+            "key": "4242424242424242424242424242424242424242424242424242424242424242",
+            "nonce": "000000000000000000000001",
+            "plaintext": "78787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878",
+            "aad": "",
+            "ciphertext": "30f3ac6ca723ebdd31bfbcf7188c1b09bf0ad19682a197ff71a691e5c3414f265ce6235d3ce0d06d3ac34d082ba79d17f8043f46d3b26db8ab2f2d6e8a91dd6bfd5df855d7c86888fdd2545688f88791e903f8bef05a89acaf5f31adeb6971579b657c37dc325f7a9b742e08b0444f19e99dc587"
+        }
+    ],
+    "sealed": [
+        {
+            "key": "ccbee005fc988b1ad89340aee04f01fa506d9d7a2902297189bb70d3092384c2",
+            "plaintext": "",
+            "aad": "",
+            "sealed": "75ea0c49148f2a907d0ffd6b2910a411a490b0124c1077442f672a4d"
+        },
+        {
+            "key": "d5b71fc8623a7797174d6164ef4c0182f010c22419f1f220d2746d0fd3ee7ba7",
+            "plaintext": "7365637265742076616c7565",
+            "aad": "",
+            "sealed": "088d2d708b8f7e3f4010e3c442fe54f9bb731b8db4d0009457c16bb4c4d7f7d9c94ae46e9edcfa08"
+        },
+        {
+            "key": "a0b55056d9275b64779fd7d67ffde196b606595ca5cca1207c628752223ecf6f",
+            "plaintext": "7365637265742076616c7565",
+            "aad": "7573657273",
+            "sealed": "6c367a7f0dd894d8ec324c07bf02b2f800c13e3af330b5652648ecce065ad9de54aabee90ea92b8e"
+        }
+    ],
+    "reject": [
+        {
+            "key": "a0b55056d9275b64779fd7d67ffde196b606595ca5cca1207c628752223ecf6f",
+            "sealed": "6c367a7f0dd894d8ec324c07bf02b2f800c13e3af330b5652648ecce065ad9de54aabee90ea92b8e",
+            "aad": "",
+            "error": "The ciphertext could not be authenticated; nothing was decrypted."
+        },
+        {
+            "key": "a0b55056d9275b64779fd7d67ffde196b606595ca5cca1207c628752223ecf6f",
+            "sealed": "6c367a7f0dd894d8ec324c07bf02b2f800c13e3af330b5652648ecce065ad9de54aabee90ea92b8e",
+            "aad": "6f74686572",
+            "error": "The ciphertext could not be authenticated; nothing was decrypted."
+        },
+        {
+            "key": "a1b55056d9275b64779fd7d67ffde196b606595ca5cca1207c628752223ecf6f",
+            "sealed": "6c367a7f0dd894d8ec324c07bf02b2f800c13e3af330b5652648ecce065ad9de54aabee90ea92b8e",
+            "aad": "7573657273",
+            "error": "The ciphertext could not be authenticated; nothing was decrypted."
+        },
+        {
+            "key": "a0b55056d9275b64779fd7d67ffde196b606595ca5cca1207c628752223ecf6f",
+            "sealed": "6d367a7f0dd894d8ec324c07bf02b2f800c13e3af330b5652648ecce065ad9de54aabee90ea92b8e",
+            "aad": "7573657273",
+            "error": "The ciphertext could not be authenticated; nothing was decrypted."
+        },
+        {
+            "key": "a0b55056d9275b64779fd7d67ffde196b606595ca5cca1207c628752223ecf6f",
+            "sealed": "6c367a7f0dd894d8ec324c07bf03b2f800c13e3af330b5652648ecce065ad9de54aabee90ea92b8e",
+            "aad": "7573657273",
+            "error": "The ciphertext could not be authenticated; nothing was decrypted."
+        },
+        {
+            "key": "a0b55056d9275b64779fd7d67ffde196b606595ca5cca1207c628752223ecf6f",
+            "sealed": "6c367a7f0dd894d8ec324c07bf02b2f800c13e3af330b5652648ecce065ad9de54aabee90ea92b8f",
+            "aad": "7573657273",
+            "error": "The ciphertext could not be authenticated; nothing was decrypted."
+        },
+        {
+            "key": "a0b55056d9275b64779fd7d67ffde196b606595ca5cca1207c628752223ecf6f",
+            "sealed": "6c367a7f0dd894d8ec324c07bf02b2f800c13e3af330b5652648ec",
+            "aad": "7573657273",
+            "error": "The ciphertext could not be authenticated; nothing was decrypted."
+        },
+        {
+            "key": "a0b55056d9275b64779fd7d67ffde196b606595ca5cca1207c628752223ecf6f",
+            "sealed": "6c367a7f0dd894d8ec324c07bf02b2f800c13e3af330b5652648ecce",
+            "aad": "7573657273",
+            "error": "The ciphertext could not be authenticated; nothing was decrypted."
+        },
+        {
+            "key": "00",
+            "sealed": "6c367a7f0dd894d8ec324c07bf02b2f800c13e3af330b5652648ecce065ad9de54aabee90ea92b8e",
+            "aad": "",
+            "error": "An AES-256-GCM key must be 32 bytes, [1] given."
+        }
+    ],
+    "parameters": [
+        {
+            "keyLength": 31,
+            "nonceLength": 12,
+            "error": "An AES-256-GCM key must be 32 bytes, [31] given."
+        },
+        {
+            "keyLength": 33,
+            "nonceLength": 12,
+            "error": "An AES-256-GCM key must be 32 bytes, [33] given."
+        },
+        {
+            "keyLength": 32,
+            "nonceLength": 11,
+            "error": "An AES-256-GCM nonce must be 12 bytes, [11] given."
+        },
+        {
+            "keyLength": 32,
+            "nonceLength": 13,
+            "error": "An AES-256-GCM nonce must be 12 bytes, [13] given."
+        },
+        {
+            "keyLength": 0,
+            "nonceLength": 12,
+            "error": "An AES-256-GCM key must be 32 bytes, [0] given."
+        }
+    ]
+}

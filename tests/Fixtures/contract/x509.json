@@ -1,0 +1,784 @@
+{
+    "minted": {
+        "leaf": "-----BEGIN CERTIFICATE-----\nMIICzjCCAnWgAwIBAgIIV9DOFl3IbK0wCgYIKoZIzj0EAwIwSzEmMCQGA1UEAwwd\nQ3J5cHRvIFRlc3QgSW50ZXJtZWRpYXRlIENBIDExFDASBgNVBAoMC0NyeXB0byBU\nZXN0MQswCQYDVQQGEwJTSzAeFw0yNjEyMDQxODQ2NThaFw0yNzEyMDQxODQ2NTha\nMEYxITAfBgNVBAMMGGxlYWYuY3J5cHRvLXRlc3QuZXhhbXBsZTEUMBIGA1UECgwL\nQ3J5cHRvIFRlc3QxCzAJBgNVBAYTAlNLMIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8A\nMIIBCgKCAQEApK/lPCPeVYv2q+PFln7j2v4Q0AIlMDe9kS4xN4OGxWTdrFV9GOUD\nLauffmnucW1lZOT/oEM4eUt2kPcjLwPhcWmdK3EGg+TaMM8K8L/AViVuWJ4A0+Qy\nLIyvk+yOQlj9ZzQtZbP7tT3XlfapczWxvcMZBvUlDFk2OPeRAdcdzXg804+QvDCN\nWZvPJFn8QmZ/EgsneMMD9gXwBwwR9RTkLpGSU1QolSwwxVisD53S+HZPJUoGcH5P\n4deeIDx/T89CA0i6GDfGk7JYmDSjC07lwr99GOBXO1qa2ER/zEil3aSVOhbmtFCa\niCdAIy0fv4zqaa37RWmgTG0kQ1T5nfdKywIDAQABo30wezAMBgNVHRMBAf8EAjAA\nMA4GA1UdDwEB/wQEAwIHgDATBgNVHSUEDDAKBggrBgEFBQcDATAdBgNVHQ4EFgQU\nNup0eQbu1URQ6MJ7deHhLe37NcEwJwYDVR0RBCAwHoIMbGVhZi5leGFtcGxlgg4q\nLmxlYWYuZXhhbXBsZTAKBggqhkjOPQQDAgNHADBEAiAxRQMvfVhEaii49mJVgdzo\n9BCCD4R+XHbYVRIUG4G8QQIgXurw0c+rjwkFOkWT/DWvZk0COP83QeOnQVPmJjBr\nTe4=\n-----END CERTIFICATE-----\n",
+        "intermediate": "-----BEGIN CERTIFICATE-----\nMIIBxTCCAWqgAwIBAgIILNV4kTNhXEswCgYIKoZIzj0EAwIwQTEcMBoGA1UEAwwT\nQ3J5cHRvIFRlc3QgUm9vdCBDQTEUMBIGA1UECgwLQ3J5cHRvIFRlc3QxCzAJBgNV\nBAYTAlNLMB4XDTI2MTIwNDE4NDY1OFoXDTI3MTIwNDE4NDY1OFowSzEmMCQGA1UE\nAwwdQ3J5cHRvIFRlc3QgSW50ZXJtZWRpYXRlIENBIDExFDASBgNVBAoMC0NyeXB0\nbyBUZXN0MQswCQYDVQQGEwJTSzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABOZs\nliMyjKZHsMhBRqfLX+ARfTKRbM25R5XmE51LzZj9wswZm7gazBIW/BeLMGetDtHA\nT1w86suNdgFiNqQp+hCjQjBAMA8GA1UdEwEB/wQFMAMBAf8wDgYDVR0PAQH/BAQD\nAgEGMB0GA1UdDgQWBBQinbHUjoLuvfPcyQLXKnASkSpw0zAKBggqhkjOPQQDAgNJ\nADBGAiEAxU4uEF0D4y4R58Axb2sF7KPracltxsWJAQ8UijJR32UCIQDqu5oTK8Yi\nSomFM7//FIKMEFiwNaqcrtzp3j/LV9JDeg==\n-----END CERTIFICATE-----\n",
+        "root": "-----BEGIN CERTIFICATE-----\nMIIBuzCCAWCgAwIBAgIIddFQwpaY9wAwCgYIKoZIzj0EAwIwQTEcMBoGA1UEAwwT\nQ3J5cHRvIFRlc3QgUm9vdCBDQTEUMBIGA1UECgwLQ3J5cHRvIFRlc3QxCzAJBgNV\nBAYTAlNLMB4XDTI2MTIwNDE4NDY1OFoXDTI3MTIwNDE4NDY1OFowQTEcMBoGA1UE\nAwwTQ3J5cHRvIFRlc3QgUm9vdCBDQTEUMBIGA1UECgwLQ3J5cHRvIFRlc3QxCzAJ\nBgNVBAYTAlNLMFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEREvNVOo0m+1ec6KU\npCY8/cbp7qy9vTpV2Wd4AcKh5F5g3Cyhfff63oNRigJIcIBaTCyVIGtwsWzYXDR9\n8utKWqNCMEAwDwYDVR0TAQH/BAUwAwEB/zAOBgNVHQ8BAf8EBAMCAQYwHQYDVR0O\nBBYEFOTP9Z3SNzcTNiUeIQN49swHTazsMAoGCCqGSM49BAMCA0kAMEYCIQCxSlXx\nragzQCRoZY0/t0MwH1JMb16YCV6jcctX9XZwhQIhAKHnzU1p7pJNT+jD8i2iXmQo\nEXlr7BQ5a2W9oQBkc9Tc\n-----END CERTIFICATE-----\n",
+        "tpmLeaf": "-----BEGIN CERTIFICATE-----\nMIIB/zCCAaagAwIBAgIIauIghrsNBNUwCgYIKoZIzj0EAwIwQTEcMBoGA1UEAwwT\nQ3J5cHRvIFRlc3QgUm9vdCBDQTEUMBIGA1UECgwLQ3J5cHRvIFRlc3QxCzAJBgNV\nBAYTAlNLMB4XDTI2MTIwNDE4NDY1OFoXDTI3MTIwNDE4NDY1OFowADBZMBMGByqG\nSM49AgEGCCqGSM49AwEHA0IABOxZn18wCmhXiF7WUxcyJMizPCgaF+eYYaFinHne\ng2j/PdoU5lCruKjVCXNNx6fPW+G3T/utuzPiQPqfE8QBtIajgcgwgcUwDAYDVR0T\nAQH/BAIwADAOBgNVHQ8BAf8EBAMCB4AwEAYDVR0lBAkwBwYFZ4EFCAMwHQYDVR0O\nBBYEFDUyNp3gvijhZJr6Vw0ZFeFoHF6pMDwGA1UdEQEB/wQyMDCkLjAsMRYwFAYF\nZ4EFAgEMC2lkOkZGRkZGMUQwMRIwEAYFZ4EFAgIMB01vZGVsIFgwNgYJKoZIhvdj\nZAgCAQH/BCYwJKEiBCCrq6urq6urq6urq6urq6urq6urq6urq6urq6urq6urqzAK\nBggqhkjOPQQDAgNHADBEAiEAp7p4HhtFNPvXsUdo8o60X/7iRTJHqUqM015ZGGai\nbGkCH1/bmHsHKSxJe6jnkB9+9hqwQsBDwT2PK8HukuPnr0o=\n-----END CERTIFICATE-----\n",
+        "tpmRoot": "-----BEGIN CERTIFICATE-----\nMIIBuTCCAWCgAwIBAgIIJi4zYm2TPZAwCgYIKoZIzj0EAwIwQTEcMBoGA1UEAwwT\nQ3J5cHRvIFRlc3QgUm9vdCBDQTEUMBIGA1UECgwLQ3J5cHRvIFRlc3QxCzAJBgNV\nBAYTAlNLMB4XDTI2MTIwNDE4NDY1OFoXDTI3MTIwNDE4NDY1OFowQTEcMBoGA1UE\nAwwTQ3J5cHRvIFRlc3QgUm9vdCBDQTEUMBIGA1UECgwLQ3J5cHRvIFRlc3QxCzAJ\nBgNVBAYTAlNLMFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEwps722+83JebF88d\nfktCw7sAx0Xr+Kz2S4RP9bvQnITJQa2Yw7cFeoOdcupQHSDahDx9dVmLExdVJlE8\nILDMNqNCMEAwDwYDVR0TAQH/BAUwAwEB/zAOBgNVHQ8BAf8EBAMCAQYwHQYDVR0O\nBBYEFGyG+Lqrh8cC22aUTcTHETL/0+v8MAoGCCqGSM49BAMCA0cAMEQCIDXf9ihp\nk8I+6dBk+hk0XR2eBnV86bMTAcojtQeSUzCoAiBg5/ZbpkR2kGxzZLzp+YHfo4mM\nJ6vI3o2pUvKB6z2A9A==\n-----END CERTIFICATE-----\n",
+        "selfSigned": "-----BEGIN CERTIFICATE-----\nMIICBTCCAaugAwIBAgIILq4FDAeGQwQwCgYIKoZIzj0EAwIwUjEcMBoGA1UEAwwT\nY3J5cHRvLXRlc3QuZXhhbXBsZTEUMBIGA1UECgwLQ3J5cHRvIFRlc3QxCzAJBgNV\nBAYTAlNLMQ8wDQYDVQQLDAZVbml0IDcwHhcNMjYxMjA0MTg0NjU4WhcNMjcwMzA0\nMTg0NjU4WjBSMRwwGgYDVQQDDBNjcnlwdG8tdGVzdC5leGFtcGxlMRQwEgYDVQQK\nDAtDcnlwdG8gVGVzdDELMAkGA1UEBhMCU0sxDzANBgNVBAsMBlVuaXQgNzBZMBMG\nByqGSM49AgEGCCqGSM49AwEHA0IABOxte4UuIO8tfhrhl4Atbbt2ZH+pH5fTFIfL\n+rBSiV37zPnqYm142otFrlhls9PXKeX8Ehwe1CrStFu1D2QoT+SjazBpMAwGA1Ud\nEwEB/wQCMAAwDgYDVR0PAQH/BAQDAgeAMBMGA1UdJQQMMAoGCCsGAQUFBwMBMB0G\nA1UdDgQWBBSX8Frvqz6UfyreecmYWU3E6G37VzAVBgNVHREEDjAMggpvdS5leGFt\ncGxlMAoGCCqGSM49BAMCA0gAMEUCIHWwyV2MYLhyhoB3DkKeV3xEAvoxsTFTZ5k5\n5HZ94kt8AiEAl2uDYn+mpGAMr3n4UBulsRWfJPmUWQL4Ty8l0QiKmmo=\n-----END CERTIFICATE-----\n"
+    },
+    "certificates": {
+        "leaf": {
+            "input": "-----BEGIN CERTIFICATE-----\nMIICzjCCAnWgAwIBAgIIV9DOFl3IbK0wCgYIKoZIzj0EAwIwSzEmMCQGA1UEAwwd\nQ3J5cHRvIFRlc3QgSW50ZXJtZWRpYXRlIENBIDExFDASBgNVBAoMC0NyeXB0byBU\nZXN0MQswCQYDVQQGEwJTSzAeFw0yNjEyMDQxODQ2NThaFw0yNzEyMDQxODQ2NTha\nMEYxITAfBgNVBAMMGGxlYWYuY3J5cHRvLXRlc3QuZXhhbXBsZTEUMBIGA1UECgwL\nQ3J5cHRvIFRlc3QxCzAJBgNVBAYTAlNLMIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8A\nMIIBCgKCAQEApK/lPCPeVYv2q+PFln7j2v4Q0AIlMDe9kS4xN4OGxWTdrFV9GOUD\nLauffmnucW1lZOT/oEM4eUt2kPcjLwPhcWmdK3EGg+TaMM8K8L/AViVuWJ4A0+Qy\nLIyvk+yOQlj9ZzQtZbP7tT3XlfapczWxvcMZBvUlDFk2OPeRAdcdzXg804+QvDCN\nWZvPJFn8QmZ/EgsneMMD9gXwBwwR9RTkLpGSU1QolSwwxVisD53S+HZPJUoGcH5P\n4deeIDx/T89CA0i6GDfGk7JYmDSjC07lwr99GOBXO1qa2ER/zEil3aSVOhbmtFCa\niCdAIy0fv4zqaa37RWmgTG0kQ1T5nfdKywIDAQABo30wezAMBgNVHRMBAf8EAjAA\nMA4GA1UdDwEB/wQEAwIHgDATBgNVHSUEDDAKBggrBgEFBQcDATAdBgNVHQ4EFgQU\nNup0eQbu1URQ6MJ7deHhLe37NcEwJwYDVR0RBCAwHoIMbGVhZi5leGFtcGxlgg4q\nLmxlYWYuZXhhbXBsZTAKBggqhkjOPQQDAgNHADBEAiAxRQMvfVhEaii49mJVgdzo\n9BCCD4R+XHbYVRIUG4G8QQIgXurw0c+rjwkFOkWT/DWvZk0COP83QeOnQVPmJjBr\nTe4=\n-----END CERTIFICATE-----\n",
+            "pem": "-----BEGIN CERTIFICATE-----\nMIICzjCCAnWgAwIBAgIIV9DOFl3IbK0wCgYIKoZIzj0EAwIwSzEmMCQGA1UEAwwd\nQ3J5cHRvIFRlc3QgSW50ZXJtZWRpYXRlIENBIDExFDASBgNVBAoMC0NyeXB0byBU\nZXN0MQswCQYDVQQGEwJTSzAeFw0yNjEyMDQxODQ2NThaFw0yNzEyMDQxODQ2NTha\nMEYxITAfBgNVBAMMGGxlYWYuY3J5cHRvLXRlc3QuZXhhbXBsZTEUMBIGA1UECgwL\nQ3J5cHRvIFRlc3QxCzAJBgNVBAYTAlNLMIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8A\nMIIBCgKCAQEApK/lPCPeVYv2q+PFln7j2v4Q0AIlMDe9kS4xN4OGxWTdrFV9GOUD\nLauffmnucW1lZOT/oEM4eUt2kPcjLwPhcWmdK3EGg+TaMM8K8L/AViVuWJ4A0+Qy\nLIyvk+yOQlj9ZzQtZbP7tT3XlfapczWxvcMZBvUlDFk2OPeRAdcdzXg804+QvDCN\nWZvPJFn8QmZ/EgsneMMD9gXwBwwR9RTkLpGSU1QolSwwxVisD53S+HZPJUoGcH5P\n4deeIDx/T89CA0i6GDfGk7JYmDSjC07lwr99GOBXO1qa2ER/zEil3aSVOhbmtFCa\niCdAIy0fv4zqaa37RWmgTG0kQ1T5nfdKywIDAQABo30wezAMBgNVHRMBAf8EAjAA\nMA4GA1UdDwEB/wQEAwIHgDATBgNVHSUEDDAKBggrBgEFBQcDATAdBgNVHQ4EFgQU\nNup0eQbu1URQ6MJ7deHhLe37NcEwJwYDVR0RBCAwHoIMbGVhZi5leGFtcGxlgg4q\nLmxlYWYuZXhhbXBsZTAKBggqhkjOPQQDAgNHADBEAiAxRQMvfVhEaii49mJVgdzo\n9BCCD4R+XHbYVRIUG4G8QQIgXurw0c+rjwkFOkWT/DWvZk0COP83QeOnQVPmJjBr\nTe4=\n-----END CERTIFICATE-----\n",
+            "der": "MIICzjCCAnWgAwIBAgIIV9DOFl3IbK0wCgYIKoZIzj0EAwIwSzEmMCQGA1UEAwwdQ3J5cHRvIFRlc3QgSW50ZXJtZWRpYXRlIENBIDExFDASBgNVBAoMC0NyeXB0byBUZXN0MQswCQYDVQQGEwJTSzAeFw0yNjEyMDQxODQ2NThaFw0yNzEyMDQxODQ2NThaMEYxITAfBgNVBAMMGGxlYWYuY3J5cHRvLXRlc3QuZXhhbXBsZTEUMBIGA1UECgwLQ3J5cHRvIFRlc3QxCzAJBgNVBAYTAlNLMIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEApK/lPCPeVYv2q+PFln7j2v4Q0AIlMDe9kS4xN4OGxWTdrFV9GOUDLauffmnucW1lZOT/oEM4eUt2kPcjLwPhcWmdK3EGg+TaMM8K8L/AViVuWJ4A0+QyLIyvk+yOQlj9ZzQtZbP7tT3XlfapczWxvcMZBvUlDFk2OPeRAdcdzXg804+QvDCNWZvPJFn8QmZ/EgsneMMD9gXwBwwR9RTkLpGSU1QolSwwxVisD53S+HZPJUoGcH5P4deeIDx/T89CA0i6GDfGk7JYmDSjC07lwr99GOBXO1qa2ER/zEil3aSVOhbmtFCaiCdAIy0fv4zqaa37RWmgTG0kQ1T5nfdKywIDAQABo30wezAMBgNVHRMBAf8EAjAAMA4GA1UdDwEB/wQEAwIHgDATBgNVHSUEDDAKBggrBgEFBQcDATAdBgNVHQ4EFgQUNup0eQbu1URQ6MJ7deHhLe37NcEwJwYDVR0RBCAwHoIMbGVhZi5leGFtcGxlgg4qLmxlYWYuZXhhbXBsZTAKBggqhkjOPQQDAgNHADBEAiAxRQMvfVhEaii49mJVgdzo9BCCD4R+XHbYVRIUG4G8QQIgXurw0c+rjwkFOkWT/DWvZk0COP83QeOnQVPmJjBrTe4=",
+            "fingerprintSha256": "d68fd9c3d27c605fce42fa55e25aacd130b8736686fe5df1b03a5ef4a4c5ca9a",
+            "fingerprintSha1": "fc1135a02b6a05424129b66505ebb8b5e3cc8b1c",
+            "subject": {
+                "commonName": "leaf.crypto-test.example",
+                "organization": "Crypto Test",
+                "organizationalUnit": null,
+                "country": "SK",
+                "state": null,
+                "locality": null
+            },
+            "subjectString": "CN=leaf.crypto-test.example, O=Crypto Test, C=SK",
+            "issuer": {
+                "commonName": "Crypto Test Intermediate CA 1",
+                "organization": "Crypto Test",
+                "organizationalUnit": null,
+                "country": "SK",
+                "state": null,
+                "locality": null
+            },
+            "commonName": "leaf.crypto-test.example",
+            "dnsNames": [
+                "leaf.example",
+                "*.leaf.example"
+            ],
+            "extensions": [
+                {
+                    "oid": "2.5.29.19",
+                    "critical": true,
+                    "der": "3000"
+                },
+                {
+                    "oid": "2.5.29.15",
+                    "critical": true,
+                    "der": "03020780"
+                },
+                {
+                    "oid": "2.5.29.37",
+                    "critical": false,
+                    "der": "300a06082b06010505070301"
+                },
+                {
+                    "oid": "2.5.29.14",
+                    "critical": false,
+                    "der": "041436ea747906eed54450e8c27b75e1e12dedfb35c1"
+                },
+                {
+                    "oid": "2.5.29.17",
+                    "critical": false,
+                    "der": "301e820c6c6561662e6578616d706c65820e2a2e6c6561662e6578616d706c65"
+                }
+            ],
+            "version": 3,
+            "subjectIsEmpty": false,
+            "serialNumber": "57D0CE165DC86CAD",
+            "signatureAlgorithm": "ecdsa-with-SHA256",
+            "notBefore": 1796410018,
+            "notAfter": 1827946018,
+            "selfSigned": false,
+            "publicKey": {
+                "value": {
+                    "e": "AQAB",
+                    "kty": "RSA",
+                    "n": "pK_lPCPeVYv2q-PFln7j2v4Q0AIlMDe9kS4xN4OGxWTdrFV9GOUDLauffmnucW1lZOT_oEM4eUt2kPcjLwPhcWmdK3EGg-TaMM8K8L_AViVuWJ4A0-QyLIyvk-yOQlj9ZzQtZbP7tT3XlfapczWxvcMZBvUlDFk2OPeRAdcdzXg804-QvDCNWZvPJFn8QmZ_EgsneMMD9gXwBwwR9RTkLpGSU1QolSwwxVisD53S-HZPJUoGcH5P4deeIDx_T89CA0i6GDfGk7JYmDSjC07lwr99GOBXO1qa2ER_zEil3aSVOhbmtFCaiCdAIy0fv4zqaa37RWmgTG0kQ1T5nfdKyw"
+                }
+            }
+        },
+        "intermediate": {
+            "input": "-----BEGIN CERTIFICATE-----\nMIIBxTCCAWqgAwIBAgIILNV4kTNhXEswCgYIKoZIzj0EAwIwQTEcMBoGA1UEAwwT\nQ3J5cHRvIFRlc3QgUm9vdCBDQTEUMBIGA1UECgwLQ3J5cHRvIFRlc3QxCzAJBgNV\nBAYTAlNLMB4XDTI2MTIwNDE4NDY1OFoXDTI3MTIwNDE4NDY1OFowSzEmMCQGA1UE\nAwwdQ3J5cHRvIFRlc3QgSW50ZXJtZWRpYXRlIENBIDExFDASBgNVBAoMC0NyeXB0\nbyBUZXN0MQswCQYDVQQGEwJTSzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABOZs\nliMyjKZHsMhBRqfLX+ARfTKRbM25R5XmE51LzZj9wswZm7gazBIW/BeLMGetDtHA\nT1w86suNdgFiNqQp+hCjQjBAMA8GA1UdEwEB/wQFMAMBAf8wDgYDVR0PAQH/BAQD\nAgEGMB0GA1UdDgQWBBQinbHUjoLuvfPcyQLXKnASkSpw0zAKBggqhkjOPQQDAgNJ\nADBGAiEAxU4uEF0D4y4R58Axb2sF7KPracltxsWJAQ8UijJR32UCIQDqu5oTK8Yi\nSomFM7//FIKMEFiwNaqcrtzp3j/LV9JDeg==\n-----END CERTIFICATE-----\n",
+            "pem": "-----BEGIN CERTIFICATE-----\nMIIBxTCCAWqgAwIBAgIILNV4kTNhXEswCgYIKoZIzj0EAwIwQTEcMBoGA1UEAwwT\nQ3J5cHRvIFRlc3QgUm9vdCBDQTEUMBIGA1UECgwLQ3J5cHRvIFRlc3QxCzAJBgNV\nBAYTAlNLMB4XDTI2MTIwNDE4NDY1OFoXDTI3MTIwNDE4NDY1OFowSzEmMCQGA1UE\nAwwdQ3J5cHRvIFRlc3QgSW50ZXJtZWRpYXRlIENBIDExFDASBgNVBAoMC0NyeXB0\nbyBUZXN0MQswCQYDVQQGEwJTSzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABOZs\nliMyjKZHsMhBRqfLX+ARfTKRbM25R5XmE51LzZj9wswZm7gazBIW/BeLMGetDtHA\nT1w86suNdgFiNqQp+hCjQjBAMA8GA1UdEwEB/wQFMAMBAf8wDgYDVR0PAQH/BAQD\nAgEGMB0GA1UdDgQWBBQinbHUjoLuvfPcyQLXKnASkSpw0zAKBggqhkjOPQQDAgNJ\nADBGAiEAxU4uEF0D4y4R58Axb2sF7KPracltxsWJAQ8UijJR32UCIQDqu5oTK8Yi\nSomFM7//FIKMEFiwNaqcrtzp3j/LV9JDeg==\n-----END CERTIFICATE-----\n",
+            "der": "MIIBxTCCAWqgAwIBAgIILNV4kTNhXEswCgYIKoZIzj0EAwIwQTEcMBoGA1UEAwwTQ3J5cHRvIFRlc3QgUm9vdCBDQTEUMBIGA1UECgwLQ3J5cHRvIFRlc3QxCzAJBgNVBAYTAlNLMB4XDTI2MTIwNDE4NDY1OFoXDTI3MTIwNDE4NDY1OFowSzEmMCQGA1UEAwwdQ3J5cHRvIFRlc3QgSW50ZXJtZWRpYXRlIENBIDExFDASBgNVBAoMC0NyeXB0byBUZXN0MQswCQYDVQQGEwJTSzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABOZsliMyjKZHsMhBRqfLX+ARfTKRbM25R5XmE51LzZj9wswZm7gazBIW/BeLMGetDtHAT1w86suNdgFiNqQp+hCjQjBAMA8GA1UdEwEB/wQFMAMBAf8wDgYDVR0PAQH/BAQDAgEGMB0GA1UdDgQWBBQinbHUjoLuvfPcyQLXKnASkSpw0zAKBggqhkjOPQQDAgNJADBGAiEAxU4uEF0D4y4R58Axb2sF7KPracltxsWJAQ8UijJR32UCIQDqu5oTK8YiSomFM7//FIKMEFiwNaqcrtzp3j/LV9JDeg==",
+            "fingerprintSha256": "03fad5a2542e7b0ad5e30f26a42a4efe88d6f79db635766c2ec800242b50e9fe",
+            "fingerprintSha1": "cb73133463581a02f54148de570086b2375c92ee",
+            "subject": {
+                "commonName": "Crypto Test Intermediate CA 1",
+                "organization": "Crypto Test",
+                "organizationalUnit": null,
+                "country": "SK",
+                "state": null,
+                "locality": null
+            },
+            "subjectString": "CN=Crypto Test Intermediate CA 1, O=Crypto Test, C=SK",
+            "issuer": {
+                "commonName": "Crypto Test Root CA",
+                "organization": "Crypto Test",
+                "organizationalUnit": null,
+                "country": "SK",
+                "state": null,
+                "locality": null
+            },
+            "commonName": "Crypto Test Intermediate CA 1",
+            "dnsNames": [],
+            "extensions": [
+                {
+                    "oid": "2.5.29.19",
+                    "critical": true,
+                    "der": "30030101ff"
+                },
+                {
+                    "oid": "2.5.29.15",
+                    "critical": true,
+                    "der": "03020106"
+                },
+                {
+                    "oid": "2.5.29.14",
+                    "critical": false,
+                    "der": "0414229db1d48e82eebdf3dcc902d72a7012912a70d3"
+                }
+            ],
+            "version": 3,
+            "subjectIsEmpty": false,
+            "serialNumber": "2CD5789133615C4B",
+            "signatureAlgorithm": "ecdsa-with-SHA256",
+            "notBefore": 1796410018,
+            "notAfter": 1827946018,
+            "selfSigned": false,
+            "publicKey": {
+                "value": {
+                    "crv": "P-256",
+                    "kty": "EC",
+                    "x": "5myWIzKMpkewyEFGp8tf4BF9MpFszblHleYTnUvNmP0",
+                    "y": "wswZm7gazBIW_BeLMGetDtHAT1w86suNdgFiNqQp-hA"
+                }
+            }
+        },
+        "root": {
+            "input": "-----BEGIN CERTIFICATE-----\nMIIBuzCCAWCgAwIBAgIIddFQwpaY9wAwCgYIKoZIzj0EAwIwQTEcMBoGA1UEAwwT\nQ3J5cHRvIFRlc3QgUm9vdCBDQTEUMBIGA1UECgwLQ3J5cHRvIFRlc3QxCzAJBgNV\nBAYTAlNLMB4XDTI2MTIwNDE4NDY1OFoXDTI3MTIwNDE4NDY1OFowQTEcMBoGA1UE\nAwwTQ3J5cHRvIFRlc3QgUm9vdCBDQTEUMBIGA1UECgwLQ3J5cHRvIFRlc3QxCzAJ\nBgNVBAYTAlNLMFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEREvNVOo0m+1ec6KU\npCY8/cbp7qy9vTpV2Wd4AcKh5F5g3Cyhfff63oNRigJIcIBaTCyVIGtwsWzYXDR9\n8utKWqNCMEAwDwYDVR0TAQH/BAUwAwEB/zAOBgNVHQ8BAf8EBAMCAQYwHQYDVR0O\nBBYEFOTP9Z3SNzcTNiUeIQN49swHTazsMAoGCCqGSM49BAMCA0kAMEYCIQCxSlXx\nragzQCRoZY0/t0MwH1JMb16YCV6jcctX9XZwhQIhAKHnzU1p7pJNT+jD8i2iXmQo\nEXlr7BQ5a2W9oQBkc9Tc\n-----END CERTIFICATE-----\n",
+            "pem": "-----BEGIN CERTIFICATE-----\nMIIBuzCCAWCgAwIBAgIIddFQwpaY9wAwCgYIKoZIzj0EAwIwQTEcMBoGA1UEAwwT\nQ3J5cHRvIFRlc3QgUm9vdCBDQTEUMBIGA1UECgwLQ3J5cHRvIFRlc3QxCzAJBgNV\nBAYTAlNLMB4XDTI2MTIwNDE4NDY1OFoXDTI3MTIwNDE4NDY1OFowQTEcMBoGA1UE\nAwwTQ3J5cHRvIFRlc3QgUm9vdCBDQTEUMBIGA1UECgwLQ3J5cHRvIFRlc3QxCzAJ\nBgNVBAYTAlNLMFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEREvNVOo0m+1ec6KU\npCY8/cbp7qy9vTpV2Wd4AcKh5F5g3Cyhfff63oNRigJIcIBaTCyVIGtwsWzYXDR9\n8utKWqNCMEAwDwYDVR0TAQH/BAUwAwEB/zAOBgNVHQ8BAf8EBAMCAQYwHQYDVR0O\nBBYEFOTP9Z3SNzcTNiUeIQN49swHTazsMAoGCCqGSM49BAMCA0kAMEYCIQCxSlXx\nragzQCRoZY0/t0MwH1JMb16YCV6jcctX9XZwhQIhAKHnzU1p7pJNT+jD8i2iXmQo\nEXlr7BQ5a2W9oQBkc9Tc\n-----END CERTIFICATE-----\n",
+            "der": "MIIBuzCCAWCgAwIBAgIIddFQwpaY9wAwCgYIKoZIzj0EAwIwQTEcMBoGA1UEAwwTQ3J5cHRvIFRlc3QgUm9vdCBDQTEUMBIGA1UECgwLQ3J5cHRvIFRlc3QxCzAJBgNVBAYTAlNLMB4XDTI2MTIwNDE4NDY1OFoXDTI3MTIwNDE4NDY1OFowQTEcMBoGA1UEAwwTQ3J5cHRvIFRlc3QgUm9vdCBDQTEUMBIGA1UECgwLQ3J5cHRvIFRlc3QxCzAJBgNVBAYTAlNLMFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEREvNVOo0m+1ec6KUpCY8/cbp7qy9vTpV2Wd4AcKh5F5g3Cyhfff63oNRigJIcIBaTCyVIGtwsWzYXDR98utKWqNCMEAwDwYDVR0TAQH/BAUwAwEB/zAOBgNVHQ8BAf8EBAMCAQYwHQYDVR0OBBYEFOTP9Z3SNzcTNiUeIQN49swHTazsMAoGCCqGSM49BAMCA0kAMEYCIQCxSlXxragzQCRoZY0/t0MwH1JMb16YCV6jcctX9XZwhQIhAKHnzU1p7pJNT+jD8i2iXmQoEXlr7BQ5a2W9oQBkc9Tc",
+            "fingerprintSha256": "2df2bd13c45e95d13e7c251af40abe5294f200ee00df7e634508c760e5aa6a34",
+            "fingerprintSha1": "3558230735d03027767ff6dcae2e6155417d119d",
+            "subject": {
+                "commonName": "Crypto Test Root CA",
+                "organization": "Crypto Test",
+                "organizationalUnit": null,
+                "country": "SK",
+                "state": null,
+                "locality": null
+            },
+            "subjectString": "CN=Crypto Test Root CA, O=Crypto Test, C=SK",
+            "issuer": {
+                "commonName": "Crypto Test Root CA",
+                "organization": "Crypto Test",
+                "organizationalUnit": null,
+                "country": "SK",
+                "state": null,
+                "locality": null
+            },
+            "commonName": "Crypto Test Root CA",
+            "dnsNames": [],
+            "extensions": [
+                {
+                    "oid": "2.5.29.19",
+                    "critical": true,
+                    "der": "30030101ff"
+                },
+                {
+                    "oid": "2.5.29.15",
+                    "critical": true,
+                    "der": "03020106"
+                },
+                {
+                    "oid": "2.5.29.14",
+                    "critical": false,
+                    "der": "0414e4cff59dd237371336251e210378f6cc074dacec"
+                }
+            ],
+            "version": 3,
+            "subjectIsEmpty": false,
+            "serialNumber": "75D150C29698F700",
+            "signatureAlgorithm": "ecdsa-with-SHA256",
+            "notBefore": 1796410018,
+            "notAfter": 1827946018,
+            "selfSigned": true,
+            "publicKey": {
+                "value": {
+                    "crv": "P-256",
+                    "kty": "EC",
+                    "x": "REvNVOo0m-1ec6KUpCY8_cbp7qy9vTpV2Wd4AcKh5F4",
+                    "y": "YNwsoX33-t6DUYoCSHCAWkwslSBrcLFs2Fw0ffLrSlo"
+                }
+            }
+        },
+        "tpmLeaf": {
+            "input": "-----BEGIN CERTIFICATE-----\nMIIB/zCCAaagAwIBAgIIauIghrsNBNUwCgYIKoZIzj0EAwIwQTEcMBoGA1UEAwwT\nQ3J5cHRvIFRlc3QgUm9vdCBDQTEUMBIGA1UECgwLQ3J5cHRvIFRlc3QxCzAJBgNV\nBAYTAlNLMB4XDTI2MTIwNDE4NDY1OFoXDTI3MTIwNDE4NDY1OFowADBZMBMGByqG\nSM49AgEGCCqGSM49AwEHA0IABOxZn18wCmhXiF7WUxcyJMizPCgaF+eYYaFinHne\ng2j/PdoU5lCruKjVCXNNx6fPW+G3T/utuzPiQPqfE8QBtIajgcgwgcUwDAYDVR0T\nAQH/BAIwADAOBgNVHQ8BAf8EBAMCB4AwEAYDVR0lBAkwBwYFZ4EFCAMwHQYDVR0O\nBBYEFDUyNp3gvijhZJr6Vw0ZFeFoHF6pMDwGA1UdEQEB/wQyMDCkLjAsMRYwFAYF\nZ4EFAgEMC2lkOkZGRkZGMUQwMRIwEAYFZ4EFAgIMB01vZGVsIFgwNgYJKoZIhvdj\nZAgCAQH/BCYwJKEiBCCrq6urq6urq6urq6urq6urq6urq6urq6urq6urq6urqzAK\nBggqhkjOPQQDAgNHADBEAiEAp7p4HhtFNPvXsUdo8o60X/7iRTJHqUqM015ZGGai\nbGkCH1/bmHsHKSxJe6jnkB9+9hqwQsBDwT2PK8HukuPnr0o=\n-----END CERTIFICATE-----\n",
+            "pem": "-----BEGIN CERTIFICATE-----\nMIIB/zCCAaagAwIBAgIIauIghrsNBNUwCgYIKoZIzj0EAwIwQTEcMBoGA1UEAwwT\nQ3J5cHRvIFRlc3QgUm9vdCBDQTEUMBIGA1UECgwLQ3J5cHRvIFRlc3QxCzAJBgNV\nBAYTAlNLMB4XDTI2MTIwNDE4NDY1OFoXDTI3MTIwNDE4NDY1OFowADBZMBMGByqG\nSM49AgEGCCqGSM49AwEHA0IABOxZn18wCmhXiF7WUxcyJMizPCgaF+eYYaFinHne\ng2j/PdoU5lCruKjVCXNNx6fPW+G3T/utuzPiQPqfE8QBtIajgcgwgcUwDAYDVR0T\nAQH/BAIwADAOBgNVHQ8BAf8EBAMCB4AwEAYDVR0lBAkwBwYFZ4EFCAMwHQYDVR0O\nBBYEFDUyNp3gvijhZJr6Vw0ZFeFoHF6pMDwGA1UdEQEB/wQyMDCkLjAsMRYwFAYF\nZ4EFAgEMC2lkOkZGRkZGMUQwMRIwEAYFZ4EFAgIMB01vZGVsIFgwNgYJKoZIhvdj\nZAgCAQH/BCYwJKEiBCCrq6urq6urq6urq6urq6urq6urq6urq6urq6urq6urqzAK\nBggqhkjOPQQDAgNHADBEAiEAp7p4HhtFNPvXsUdo8o60X/7iRTJHqUqM015ZGGai\nbGkCH1/bmHsHKSxJe6jnkB9+9hqwQsBDwT2PK8HukuPnr0o=\n-----END CERTIFICATE-----\n",
+            "der": "MIIB/zCCAaagAwIBAgIIauIghrsNBNUwCgYIKoZIzj0EAwIwQTEcMBoGA1UEAwwTQ3J5cHRvIFRlc3QgUm9vdCBDQTEUMBIGA1UECgwLQ3J5cHRvIFRlc3QxCzAJBgNVBAYTAlNLMB4XDTI2MTIwNDE4NDY1OFoXDTI3MTIwNDE4NDY1OFowADBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABOxZn18wCmhXiF7WUxcyJMizPCgaF+eYYaFinHneg2j/PdoU5lCruKjVCXNNx6fPW+G3T/utuzPiQPqfE8QBtIajgcgwgcUwDAYDVR0TAQH/BAIwADAOBgNVHQ8BAf8EBAMCB4AwEAYDVR0lBAkwBwYFZ4EFCAMwHQYDVR0OBBYEFDUyNp3gvijhZJr6Vw0ZFeFoHF6pMDwGA1UdEQEB/wQyMDCkLjAsMRYwFAYFZ4EFAgEMC2lkOkZGRkZGMUQwMRIwEAYFZ4EFAgIMB01vZGVsIFgwNgYJKoZIhvdjZAgCAQH/BCYwJKEiBCCrq6urq6urq6urq6urq6urq6urq6urq6urq6urq6urqzAKBggqhkjOPQQDAgNHADBEAiEAp7p4HhtFNPvXsUdo8o60X/7iRTJHqUqM015ZGGaibGkCH1/bmHsHKSxJe6jnkB9+9hqwQsBDwT2PK8HukuPnr0o=",
+            "fingerprintSha256": "5c420a606ebec7f9687d3ec9ebae3b9e99cbccd5a0cebc90cec39977effa4422",
+            "fingerprintSha1": "fbf7499dd28d7a0501d6f27dcfc2571b668d41e1",
+            "subject": {
+                "commonName": null,
+                "organization": null,
+                "organizationalUnit": null,
+                "country": null,
+                "state": null,
+                "locality": null
+            },
+            "subjectString": "",
+            "issuer": {
+                "commonName": "Crypto Test Root CA",
+                "organization": "Crypto Test",
+                "organizationalUnit": null,
+                "country": "SK",
+                "state": null,
+                "locality": null
+            },
+            "commonName": null,
+            "dnsNames": [],
+            "extensions": [
+                {
+                    "oid": "2.5.29.19",
+                    "critical": true,
+                    "der": "3000"
+                },
+                {
+                    "oid": "2.5.29.15",
+                    "critical": true,
+                    "der": "03020780"
+                },
+                {
+                    "oid": "2.5.29.37",
+                    "critical": false,
+                    "der": "300706056781050803"
+                },
+                {
+                    "oid": "2.5.29.14",
+                    "critical": false,
+                    "der": "04143532369de0be28e1649afa570d1915e1681c5ea9"
+                },
+                {
+                    "oid": "2.5.29.17",
+                    "critical": true,
+                    "der": "3030a42e302c31163014060567810502010c0b69643a464646464631443031123010060567810502020c074d6f64656c2058"
+                },
+                {
+                    "oid": "1.2.840.113635.100.8.2",
+                    "critical": true,
+                    "der": "3024a1220420abababababababababababababababababababababababababababababababab"
+                }
+            ],
+            "version": 3,
+            "subjectIsEmpty": true,
+            "serialNumber": "6AE22086BB0D04D5",
+            "signatureAlgorithm": "ecdsa-with-SHA256",
+            "notBefore": 1796410018,
+            "notAfter": 1827946018,
+            "selfSigned": false,
+            "publicKey": {
+                "value": {
+                    "crv": "P-256",
+                    "kty": "EC",
+                    "x": "7FmfXzAKaFeIXtZTFzIkyLM8KBoX55hhoWKced6DaP8",
+                    "y": "PdoU5lCruKjVCXNNx6fPW-G3T_utuzPiQPqfE8QBtIY"
+                }
+            }
+        },
+        "tpmRoot": {
+            "input": "-----BEGIN CERTIFICATE-----\nMIIBuTCCAWCgAwIBAgIIJi4zYm2TPZAwCgYIKoZIzj0EAwIwQTEcMBoGA1UEAwwT\nQ3J5cHRvIFRlc3QgUm9vdCBDQTEUMBIGA1UECgwLQ3J5cHRvIFRlc3QxCzAJBgNV\nBAYTAlNLMB4XDTI2MTIwNDE4NDY1OFoXDTI3MTIwNDE4NDY1OFowQTEcMBoGA1UE\nAwwTQ3J5cHRvIFRlc3QgUm9vdCBDQTEUMBIGA1UECgwLQ3J5cHRvIFRlc3QxCzAJ\nBgNVBAYTAlNLMFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEwps722+83JebF88d\nfktCw7sAx0Xr+Kz2S4RP9bvQnITJQa2Yw7cFeoOdcupQHSDahDx9dVmLExdVJlE8\nILDMNqNCMEAwDwYDVR0TAQH/BAUwAwEB/zAOBgNVHQ8BAf8EBAMCAQYwHQYDVR0O\nBBYEFGyG+Lqrh8cC22aUTcTHETL/0+v8MAoGCCqGSM49BAMCA0cAMEQCIDXf9ihp\nk8I+6dBk+hk0XR2eBnV86bMTAcojtQeSUzCoAiBg5/ZbpkR2kGxzZLzp+YHfo4mM\nJ6vI3o2pUvKB6z2A9A==\n-----END CERTIFICATE-----\n",
+            "pem": "-----BEGIN CERTIFICATE-----\nMIIBuTCCAWCgAwIBAgIIJi4zYm2TPZAwCgYIKoZIzj0EAwIwQTEcMBoGA1UEAwwT\nQ3J5cHRvIFRlc3QgUm9vdCBDQTEUMBIGA1UECgwLQ3J5cHRvIFRlc3QxCzAJBgNV\nBAYTAlNLMB4XDTI2MTIwNDE4NDY1OFoXDTI3MTIwNDE4NDY1OFowQTEcMBoGA1UE\nAwwTQ3J5cHRvIFRlc3QgUm9vdCBDQTEUMBIGA1UECgwLQ3J5cHRvIFRlc3QxCzAJ\nBgNVBAYTAlNLMFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEwps722+83JebF88d\nfktCw7sAx0Xr+Kz2S4RP9bvQnITJQa2Yw7cFeoOdcupQHSDahDx9dVmLExdVJlE8\nILDMNqNCMEAwDwYDVR0TAQH/BAUwAwEB/zAOBgNVHQ8BAf8EBAMCAQYwHQYDVR0O\nBBYEFGyG+Lqrh8cC22aUTcTHETL/0+v8MAoGCCqGSM49BAMCA0cAMEQCIDXf9ihp\nk8I+6dBk+hk0XR2eBnV86bMTAcojtQeSUzCoAiBg5/ZbpkR2kGxzZLzp+YHfo4mM\nJ6vI3o2pUvKB6z2A9A==\n-----END CERTIFICATE-----\n",
+            "der": "MIIBuTCCAWCgAwIBAgIIJi4zYm2TPZAwCgYIKoZIzj0EAwIwQTEcMBoGA1UEAwwTQ3J5cHRvIFRlc3QgUm9vdCBDQTEUMBIGA1UECgwLQ3J5cHRvIFRlc3QxCzAJBgNVBAYTAlNLMB4XDTI2MTIwNDE4NDY1OFoXDTI3MTIwNDE4NDY1OFowQTEcMBoGA1UEAwwTQ3J5cHRvIFRlc3QgUm9vdCBDQTEUMBIGA1UECgwLQ3J5cHRvIFRlc3QxCzAJBgNVBAYTAlNLMFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEwps722+83JebF88dfktCw7sAx0Xr+Kz2S4RP9bvQnITJQa2Yw7cFeoOdcupQHSDahDx9dVmLExdVJlE8ILDMNqNCMEAwDwYDVR0TAQH/BAUwAwEB/zAOBgNVHQ8BAf8EBAMCAQYwHQYDVR0OBBYEFGyG+Lqrh8cC22aUTcTHETL/0+v8MAoGCCqGSM49BAMCA0cAMEQCIDXf9ihpk8I+6dBk+hk0XR2eBnV86bMTAcojtQeSUzCoAiBg5/ZbpkR2kGxzZLzp+YHfo4mMJ6vI3o2pUvKB6z2A9A==",
+            "fingerprintSha256": "37f5f18918c27e14fbec3a328764b3e6daf5d9ae075b297f7a1636a820addd02",
+            "fingerprintSha1": "6201bc0cdacba977446e9ccc08aef67418726320",
+            "subject": {
+                "commonName": "Crypto Test Root CA",
+                "organization": "Crypto Test",
+                "organizationalUnit": null,
+                "country": "SK",
+                "state": null,
+                "locality": null
+            },
+            "subjectString": "CN=Crypto Test Root CA, O=Crypto Test, C=SK",
+            "issuer": {
+                "commonName": "Crypto Test Root CA",
+                "organization": "Crypto Test",
+                "organizationalUnit": null,
+                "country": "SK",
+                "state": null,
+                "locality": null
+            },
+            "commonName": "Crypto Test Root CA",
+            "dnsNames": [],
+            "extensions": [
+                {
+                    "oid": "2.5.29.19",
+                    "critical": true,
+                    "der": "30030101ff"
+                },
+                {
+                    "oid": "2.5.29.15",
+                    "critical": true,
+                    "der": "03020106"
+                },
+                {
+                    "oid": "2.5.29.14",
+                    "critical": false,
+                    "der": "04146c86f8baab87c702db66944dc4c71132ffd3ebfc"
+                }
+            ],
+            "version": 3,
+            "subjectIsEmpty": false,
+            "serialNumber": "262E33626D933D90",
+            "signatureAlgorithm": "ecdsa-with-SHA256",
+            "notBefore": 1796410018,
+            "notAfter": 1827946018,
+            "selfSigned": true,
+            "publicKey": {
+                "value": {
+                    "crv": "P-256",
+                    "kty": "EC",
+                    "x": "wps722-83JebF88dfktCw7sAx0Xr-Kz2S4RP9bvQnIQ",
+                    "y": "yUGtmMO3BXqDnXLqUB0g2oQ8fXVZixMXVSZRPCCwzDY"
+                }
+            }
+        },
+        "selfSigned": {
+            "input": "-----BEGIN CERTIFICATE-----\nMIICBTCCAaugAwIBAgIILq4FDAeGQwQwCgYIKoZIzj0EAwIwUjEcMBoGA1UEAwwT\nY3J5cHRvLXRlc3QuZXhhbXBsZTEUMBIGA1UECgwLQ3J5cHRvIFRlc3QxCzAJBgNV\nBAYTAlNLMQ8wDQYDVQQLDAZVbml0IDcwHhcNMjYxMjA0MTg0NjU4WhcNMjcwMzA0\nMTg0NjU4WjBSMRwwGgYDVQQDDBNjcnlwdG8tdGVzdC5leGFtcGxlMRQwEgYDVQQK\nDAtDcnlwdG8gVGVzdDELMAkGA1UEBhMCU0sxDzANBgNVBAsMBlVuaXQgNzBZMBMG\nByqGSM49AgEGCCqGSM49AwEHA0IABOxte4UuIO8tfhrhl4Atbbt2ZH+pH5fTFIfL\n+rBSiV37zPnqYm142otFrlhls9PXKeX8Ehwe1CrStFu1D2QoT+SjazBpMAwGA1Ud\nEwEB/wQCMAAwDgYDVR0PAQH/BAQDAgeAMBMGA1UdJQQMMAoGCCsGAQUFBwMBMB0G\nA1UdDgQWBBSX8Frvqz6UfyreecmYWU3E6G37VzAVBgNVHREEDjAMggpvdS5leGFt\ncGxlMAoGCCqGSM49BAMCA0gAMEUCIHWwyV2MYLhyhoB3DkKeV3xEAvoxsTFTZ5k5\n5HZ94kt8AiEAl2uDYn+mpGAMr3n4UBulsRWfJPmUWQL4Ty8l0QiKmmo=\n-----END CERTIFICATE-----\n",
+            "pem": "-----BEGIN CERTIFICATE-----\nMIICBTCCAaugAwIBAgIILq4FDAeGQwQwCgYIKoZIzj0EAwIwUjEcMBoGA1UEAwwT\nY3J5cHRvLXRlc3QuZXhhbXBsZTEUMBIGA1UECgwLQ3J5cHRvIFRlc3QxCzAJBgNV\nBAYTAlNLMQ8wDQYDVQQLDAZVbml0IDcwHhcNMjYxMjA0MTg0NjU4WhcNMjcwMzA0\nMTg0NjU4WjBSMRwwGgYDVQQDDBNjcnlwdG8tdGVzdC5leGFtcGxlMRQwEgYDVQQK\nDAtDcnlwdG8gVGVzdDELMAkGA1UEBhMCU0sxDzANBgNVBAsMBlVuaXQgNzBZMBMG\nByqGSM49AgEGCCqGSM49AwEHA0IABOxte4UuIO8tfhrhl4Atbbt2ZH+pH5fTFIfL\n+rBSiV37zPnqYm142otFrlhls9PXKeX8Ehwe1CrStFu1D2QoT+SjazBpMAwGA1Ud\nEwEB/wQCMAAwDgYDVR0PAQH/BAQDAgeAMBMGA1UdJQQMMAoGCCsGAQUFBwMBMB0G\nA1UdDgQWBBSX8Frvqz6UfyreecmYWU3E6G37VzAVBgNVHREEDjAMggpvdS5leGFt\ncGxlMAoGCCqGSM49BAMCA0gAMEUCIHWwyV2MYLhyhoB3DkKeV3xEAvoxsTFTZ5k5\n5HZ94kt8AiEAl2uDYn+mpGAMr3n4UBulsRWfJPmUWQL4Ty8l0QiKmmo=\n-----END CERTIFICATE-----\n",
+            "der": "MIICBTCCAaugAwIBAgIILq4FDAeGQwQwCgYIKoZIzj0EAwIwUjEcMBoGA1UEAwwTY3J5cHRvLXRlc3QuZXhhbXBsZTEUMBIGA1UECgwLQ3J5cHRvIFRlc3QxCzAJBgNVBAYTAlNLMQ8wDQYDVQQLDAZVbml0IDcwHhcNMjYxMjA0MTg0NjU4WhcNMjcwMzA0MTg0NjU4WjBSMRwwGgYDVQQDDBNjcnlwdG8tdGVzdC5leGFtcGxlMRQwEgYDVQQKDAtDcnlwdG8gVGVzdDELMAkGA1UEBhMCU0sxDzANBgNVBAsMBlVuaXQgNzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABOxte4UuIO8tfhrhl4Atbbt2ZH+pH5fTFIfL+rBSiV37zPnqYm142otFrlhls9PXKeX8Ehwe1CrStFu1D2QoT+SjazBpMAwGA1UdEwEB/wQCMAAwDgYDVR0PAQH/BAQDAgeAMBMGA1UdJQQMMAoGCCsGAQUFBwMBMB0GA1UdDgQWBBSX8Frvqz6UfyreecmYWU3E6G37VzAVBgNVHREEDjAMggpvdS5leGFtcGxlMAoGCCqGSM49BAMCA0gAMEUCIHWwyV2MYLhyhoB3DkKeV3xEAvoxsTFTZ5k55HZ94kt8AiEAl2uDYn+mpGAMr3n4UBulsRWfJPmUWQL4Ty8l0QiKmmo=",
+            "fingerprintSha256": "d7f6743c94577a14eb7f30897a7468116eecd336ee34fffadc523bdfe41b35c1",
+            "fingerprintSha1": "57c0626a5784d2832f7459ef99e77423f47c962f",
+            "subject": {
+                "commonName": "crypto-test.example",
+                "organization": "Crypto Test",
+                "organizationalUnit": "Unit 7",
+                "country": "SK",
+                "state": null,
+                "locality": null
+            },
+            "subjectString": "CN=crypto-test.example, O=Crypto Test, OU=Unit 7, C=SK",
+            "issuer": {
+                "commonName": "crypto-test.example",
+                "organization": "Crypto Test",
+                "organizationalUnit": "Unit 7",
+                "country": "SK",
+                "state": null,
+                "locality": null
+            },
+            "commonName": "crypto-test.example",
+            "dnsNames": [
+                "ou.example"
+            ],
+            "extensions": [
+                {
+                    "oid": "2.5.29.19",
+                    "critical": true,
+                    "der": "3000"
+                },
+                {
+                    "oid": "2.5.29.15",
+                    "critical": true,
+                    "der": "03020780"
+                },
+                {
+                    "oid": "2.5.29.37",
+                    "critical": false,
+                    "der": "300a06082b06010505070301"
+                },
+                {
+                    "oid": "2.5.29.14",
+                    "critical": false,
+                    "der": "041497f05aefab3e947f2ade79c998594dc4e86dfb57"
+                },
+                {
+                    "oid": "2.5.29.17",
+                    "critical": false,
+                    "der": "300c820a6f752e6578616d706c65"
+                }
+            ],
+            "version": 3,
+            "subjectIsEmpty": false,
+            "serialNumber": "2EAE050C07864304",
+            "signatureAlgorithm": "ecdsa-with-SHA256",
+            "notBefore": 1796410018,
+            "notAfter": 1804186018,
+            "selfSigned": true,
+            "publicKey": {
+                "value": {
+                    "crv": "P-256",
+                    "kty": "EC",
+                    "x": "7G17hS4g7y1-GuGXgC1tu3Zkf6kfl9MUh8v6sFKJXfs",
+                    "y": "zPnqYm142otFrlhls9PXKeX8Ehwe1CrStFu1D2QoT-Q"
+                }
+            }
+        },
+        "fixture:ed25519": {
+            "input": "-----BEGIN CERTIFICATE-----\nMIIBpzCCAVmgAwIBAgIUVZEdsaaBYiwaQHB/P/Z+ssiYwNowBQYDK2VwMEkxJDAi\nBgNVBAMMG2VkMjU1MTkuY3J5cHRvLXRlc3QuZXhhbXBsZTEUMBIGA1UECgwLQ3J5\ncHRvIFRlc3QxCzAJBgNVBAYTAlNLMB4XDTI2MDcxMzExMTI1NVoXDTM2MDcxMDEx\nMTI1NVowSTEkMCIGA1UEAwwbZWQyNTUxOS5jcnlwdG8tdGVzdC5leGFtcGxlMRQw\nEgYDVQQKDAtDcnlwdG8gVGVzdDELMAkGA1UEBhMCU0swKjAFBgMrZXADIQBIP4Dk\nx8A1kvgP5K3z9ANBaE+qc6YP/Bv+U2y8jquyuqNTMFEwHQYDVR0OBBYEFM5BmI1P\n1BRLEjpbJs3Lfsc9FrPOMB8GA1UdIwQYMBaAFM5BmI1P1BRLEjpbJs3Lfsc9FrPO\nMA8GA1UdEwEB/wQFMAMBAf8wBQYDK2VwA0EAqtzwhy7UFGW1B9CmVoq9rnGZQUE8\nA2M2IqJTBubQruqEySORFdaAZHGSxiGCOImtXa7Vv24mkUeZWAkJ16U5AA==\n-----END CERTIFICATE-----\n",
+            "pem": "-----BEGIN CERTIFICATE-----\nMIIBpzCCAVmgAwIBAgIUVZEdsaaBYiwaQHB/P/Z+ssiYwNowBQYDK2VwMEkxJDAi\nBgNVBAMMG2VkMjU1MTkuY3J5cHRvLXRlc3QuZXhhbXBsZTEUMBIGA1UECgwLQ3J5\ncHRvIFRlc3QxCzAJBgNVBAYTAlNLMB4XDTI2MDcxMzExMTI1NVoXDTM2MDcxMDEx\nMTI1NVowSTEkMCIGA1UEAwwbZWQyNTUxOS5jcnlwdG8tdGVzdC5leGFtcGxlMRQw\nEgYDVQQKDAtDcnlwdG8gVGVzdDELMAkGA1UEBhMCU0swKjAFBgMrZXADIQBIP4Dk\nx8A1kvgP5K3z9ANBaE+qc6YP/Bv+U2y8jquyuqNTMFEwHQYDVR0OBBYEFM5BmI1P\n1BRLEjpbJs3Lfsc9FrPOMB8GA1UdIwQYMBaAFM5BmI1P1BRLEjpbJs3Lfsc9FrPO\nMA8GA1UdEwEB/wQFMAMBAf8wBQYDK2VwA0EAqtzwhy7UFGW1B9CmVoq9rnGZQUE8\nA2M2IqJTBubQruqEySORFdaAZHGSxiGCOImtXa7Vv24mkUeZWAkJ16U5AA==\n-----END CERTIFICATE-----\n",
+            "der": "MIIBpzCCAVmgAwIBAgIUVZEdsaaBYiwaQHB/P/Z+ssiYwNowBQYDK2VwMEkxJDAiBgNVBAMMG2VkMjU1MTkuY3J5cHRvLXRlc3QuZXhhbXBsZTEUMBIGA1UECgwLQ3J5cHRvIFRlc3QxCzAJBgNVBAYTAlNLMB4XDTI2MDcxMzExMTI1NVoXDTM2MDcxMDExMTI1NVowSTEkMCIGA1UEAwwbZWQyNTUxOS5jcnlwdG8tdGVzdC5leGFtcGxlMRQwEgYDVQQKDAtDcnlwdG8gVGVzdDELMAkGA1UEBhMCU0swKjAFBgMrZXADIQBIP4Dkx8A1kvgP5K3z9ANBaE+qc6YP/Bv+U2y8jquyuqNTMFEwHQYDVR0OBBYEFM5BmI1P1BRLEjpbJs3Lfsc9FrPOMB8GA1UdIwQYMBaAFM5BmI1P1BRLEjpbJs3Lfsc9FrPOMA8GA1UdEwEB/wQFMAMBAf8wBQYDK2VwA0EAqtzwhy7UFGW1B9CmVoq9rnGZQUE8A2M2IqJTBubQruqEySORFdaAZHGSxiGCOImtXa7Vv24mkUeZWAkJ16U5AA==",
+            "fingerprintSha256": "68c95dbe1f8a38f9b3e9f2d407c5d736b0cbcb41e15bc46f96839ed897bccac8",
+            "fingerprintSha1": "06992c05133d814beee4090fc73f6fb00dc18f18",
+            "subject": {
+                "commonName": "ed25519.crypto-test.example",
+                "organization": "Crypto Test",
+                "organizationalUnit": null,
+                "country": "SK",
+                "state": null,
+                "locality": null
+            },
+            "subjectString": "CN=ed25519.crypto-test.example, O=Crypto Test, C=SK",
+            "issuer": {
+                "commonName": "ed25519.crypto-test.example",
+                "organization": "Crypto Test",
+                "organizationalUnit": null,
+                "country": "SK",
+                "state": null,
+                "locality": null
+            },
+            "commonName": "ed25519.crypto-test.example",
+            "dnsNames": [],
+            "extensions": [
+                {
+                    "oid": "2.5.29.14",
+                    "critical": false,
+                    "der": "0414ce41988d4fd4144b123a5b26cdcb7ec73d16b3ce"
+                },
+                {
+                    "oid": "2.5.29.35",
+                    "critical": false,
+                    "der": "30168014ce41988d4fd4144b123a5b26cdcb7ec73d16b3ce"
+                },
+                {
+                    "oid": "2.5.29.19",
+                    "critical": true,
+                    "der": "30030101ff"
+                }
+            ],
+            "version": 3,
+            "subjectIsEmpty": false,
+            "serialNumber": "55911DB1A681622C1A40707F3FF67EB2C898C0DA",
+            "signatureAlgorithm": "ED25519",
+            "notBefore": 1783941175,
+            "notAfter": 2099301175,
+            "selfSigned": true,
+            "publicKey": {
+                "error": "The certificate carries a public key type this package does not support; expected RSA or EC."
+            }
+        },
+        "fixture:multi-cn": {
+            "input": "-----BEGIN CERTIFICATE-----\nMIIDbzCCAlegAwIBAgIUSwzn/+pbYIalystCHAlEhhpa1NYwDQYJKoZIhvcNAQEL\nBQAwRzEWMBQGA1UEAwwNZmlyc3QuZXhhbXBsZTEXMBUGA1UEAwwOc2Vjb25kLmV4\nYW1wbGUxFDASBgNVBAoMC0NyeXB0byBUZXN0MB4XDTI2MDcxMzExMjAyMFoXDTM2\nMDcxMDExMjAyMFowRzEWMBQGA1UEAwwNZmlyc3QuZXhhbXBsZTEXMBUGA1UEAwwO\nc2Vjb25kLmV4YW1wbGUxFDASBgNVBAoMC0NyeXB0byBUZXN0MIIBIjANBgkqhkiG\n9w0BAQEFAAOCAQ8AMIIBCgKCAQEAsHRmM1Q1uveIAAMLz4+EEWc3fEZToM5R/EoQ\nxaaLS73kdtEvowwje5SthMf/t1IWkgqXXJzCmdlWJVL/6N9Vq0R7na4lPkRcH93v\nCWCnwBPbRnhdjuNe1XqVFE1y2bHg205E1bV5WqH1LiOtFQmUKMljAk7obUTSNcDZ\n1i+OIPU52akRseG42JBazMMtuWSGQbsam4nGMDtgc44KlGK8UrcBha3396jkS0hq\nxfJi/QC9dz1C468e5i9sG6w1mYFrRJCyLg3ms/Mig9b44ZgLl7ujw+iaC94lEbqE\nBxOCctS4Ot+Zl2jPkULc6z+Ne7DtOZiF9MawLIAF1bQJWKI7rQIDAQABo1MwUTAd\nBgNVHQ4EFgQUr0HfFei3p26y346IaHaqUR41GRcwHwYDVR0jBBgwFoAUr0HfFei3\np26y346IaHaqUR41GRcwDwYDVR0TAQH/BAUwAwEB/zANBgkqhkiG9w0BAQsFAAOC\nAQEAFmRAc0rqT+/GuyfD6sh1zNAqNxu0Pqj3oIESi9ogNLst6bCia5ZZkd9b19Pl\nybkjJuwbA1MC7NqOj3p8zCbsp5b1TH8OJt64iJUlhNeEuT0r5gweyFYEve+UopBG\nnonp0x8cB7CWyutg+j4zYttcI3kh/bhJp/QDxK+FERNeFXd5le/CiUHq7tAbPEQY\n/1wvNopMI7iRKasBGOQPbuf9YBKW7LoX/VfOhxMQPQfShlEIXAG4jZXptlcuo2EZ\nKjpO3dF/t+zaitGNlK0z2fLlAou2G7id4aZQDgtojhT7EtpVbba7L9rqNQ35uSQW\nb56KvCud26vkaQrKRhh29+F5qw==\n-----END CERTIFICATE-----\n",
+            "pem": "-----BEGIN CERTIFICATE-----\nMIIDbzCCAlegAwIBAgIUSwzn/+pbYIalystCHAlEhhpa1NYwDQYJKoZIhvcNAQEL\nBQAwRzEWMBQGA1UEAwwNZmlyc3QuZXhhbXBsZTEXMBUGA1UEAwwOc2Vjb25kLmV4\nYW1wbGUxFDASBgNVBAoMC0NyeXB0byBUZXN0MB4XDTI2MDcxMzExMjAyMFoXDTM2\nMDcxMDExMjAyMFowRzEWMBQGA1UEAwwNZmlyc3QuZXhhbXBsZTEXMBUGA1UEAwwO\nc2Vjb25kLmV4YW1wbGUxFDASBgNVBAoMC0NyeXB0byBUZXN0MIIBIjANBgkqhkiG\n9w0BAQEFAAOCAQ8AMIIBCgKCAQEAsHRmM1Q1uveIAAMLz4+EEWc3fEZToM5R/EoQ\nxaaLS73kdtEvowwje5SthMf/t1IWkgqXXJzCmdlWJVL/6N9Vq0R7na4lPkRcH93v\nCWCnwBPbRnhdjuNe1XqVFE1y2bHg205E1bV5WqH1LiOtFQmUKMljAk7obUTSNcDZ\n1i+OIPU52akRseG42JBazMMtuWSGQbsam4nGMDtgc44KlGK8UrcBha3396jkS0hq\nxfJi/QC9dz1C468e5i9sG6w1mYFrRJCyLg3ms/Mig9b44ZgLl7ujw+iaC94lEbqE\nBxOCctS4Ot+Zl2jPkULc6z+Ne7DtOZiF9MawLIAF1bQJWKI7rQIDAQABo1MwUTAd\nBgNVHQ4EFgQUr0HfFei3p26y346IaHaqUR41GRcwHwYDVR0jBBgwFoAUr0HfFei3\np26y346IaHaqUR41GRcwDwYDVR0TAQH/BAUwAwEB/zANBgkqhkiG9w0BAQsFAAOC\nAQEAFmRAc0rqT+/GuyfD6sh1zNAqNxu0Pqj3oIESi9ogNLst6bCia5ZZkd9b19Pl\nybkjJuwbA1MC7NqOj3p8zCbsp5b1TH8OJt64iJUlhNeEuT0r5gweyFYEve+UopBG\nnonp0x8cB7CWyutg+j4zYttcI3kh/bhJp/QDxK+FERNeFXd5le/CiUHq7tAbPEQY\n/1wvNopMI7iRKasBGOQPbuf9YBKW7LoX/VfOhxMQPQfShlEIXAG4jZXptlcuo2EZ\nKjpO3dF/t+zaitGNlK0z2fLlAou2G7id4aZQDgtojhT7EtpVbba7L9rqNQ35uSQW\nb56KvCud26vkaQrKRhh29+F5qw==\n-----END CERTIFICATE-----\n",
+            "der": "MIIDbzCCAlegAwIBAgIUSwzn/+pbYIalystCHAlEhhpa1NYwDQYJKoZIhvcNAQELBQAwRzEWMBQGA1UEAwwNZmlyc3QuZXhhbXBsZTEXMBUGA1UEAwwOc2Vjb25kLmV4YW1wbGUxFDASBgNVBAoMC0NyeXB0byBUZXN0MB4XDTI2MDcxMzExMjAyMFoXDTM2MDcxMDExMjAyMFowRzEWMBQGA1UEAwwNZmlyc3QuZXhhbXBsZTEXMBUGA1UEAwwOc2Vjb25kLmV4YW1wbGUxFDASBgNVBAoMC0NyeXB0byBUZXN0MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAsHRmM1Q1uveIAAMLz4+EEWc3fEZToM5R/EoQxaaLS73kdtEvowwje5SthMf/t1IWkgqXXJzCmdlWJVL/6N9Vq0R7na4lPkRcH93vCWCnwBPbRnhdjuNe1XqVFE1y2bHg205E1bV5WqH1LiOtFQmUKMljAk7obUTSNcDZ1i+OIPU52akRseG42JBazMMtuWSGQbsam4nGMDtgc44KlGK8UrcBha3396jkS0hqxfJi/QC9dz1C468e5i9sG6w1mYFrRJCyLg3ms/Mig9b44ZgLl7ujw+iaC94lEbqEBxOCctS4Ot+Zl2jPkULc6z+Ne7DtOZiF9MawLIAF1bQJWKI7rQIDAQABo1MwUTAdBgNVHQ4EFgQUr0HfFei3p26y346IaHaqUR41GRcwHwYDVR0jBBgwFoAUr0HfFei3p26y346IaHaqUR41GRcwDwYDVR0TAQH/BAUwAwEB/zANBgkqhkiG9w0BAQsFAAOCAQEAFmRAc0rqT+/GuyfD6sh1zNAqNxu0Pqj3oIESi9ogNLst6bCia5ZZkd9b19PlybkjJuwbA1MC7NqOj3p8zCbsp5b1TH8OJt64iJUlhNeEuT0r5gweyFYEve+UopBGnonp0x8cB7CWyutg+j4zYttcI3kh/bhJp/QDxK+FERNeFXd5le/CiUHq7tAbPEQY/1wvNopMI7iRKasBGOQPbuf9YBKW7LoX/VfOhxMQPQfShlEIXAG4jZXptlcuo2EZKjpO3dF/t+zaitGNlK0z2fLlAou2G7id4aZQDgtojhT7EtpVbba7L9rqNQ35uSQWb56KvCud26vkaQrKRhh29+F5qw==",
+            "fingerprintSha256": "76cd34bf268912a693db3694c4774bf1efbf5d119c6f29c2828dbefd06391bb9",
+            "fingerprintSha1": "e7207cc56059a0ba4b49993fc9f11184ef049c20",
+            "subject": {
+                "commonName": "first.example",
+                "organization": "Crypto Test",
+                "organizationalUnit": null,
+                "country": null,
+                "state": null,
+                "locality": null
+            },
+            "subjectString": "CN=first.example, O=Crypto Test",
+            "issuer": {
+                "commonName": "first.example",
+                "organization": "Crypto Test",
+                "organizationalUnit": null,
+                "country": null,
+                "state": null,
+                "locality": null
+            },
+            "commonName": "first.example",
+            "dnsNames": [],
+            "extensions": [
+                {
+                    "oid": "2.5.29.14",
+                    "critical": false,
+                    "der": "0414af41df15e8b7a76eb2df8e886876aa511e351917"
+                },
+                {
+                    "oid": "2.5.29.35",
+                    "critical": false,
+                    "der": "30168014af41df15e8b7a76eb2df8e886876aa511e351917"
+                },
+                {
+                    "oid": "2.5.29.19",
+                    "critical": true,
+                    "der": "30030101ff"
+                }
+            ],
+            "version": 3,
+            "subjectIsEmpty": false,
+            "serialNumber": "4B0CE7FFEA5B6086A5CACB421C0944861A5AD4D6",
+            "signatureAlgorithm": "sha256WithRSAEncryption",
+            "notBefore": 1783941620,
+            "notAfter": 2099301620,
+            "selfSigned": true,
+            "publicKey": {
+                "value": {
+                    "e": "AQAB",
+                    "kty": "RSA",
+                    "n": "sHRmM1Q1uveIAAMLz4-EEWc3fEZToM5R_EoQxaaLS73kdtEvowwje5SthMf_t1IWkgqXXJzCmdlWJVL_6N9Vq0R7na4lPkRcH93vCWCnwBPbRnhdjuNe1XqVFE1y2bHg205E1bV5WqH1LiOtFQmUKMljAk7obUTSNcDZ1i-OIPU52akRseG42JBazMMtuWSGQbsam4nGMDtgc44KlGK8UrcBha3396jkS0hqxfJi_QC9dz1C468e5i9sG6w1mYFrRJCyLg3ms_Mig9b44ZgLl7ujw-iaC94lEbqEBxOCctS4Ot-Zl2jPkULc6z-Ne7DtOZiF9MawLIAF1bQJWKI7rQ"
+                }
+            }
+        },
+        "fixture:unknown-key-algorithm": {
+            "input": "-----BEGIN CERTIFICATE-----\nMIICaDCCAdGgAwIBAgIUMxd0pKa70Y7XKqmgau164aMn7L4wDQYJKoZIhvcNAQEL\nBQAwRjEhMB8GA1UEAwwYd2Vhay5jcnlwdG8tdGVzdC5leGFtcGxlMRQwEgYDVQQK\nDAtDcnlwdG8gVGVzdDELMAkGA1UEBhMCU0swHhcNMjYwNzEzMTExMjU1WhcNMzYw\nNzEwMTExMjU1WjBGMSEwHwYDVQQDDBh3ZWFrLmNyeXB0by10ZXN0LmV4YW1wbGUx\nFDASBgNVBAoMC0NyeXB0byBUZXN0MQswCQYDVQQGEwJTSzCBnzANBgkqhkiG9w0B\nAX8FAAOBjQAwgYkCgYEAoclt76z/waWCoTBzvXmUpLf6PKP/atNgCX3kE/t5W80O\n8Qtu/GeCs8w5LB1lDkQ3p4a8Be5tHdsARg5kCE+oGy+K5yvfbeTTKOqpGyRxMRAU\nUPOO5JbzFcvRlzfRXtyZGMAL6Oy4sILqKq/YVLBRZ4K0yEOb0b9pTEfOX3S1YNUC\nAwEAAaNTMFEwHQYDVR0OBBYEFJBdxAnQAjbLKtgLxqUaX/cmDdr7MB8GA1UdIwQY\nMBaAFJBdxAnQAjbLKtgLxqUaX/cmDdr7MA8GA1UdEwEB/wQFMAMBAf8wDQYJKoZI\nhvcNAQELBQADgYEARTLRAy6ftT8BaX64LFm6z9eiehBXRH17qlIFYEWfvgo+3NNB\n6bK8dvINvIpRzE/ZpvbsMPhseJWhxsWH8a+ZIqrzAKR9+mKlXErA+vH1Yz9xdhIB\n80xyagfoV+7wuCRUS3ylUQAJ9mTo4w3xtThg24ZrokyXDuwXx5kZge7omLs=\n-----END CERTIFICATE-----\n",
+            "pem": "-----BEGIN CERTIFICATE-----\nMIICaDCCAdGgAwIBAgIUMxd0pKa70Y7XKqmgau164aMn7L4wDQYJKoZIhvcNAQEL\nBQAwRjEhMB8GA1UEAwwYd2Vhay5jcnlwdG8tdGVzdC5leGFtcGxlMRQwEgYDVQQK\nDAtDcnlwdG8gVGVzdDELMAkGA1UEBhMCU0swHhcNMjYwNzEzMTExMjU1WhcNMzYw\nNzEwMTExMjU1WjBGMSEwHwYDVQQDDBh3ZWFrLmNyeXB0by10ZXN0LmV4YW1wbGUx\nFDASBgNVBAoMC0NyeXB0byBUZXN0MQswCQYDVQQGEwJTSzCBnzANBgkqhkiG9w0B\nAX8FAAOBjQAwgYkCgYEAoclt76z/waWCoTBzvXmUpLf6PKP/atNgCX3kE/t5W80O\n8Qtu/GeCs8w5LB1lDkQ3p4a8Be5tHdsARg5kCE+oGy+K5yvfbeTTKOqpGyRxMRAU\nUPOO5JbzFcvRlzfRXtyZGMAL6Oy4sILqKq/YVLBRZ4K0yEOb0b9pTEfOX3S1YNUC\nAwEAAaNTMFEwHQYDVR0OBBYEFJBdxAnQAjbLKtgLxqUaX/cmDdr7MB8GA1UdIwQY\nMBaAFJBdxAnQAjbLKtgLxqUaX/cmDdr7MA8GA1UdEwEB/wQFMAMBAf8wDQYJKoZI\nhvcNAQELBQADgYEARTLRAy6ftT8BaX64LFm6z9eiehBXRH17qlIFYEWfvgo+3NNB\n6bK8dvINvIpRzE/ZpvbsMPhseJWhxsWH8a+ZIqrzAKR9+mKlXErA+vH1Yz9xdhIB\n80xyagfoV+7wuCRUS3ylUQAJ9mTo4w3xtThg24ZrokyXDuwXx5kZge7omLs=\n-----END CERTIFICATE-----\n",
+            "der": "MIICaDCCAdGgAwIBAgIUMxd0pKa70Y7XKqmgau164aMn7L4wDQYJKoZIhvcNAQELBQAwRjEhMB8GA1UEAwwYd2Vhay5jcnlwdG8tdGVzdC5leGFtcGxlMRQwEgYDVQQKDAtDcnlwdG8gVGVzdDELMAkGA1UEBhMCU0swHhcNMjYwNzEzMTExMjU1WhcNMzYwNzEwMTExMjU1WjBGMSEwHwYDVQQDDBh3ZWFrLmNyeXB0by10ZXN0LmV4YW1wbGUxFDASBgNVBAoMC0NyeXB0byBUZXN0MQswCQYDVQQGEwJTSzCBnzANBgkqhkiG9w0BAX8FAAOBjQAwgYkCgYEAoclt76z/waWCoTBzvXmUpLf6PKP/atNgCX3kE/t5W80O8Qtu/GeCs8w5LB1lDkQ3p4a8Be5tHdsARg5kCE+oGy+K5yvfbeTTKOqpGyRxMRAUUPOO5JbzFcvRlzfRXtyZGMAL6Oy4sILqKq/YVLBRZ4K0yEOb0b9pTEfOX3S1YNUCAwEAAaNTMFEwHQYDVR0OBBYEFJBdxAnQAjbLKtgLxqUaX/cmDdr7MB8GA1UdIwQYMBaAFJBdxAnQAjbLKtgLxqUaX/cmDdr7MA8GA1UdEwEB/wQFMAMBAf8wDQYJKoZIhvcNAQELBQADgYEARTLRAy6ftT8BaX64LFm6z9eiehBXRH17qlIFYEWfvgo+3NNB6bK8dvINvIpRzE/ZpvbsMPhseJWhxsWH8a+ZIqrzAKR9+mKlXErA+vH1Yz9xdhIB80xyagfoV+7wuCRUS3ylUQAJ9mTo4w3xtThg24ZrokyXDuwXx5kZge7omLs=",
+            "fingerprintSha256": "c892e3fc5e4b0273f83bca01581246b1c608b99a418f93ac71ba6d0046cb8c4f",
+            "fingerprintSha1": "9af19225a63ec31ffe93b932af344bdc39681b2c",
+            "subject": {
+                "commonName": "weak.crypto-test.example",
+                "organization": "Crypto Test",
+                "organizationalUnit": null,
+                "country": "SK",
+                "state": null,
+                "locality": null
+            },
+            "subjectString": "CN=weak.crypto-test.example, O=Crypto Test, C=SK",
+            "issuer": {
+                "commonName": "weak.crypto-test.example",
+                "organization": "Crypto Test",
+                "organizationalUnit": null,
+                "country": "SK",
+                "state": null,
+                "locality": null
+            },
+            "commonName": "weak.crypto-test.example",
+            "dnsNames": [],
+            "extensions": [
+                {
+                    "oid": "2.5.29.14",
+                    "critical": false,
+                    "der": "0414905dc409d00236cb2ad80bc6a51a5ff7260ddafb"
+                },
+                {
+                    "oid": "2.5.29.35",
+                    "critical": false,
+                    "der": "30168014905dc409d00236cb2ad80bc6a51a5ff7260ddafb"
+                },
+                {
+                    "oid": "2.5.29.19",
+                    "critical": true,
+                    "der": "30030101ff"
+                }
+            ],
+            "version": 3,
+            "subjectIsEmpty": false,
+            "serialNumber": "331774A4A6BBD18ED72AA9A06AED7AE1A327ECBE",
+            "signatureAlgorithm": "sha256WithRSAEncryption",
+            "notBefore": 1783941175,
+            "notAfter": 2099301175,
+            "selfSigned": false,
+            "publicKey": {
+                "error": "The certificate carries a public key type this package does not support; expected RSA or EC."
+            }
+        },
+        "fixture:v1": {
+            "input": "-----BEGIN CERTIFICATE-----\nMIIBhDCCASsCFFXd2ska0UOhnqV1OJiYRhlaaz1ZMAoGCCqGSM49BAMCMEQxHzAd\nBgNVBAMMFnYxLmNyeXB0by10ZXN0LmV4YW1wbGUxFDASBgNVBAoMC0NyeXB0byBU\nZXN0MQswCQYDVQQGEwJTSzAgFw0yNjA3MTMxMzIyNTZaGA8yMTI2MDYxOTEzMjI1\nNlowRDEfMB0GA1UEAwwWdjEuY3J5cHRvLXRlc3QuZXhhbXBsZTEUMBIGA1UECgwL\nQ3J5cHRvIFRlc3QxCzAJBgNVBAYTAlNLMFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcD\nQgAEmYUhlXGiVHOfV1L6GB53INQm8Bez1Gu9zDGPplNDtBPInfXAlEe49RHYbkR6\n4QywS7p59yRoeYGDb6WkzLq+pjAKBggqhkjOPQQDAgNHADBEAiBGsgxZr63BhnOw\nRMLG3UGJlPSJnsm921hhxZccw1G+6gIgfmi6kkBgA6c+WtsY4NQaUxMz+epDKawU\nT6ZDAfLy3RE=\n-----END CERTIFICATE-----\n",
+            "pem": "-----BEGIN CERTIFICATE-----\nMIIBhDCCASsCFFXd2ska0UOhnqV1OJiYRhlaaz1ZMAoGCCqGSM49BAMCMEQxHzAd\nBgNVBAMMFnYxLmNyeXB0by10ZXN0LmV4YW1wbGUxFDASBgNVBAoMC0NyeXB0byBU\nZXN0MQswCQYDVQQGEwJTSzAgFw0yNjA3MTMxMzIyNTZaGA8yMTI2MDYxOTEzMjI1\nNlowRDEfMB0GA1UEAwwWdjEuY3J5cHRvLXRlc3QuZXhhbXBsZTEUMBIGA1UECgwL\nQ3J5cHRvIFRlc3QxCzAJBgNVBAYTAlNLMFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcD\nQgAEmYUhlXGiVHOfV1L6GB53INQm8Bez1Gu9zDGPplNDtBPInfXAlEe49RHYbkR6\n4QywS7p59yRoeYGDb6WkzLq+pjAKBggqhkjOPQQDAgNHADBEAiBGsgxZr63BhnOw\nRMLG3UGJlPSJnsm921hhxZccw1G+6gIgfmi6kkBgA6c+WtsY4NQaUxMz+epDKawU\nT6ZDAfLy3RE=\n-----END CERTIFICATE-----\n",
+            "der": "MIIBhDCCASsCFFXd2ska0UOhnqV1OJiYRhlaaz1ZMAoGCCqGSM49BAMCMEQxHzAdBgNVBAMMFnYxLmNyeXB0by10ZXN0LmV4YW1wbGUxFDASBgNVBAoMC0NyeXB0byBUZXN0MQswCQYDVQQGEwJTSzAgFw0yNjA3MTMxMzIyNTZaGA8yMTI2MDYxOTEzMjI1NlowRDEfMB0GA1UEAwwWdjEuY3J5cHRvLXRlc3QuZXhhbXBsZTEUMBIGA1UECgwLQ3J5cHRvIFRlc3QxCzAJBgNVBAYTAlNLMFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEmYUhlXGiVHOfV1L6GB53INQm8Bez1Gu9zDGPplNDtBPInfXAlEe49RHYbkR64QywS7p59yRoeYGDb6WkzLq+pjAKBggqhkjOPQQDAgNHADBEAiBGsgxZr63BhnOwRMLG3UGJlPSJnsm921hhxZccw1G+6gIgfmi6kkBgA6c+WtsY4NQaUxMz+epDKawUT6ZDAfLy3RE=",
+            "fingerprintSha256": "a4350e0624a5612e77d8385cf3f0047427e319b85c7d4758031649b10bada7dd",
+            "fingerprintSha1": "705e9f9de9452fcf9d54e91c3ce6c5847bd32c1e",
+            "subject": {
+                "commonName": "v1.crypto-test.example",
+                "organization": "Crypto Test",
+                "organizationalUnit": null,
+                "country": "SK",
+                "state": null,
+                "locality": null
+            },
+            "subjectString": "CN=v1.crypto-test.example, O=Crypto Test, C=SK",
+            "issuer": {
+                "commonName": "v1.crypto-test.example",
+                "organization": "Crypto Test",
+                "organizationalUnit": null,
+                "country": "SK",
+                "state": null,
+                "locality": null
+            },
+            "commonName": "v1.crypto-test.example",
+            "dnsNames": [],
+            "extensions": [],
+            "version": 1,
+            "subjectIsEmpty": false,
+            "serialNumber": "55DDDAC91AD143A19EA57538989846195A6B3D59",
+            "signatureAlgorithm": "ecdsa-with-SHA256",
+            "notBefore": 1783948976,
+            "notAfter": 4937548976,
+            "selfSigned": true,
+            "publicKey": {
+                "value": {
+                    "crv": "P-256",
+                    "kty": "EC",
+                    "x": "mYUhlXGiVHOfV1L6GB53INQm8Bez1Gu9zDGPplNDtBM",
+                    "y": "yJ31wJRHuPUR2G5EeuEMsEu6efckaHmBg2-lpMy6vqY"
+                }
+            }
+        },
+        "fixture:weak-1024": {
+            "input": "-----BEGIN CERTIFICATE-----\nMIICaDCCAdGgAwIBAgIUMxd0pKa70Y7XKqmgau164aMn7L4wDQYJKoZIhvcNAQEL\nBQAwRjEhMB8GA1UEAwwYd2Vhay5jcnlwdG8tdGVzdC5leGFtcGxlMRQwEgYDVQQK\nDAtDcnlwdG8gVGVzdDELMAkGA1UEBhMCU0swHhcNMjYwNzEzMTExMjU1WhcNMzYw\nNzEwMTExMjU1WjBGMSEwHwYDVQQDDBh3ZWFrLmNyeXB0by10ZXN0LmV4YW1wbGUx\nFDASBgNVBAoMC0NyeXB0byBUZXN0MQswCQYDVQQGEwJTSzCBnzANBgkqhkiG9w0B\nAQEFAAOBjQAwgYkCgYEAoclt76z/waWCoTBzvXmUpLf6PKP/atNgCX3kE/t5W80O\n8Qtu/GeCs8w5LB1lDkQ3p4a8Be5tHdsARg5kCE+oGy+K5yvfbeTTKOqpGyRxMRAU\nUPOO5JbzFcvRlzfRXtyZGMAL6Oy4sILqKq/YVLBRZ4K0yEOb0b9pTEfOX3S1YNUC\nAwEAAaNTMFEwHQYDVR0OBBYEFJBdxAnQAjbLKtgLxqUaX/cmDdr7MB8GA1UdIwQY\nMBaAFJBdxAnQAjbLKtgLxqUaX/cmDdr7MA8GA1UdEwEB/wQFMAMBAf8wDQYJKoZI\nhvcNAQELBQADgYEARTLRAy6ftT8BaX64LFm6z9eiehBXRH17qlIFYEWfvgo+3NNB\n6bK8dvINvIpRzE/ZpvbsMPhseJWhxsWH8a+ZIqrzAKR9+mKlXErA+vH1Yz9xdhIB\n80xyagfoV+7wuCRUS3ylUQAJ9mTo4w3xtThg24ZrokyXDuwXx5kZge7omLs=\n-----END CERTIFICATE-----\n",
+            "pem": "-----BEGIN CERTIFICATE-----\nMIICaDCCAdGgAwIBAgIUMxd0pKa70Y7XKqmgau164aMn7L4wDQYJKoZIhvcNAQEL\nBQAwRjEhMB8GA1UEAwwYd2Vhay5jcnlwdG8tdGVzdC5leGFtcGxlMRQwEgYDVQQK\nDAtDcnlwdG8gVGVzdDELMAkGA1UEBhMCU0swHhcNMjYwNzEzMTExMjU1WhcNMzYw\nNzEwMTExMjU1WjBGMSEwHwYDVQQDDBh3ZWFrLmNyeXB0by10ZXN0LmV4YW1wbGUx\nFDASBgNVBAoMC0NyeXB0byBUZXN0MQswCQYDVQQGEwJTSzCBnzANBgkqhkiG9w0B\nAQEFAAOBjQAwgYkCgYEAoclt76z/waWCoTBzvXmUpLf6PKP/atNgCX3kE/t5W80O\n8Qtu/GeCs8w5LB1lDkQ3p4a8Be5tHdsARg5kCE+oGy+K5yvfbeTTKOqpGyRxMRAU\nUPOO5JbzFcvRlzfRXtyZGMAL6Oy4sILqKq/YVLBRZ4K0yEOb0b9pTEfOX3S1YNUC\nAwEAAaNTMFEwHQYDVR0OBBYEFJBdxAnQAjbLKtgLxqUaX/cmDdr7MB8GA1UdIwQY\nMBaAFJBdxAnQAjbLKtgLxqUaX/cmDdr7MA8GA1UdEwEB/wQFMAMBAf8wDQYJKoZI\nhvcNAQELBQADgYEARTLRAy6ftT8BaX64LFm6z9eiehBXRH17qlIFYEWfvgo+3NNB\n6bK8dvINvIpRzE/ZpvbsMPhseJWhxsWH8a+ZIqrzAKR9+mKlXErA+vH1Yz9xdhIB\n80xyagfoV+7wuCRUS3ylUQAJ9mTo4w3xtThg24ZrokyXDuwXx5kZge7omLs=\n-----END CERTIFICATE-----\n",
+            "der": "MIICaDCCAdGgAwIBAgIUMxd0pKa70Y7XKqmgau164aMn7L4wDQYJKoZIhvcNAQELBQAwRjEhMB8GA1UEAwwYd2Vhay5jcnlwdG8tdGVzdC5leGFtcGxlMRQwEgYDVQQKDAtDcnlwdG8gVGVzdDELMAkGA1UEBhMCU0swHhcNMjYwNzEzMTExMjU1WhcNMzYwNzEwMTExMjU1WjBGMSEwHwYDVQQDDBh3ZWFrLmNyeXB0by10ZXN0LmV4YW1wbGUxFDASBgNVBAoMC0NyeXB0byBUZXN0MQswCQYDVQQGEwJTSzCBnzANBgkqhkiG9w0BAQEFAAOBjQAwgYkCgYEAoclt76z/waWCoTBzvXmUpLf6PKP/atNgCX3kE/t5W80O8Qtu/GeCs8w5LB1lDkQ3p4a8Be5tHdsARg5kCE+oGy+K5yvfbeTTKOqpGyRxMRAUUPOO5JbzFcvRlzfRXtyZGMAL6Oy4sILqKq/YVLBRZ4K0yEOb0b9pTEfOX3S1YNUCAwEAAaNTMFEwHQYDVR0OBBYEFJBdxAnQAjbLKtgLxqUaX/cmDdr7MB8GA1UdIwQYMBaAFJBdxAnQAjbLKtgLxqUaX/cmDdr7MA8GA1UdEwEB/wQFMAMBAf8wDQYJKoZIhvcNAQELBQADgYEARTLRAy6ftT8BaX64LFm6z9eiehBXRH17qlIFYEWfvgo+3NNB6bK8dvINvIpRzE/ZpvbsMPhseJWhxsWH8a+ZIqrzAKR9+mKlXErA+vH1Yz9xdhIB80xyagfoV+7wuCRUS3ylUQAJ9mTo4w3xtThg24ZrokyXDuwXx5kZge7omLs=",
+            "fingerprintSha256": "a8ce9ce0e684fed52ee16df965b88b9fac3023ae932c638794a195971d20d18e",
+            "fingerprintSha1": "963710f2db194701fcf2f4ef9e60382c17a90d4f",
+            "subject": {
+                "commonName": "weak.crypto-test.example",
+                "organization": "Crypto Test",
+                "organizationalUnit": null,
+                "country": "SK",
+                "state": null,
+                "locality": null
+            },
+            "subjectString": "CN=weak.crypto-test.example, O=Crypto Test, C=SK",
+            "issuer": {
+                "commonName": "weak.crypto-test.example",
+                "organization": "Crypto Test",
+                "organizationalUnit": null,
+                "country": "SK",
+                "state": null,
+                "locality": null
+            },
+            "commonName": "weak.crypto-test.example",
+            "dnsNames": [],
+            "extensions": [
+                {
+                    "oid": "2.5.29.14",
+                    "critical": false,
+                    "der": "0414905dc409d00236cb2ad80bc6a51a5ff7260ddafb"
+                },
+                {
+                    "oid": "2.5.29.35",
+                    "critical": false,
+                    "der": "30168014905dc409d00236cb2ad80bc6a51a5ff7260ddafb"
+                },
+                {
+                    "oid": "2.5.29.19",
+                    "critical": true,
+                    "der": "30030101ff"
+                }
+            ],
+            "version": 3,
+            "subjectIsEmpty": false,
+            "serialNumber": "331774A4A6BBD18ED72AA9A06AED7AE1A327ECBE",
+            "signatureAlgorithm": "sha256WithRSAEncryption",
+            "notBefore": 1783941175,
+            "notAfter": 2099301175,
+            "selfSigned": true,
+            "publicKey": {
+                "error": "The RSA key must be at least 2048 bits; got [1024]."
+            }
+        }
+    },
+    "signedBy": [
+        {
+            "certificate": "leaf",
+            "issuer": "intermediate",
+            "signed": true
+        },
+        {
+            "certificate": "intermediate",
+            "issuer": "root",
+            "signed": true
+        },
+        {
+            "certificate": "leaf",
+            "issuer": "root",
+            "signed": false
+        },
+        {
+            "certificate": "root",
+            "issuer": "root",
+            "signed": true
+        },
+        {
+            "certificate": "tpmLeaf",
+            "issuer": "tpmRoot",
+            "signed": true
+        },
+        {
+            "certificate": "tpmLeaf",
+            "issuer": "root",
+            "signed": false
+        },
+        {
+            "certificate": "fixture:weak-1024",
+            "issuer": "fixture:weak-1024",
+            "signed": true
+        },
+        {
+            "certificate": "fixture:ed25519",
+            "issuer": "fixture:ed25519",
+            "signed": true
+        },
+        {
+            "certificate": "fixture:v1",
+            "issuer": "fixture:v1",
+            "signed": true
+        }
+    ],
+    "chain": {
+        "linked": true,
+        "broken": false,
+        "fingerprints": [
+            "d68fd9c3d27c605fce42fa55e25aacd130b8736686fe5df1b03a5ef4a4c5ca9a",
+            "03fad5a2542e7b0ad5e30f26a42a4efe88d6f79db635766c2ec800242b50e9fe",
+            "2df2bd13c45e95d13e7c251af40abe5294f200ee00df7e634508c760e5aa6a34"
+        ],
+        "fingerprintsSha1": [
+            "fc1135a02b6a05424129b66505ebb8b5e3cc8b1c",
+            "cb73133463581a02f54148de570086b2375c92ee",
+            "3558230735d03027767ff6dcae2e6155417d119d"
+        ],
+        "pemBundle": "-----BEGIN CERTIFICATE-----\nMIICzjCCAnWgAwIBAgIIV9DOFl3IbK0wCgYIKoZIzj0EAwIwSzEmMCQGA1UEAwwd\nQ3J5cHRvIFRlc3QgSW50ZXJtZWRpYXRlIENBIDExFDASBgNVBAoMC0NyeXB0byBU\nZXN0MQswCQYDVQQGEwJTSzAeFw0yNjEyMDQxODQ2NThaFw0yNzEyMDQxODQ2NTha\nMEYxITAfBgNVBAMMGGxlYWYuY3J5cHRvLXRlc3QuZXhhbXBsZTEUMBIGA1UECgwL\nQ3J5cHRvIFRlc3QxCzAJBgNVBAYTAlNLMIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8A\nMIIBCgKCAQEApK/lPCPeVYv2q+PFln7j2v4Q0AIlMDe9kS4xN4OGxWTdrFV9GOUD\nLauffmnucW1lZOT/oEM4eUt2kPcjLwPhcWmdK3EGg+TaMM8K8L/AViVuWJ4A0+Qy\nLIyvk+yOQlj9ZzQtZbP7tT3XlfapczWxvcMZBvUlDFk2OPeRAdcdzXg804+QvDCN\nWZvPJFn8QmZ/EgsneMMD9gXwBwwR9RTkLpGSU1QolSwwxVisD53S+HZPJUoGcH5P\n4deeIDx/T89CA0i6GDfGk7JYmDSjC07lwr99GOBXO1qa2ER/zEil3aSVOhbmtFCa\niCdAIy0fv4zqaa37RWmgTG0kQ1T5nfdKywIDAQABo30wezAMBgNVHRMBAf8EAjAA\nMA4GA1UdDwEB/wQEAwIHgDATBgNVHSUEDDAKBggrBgEFBQcDATAdBgNVHQ4EFgQU\nNup0eQbu1URQ6MJ7deHhLe37NcEwJwYDVR0RBCAwHoIMbGVhZi5leGFtcGxlgg4q\nLmxlYWYuZXhhbXBsZTAKBggqhkjOPQQDAgNHADBEAiAxRQMvfVhEaii49mJVgdzo\n9BCCD4R+XHbYVRIUG4G8QQIgXurw0c+rjwkFOkWT/DWvZk0COP83QeOnQVPmJjBr\nTe4=\n-----END CERTIFICATE-----\n-----BEGIN CERTIFICATE-----\nMIIBxTCCAWqgAwIBAgIILNV4kTNhXEswCgYIKoZIzj0EAwIwQTEcMBoGA1UEAwwT\nQ3J5cHRvIFRlc3QgUm9vdCBDQTEUMBIGA1UECgwLQ3J5cHRvIFRlc3QxCzAJBgNV\nBAYTAlNLMB4XDTI2MTIwNDE4NDY1OFoXDTI3MTIwNDE4NDY1OFowSzEmMCQGA1UE\nAwwdQ3J5cHRvIFRlc3QgSW50ZXJtZWRpYXRlIENBIDExFDASBgNVBAoMC0NyeXB0\nbyBUZXN0MQswCQYDVQQGEwJTSzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABOZs\nliMyjKZHsMhBRqfLX+ARfTKRbM25R5XmE51LzZj9wswZm7gazBIW/BeLMGetDtHA\nT1w86suNdgFiNqQp+hCjQjBAMA8GA1UdEwEB/wQFMAMBAf8wDgYDVR0PAQH/BAQD\nAgEGMB0GA1UdDgQWBBQinbHUjoLuvfPcyQLXKnASkSpw0zAKBggqhkjOPQQDAgNJ\nADBGAiEAxU4uEF0D4y4R58Axb2sF7KPracltxsWJAQ8UijJR32UCIQDqu5oTK8Yi\nSomFM7//FIKMEFiwNaqcrtzp3j/LV9JDeg==\n-----END CERTIFICATE-----\n-----BEGIN CERTIFICATE-----\nMIIBuzCCAWCgAwIBAgIIddFQwpaY9wAwCgYIKoZIzj0EAwIwQTEcMBoGA1UEAwwT\nQ3J5cHRvIFRlc3QgUm9vdCBDQTEUMBIGA1UECgwLQ3J5cHRvIFRlc3QxCzAJBgNV\nBAYTAlNLMB4XDTI2MTIwNDE4NDY1OFoXDTI3MTIwNDE4NDY1OFowQTEcMBoGA1UE\nAwwTQ3J5cHRvIFRlc3QgUm9vdCBDQTEUMBIGA1UECgwLQ3J5cHRvIFRlc3QxCzAJ\nBgNVBAYTAlNLMFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEREvNVOo0m+1ec6KU\npCY8/cbp7qy9vTpV2Wd4AcKh5F5g3Cyhfff63oNRigJIcIBaTCyVIGtwsWzYXDR9\n8utKWqNCMEAwDwYDVR0TAQH/BAUwAwEB/zAOBgNVHQ8BAf8EBAMCAQYwHQYDVR0O\nBBYEFOTP9Z3SNzcTNiUeIQN49swHTazsMAoGCCqGSM49BAMCA0kAMEYCIQCxSlXx\nragzQCRoZY0/t0MwH1JMb16YCV6jcctX9XZwhQIhAKHnzU1p7pJNT+jD8i2iXmQo\nEXlr7BQ5a2W9oQBkc9Tc\n-----END CERTIFICATE-----\n",
+        "bundle": "preamble\n-----BEGIN CERTIFICATE-----\nMIICzjCCAnWgAwIBAgIIV9DOFl3IbK0wCgYIKoZIzj0EAwIwSzEmMCQGA1UEAwwd\nQ3J5cHRvIFRlc3QgSW50ZXJtZWRpYXRlIENBIDExFDASBgNVBAoMC0NyeXB0byBU\nZXN0MQswCQYDVQQGEwJTSzAeFw0yNjEyMDQxODQ2NThaFw0yNzEyMDQxODQ2NTha\nMEYxITAfBgNVBAMMGGxlYWYuY3J5cHRvLXRlc3QuZXhhbXBsZTEUMBIGA1UECgwL\nQ3J5cHRvIFRlc3QxCzAJBgNVBAYTAlNLMIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8A\nMIIBCgKCAQEApK/lPCPeVYv2q+PFln7j2v4Q0AIlMDe9kS4xN4OGxWTdrFV9GOUD\nLauffmnucW1lZOT/oEM4eUt2kPcjLwPhcWmdK3EGg+TaMM8K8L/AViVuWJ4A0+Qy\nLIyvk+yOQlj9ZzQtZbP7tT3XlfapczWxvcMZBvUlDFk2OPeRAdcdzXg804+QvDCN\nWZvPJFn8QmZ/EgsneMMD9gXwBwwR9RTkLpGSU1QolSwwxVisD53S+HZPJUoGcH5P\n4deeIDx/T89CA0i6GDfGk7JYmDSjC07lwr99GOBXO1qa2ER/zEil3aSVOhbmtFCa\niCdAIy0fv4zqaa37RWmgTG0kQ1T5nfdKywIDAQABo30wezAMBgNVHRMBAf8EAjAA\nMA4GA1UdDwEB/wQEAwIHgDATBgNVHSUEDDAKBggrBgEFBQcDATAdBgNVHQ4EFgQU\nNup0eQbu1URQ6MJ7deHhLe37NcEwJwYDVR0RBCAwHoIMbGVhZi5leGFtcGxlgg4q\nLmxlYWYuZXhhbXBsZTAKBggqhkjOPQQDAgNHADBEAiAxRQMvfVhEaii49mJVgdzo\n9BCCD4R+XHbYVRIUG4G8QQIgXurw0c+rjwkFOkWT/DWvZk0COP83QeOnQVPmJjBr\nTe4=\n-----END CERTIFICATE-----\njunk\n-----BEGIN CERTIFICATE-----\nMIIBxTCCAWqgAwIBAgIILNV4kTNhXEswCgYIKoZIzj0EAwIwQTEcMBoGA1UEAwwT\nQ3J5cHRvIFRlc3QgUm9vdCBDQTEUMBIGA1UECgwLQ3J5cHRvIFRlc3QxCzAJBgNV\nBAYTAlNLMB4XDTI2MTIwNDE4NDY1OFoXDTI3MTIwNDE4NDY1OFowSzEmMCQGA1UE\nAwwdQ3J5cHRvIFRlc3QgSW50ZXJtZWRpYXRlIENBIDExFDASBgNVBAoMC0NyeXB0\nbyBUZXN0MQswCQYDVQQGEwJTSzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABOZs\nliMyjKZHsMhBRqfLX+ARfTKRbM25R5XmE51LzZj9wswZm7gazBIW/BeLMGetDtHA\nT1w86suNdgFiNqQp+hCjQjBAMA8GA1UdEwEB/wQFMAMBAf8wDgYDVR0PAQH/BAQD\nAgEGMB0GA1UdDgQWBBQinbHUjoLuvfPcyQLXKnASkSpw0zAKBggqhkjOPQQDAgNJ\nADBGAiEAxU4uEF0D4y4R58Axb2sF7KPracltxsWJAQ8UijJR32UCIQDqu5oTK8Yi\nSomFM7//FIKMEFiwNaqcrtzp3j/LV9JDeg==\n-----END CERTIFICATE-----\n-----BEGIN CERTIFICATE-----\nMIIBuzCCAWCgAwIBAgIIddFQwpaY9wAwCgYIKoZIzj0EAwIwQTEcMBoGA1UEAwwT\nQ3J5cHRvIFRlc3QgUm9vdCBDQTEUMBIGA1UECgwLQ3J5cHRvIFRlc3QxCzAJBgNV\nBAYTAlNLMB4XDTI2MTIwNDE4NDY1OFoXDTI3MTIwNDE4NDY1OFowQTEcMBoGA1UE\nAwwTQ3J5cHRvIFRlc3QgUm9vdCBDQTEUMBIGA1UECgwLQ3J5cHRvIFRlc3QxCzAJ\nBgNVBAYTAlNLMFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEREvNVOo0m+1ec6KU\npCY8/cbp7qy9vTpV2Wd4AcKh5F5g3Cyhfff63oNRigJIcIBaTCyVIGtwsWzYXDR9\n8utKWqNCMEAwDwYDVR0TAQH/BAUwAwEB/zAOBgNVHQ8BAf8EBAMCAQYwHQYDVR0O\nBBYEFOTP9Z3SNzcTNiUeIQN49swHTazsMAoGCCqGSM49BAMCA0kAMEYCIQCxSlXx\nragzQCRoZY0/t0MwH1JMb16YCV6jcctX9XZwhQIhAKHnzU1p7pJNT+jD8i2iXmQo\nEXlr7BQ5a2W9oQBkc9Tc\n-----END CERTIFICATE-----\n",
+        "bundleCount": 3,
+        "x5c": [
+            "MIICzjCCAnWgAwIBAgIIV9DOFl3IbK0wCgYIKoZIzj0EAwIwSzEmMCQGA1UEAwwdQ3J5cHRvIFRlc3QgSW50ZXJtZWRpYXRlIENBIDExFDASBgNVBAoMC0NyeXB0byBUZXN0MQswCQYDVQQGEwJTSzAeFw0yNjEyMDQxODQ2NThaFw0yNzEyMDQxODQ2NThaMEYxITAfBgNVBAMMGGxlYWYuY3J5cHRvLXRlc3QuZXhhbXBsZTEUMBIGA1UECgwLQ3J5cHRvIFRlc3QxCzAJBgNVBAYTAlNLMIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEApK/lPCPeVYv2q+PFln7j2v4Q0AIlMDe9kS4xN4OGxWTdrFV9GOUDLauffmnucW1lZOT/oEM4eUt2kPcjLwPhcWmdK3EGg+TaMM8K8L/AViVuWJ4A0+QyLIyvk+yOQlj9ZzQtZbP7tT3XlfapczWxvcMZBvUlDFk2OPeRAdcdzXg804+QvDCNWZvPJFn8QmZ/EgsneMMD9gXwBwwR9RTkLpGSU1QolSwwxVisD53S+HZPJUoGcH5P4deeIDx/T89CA0i6GDfGk7JYmDSjC07lwr99GOBXO1qa2ER/zEil3aSVOhbmtFCaiCdAIy0fv4zqaa37RWmgTG0kQ1T5nfdKywIDAQABo30wezAMBgNVHRMBAf8EAjAAMA4GA1UdDwEB/wQEAwIHgDATBgNVHSUEDDAKBggrBgEFBQcDATAdBgNVHQ4EFgQUNup0eQbu1URQ6MJ7deHhLe37NcEwJwYDVR0RBCAwHoIMbGVhZi5leGFtcGxlgg4qLmxlYWYuZXhhbXBsZTAKBggqhkjOPQQDAgNHADBEAiAxRQMvfVhEaii49mJVgdzo9BCCD4R+XHbYVRIUG4G8QQIgXurw0c+rjwkFOkWT/DWvZk0COP83QeOnQVPmJjBrTe4=",
+            "MIIBxTCCAWqgAwIBAgIILNV4kTNhXEswCgYIKoZIzj0EAwIwQTEcMBoGA1UEAwwTQ3J5cHRvIFRlc3QgUm9vdCBDQTEUMBIGA1UECgwLQ3J5cHRvIFRlc3QxCzAJBgNVBAYTAlNLMB4XDTI2MTIwNDE4NDY1OFoXDTI3MTIwNDE4NDY1OFowSzEmMCQGA1UEAwwdQ3J5cHRvIFRlc3QgSW50ZXJtZWRpYXRlIENBIDExFDASBgNVBAoMC0NyeXB0byBUZXN0MQswCQYDVQQGEwJTSzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABOZsliMyjKZHsMhBRqfLX+ARfTKRbM25R5XmE51LzZj9wswZm7gazBIW/BeLMGetDtHAT1w86suNdgFiNqQp+hCjQjBAMA8GA1UdEwEB/wQFMAMBAf8wDgYDVR0PAQH/BAQDAgEGMB0GA1UdDgQWBBQinbHUjoLuvfPcyQLXKnASkSpw0zAKBggqhkjOPQQDAgNJADBGAiEAxU4uEF0D4y4R58Axb2sF7KPracltxsWJAQ8UijJR32UCIQDqu5oTK8YiSomFM7//FIKMEFiwNaqcrtzp3j/LV9JDeg==",
+            "MIIBuzCCAWCgAwIBAgIIddFQwpaY9wAwCgYIKoZIzj0EAwIwQTEcMBoGA1UEAwwTQ3J5cHRvIFRlc3QgUm9vdCBDQTEUMBIGA1UECgwLQ3J5cHRvIFRlc3QxCzAJBgNVBAYTAlNLMB4XDTI2MTIwNDE4NDY1OFoXDTI3MTIwNDE4NDY1OFowQTEcMBoGA1UEAwwTQ3J5cHRvIFRlc3QgUm9vdCBDQTEUMBIGA1UECgwLQ3J5cHRvIFRlc3QxCzAJBgNVBAYTAlNLMFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEREvNVOo0m+1ec6KUpCY8/cbp7qy9vTpV2Wd4AcKh5F5g3Cyhfff63oNRigJIcIBaTCyVIGtwsWzYXDR98utKWqNCMEAwDwYDVR0TAQH/BAUwAwEB/zAOBgNVHQ8BAf8EBAMCAQYwHQYDVR0OBBYEFOTP9Z3SNzcTNiUeIQN49swHTazsMAoGCCqGSM49BAMCA0kAMEYCIQCxSlXxragzQCRoZY0/t0MwH1JMb16YCV6jcctX9XZwhQIhAKHnzU1p7pJNT+jD8i2iXmQoEXlr7BQ5a2W9oQBkc9Tc"
+        ]
+    },
+    "errors": [
+        {
+            "call": "pem.garbage",
+            "error": "The certificate could not be read; it is not valid PEM or DER."
+        },
+        {
+            "call": "pem.file",
+            "error": "The certificate could not be read; it is not valid PEM or DER."
+        },
+        {
+            "call": "pem.key",
+            "error": "The certificate could not be read; it is not valid PEM or DER."
+        },
+        {
+            "call": "der.trailing",
+            "error": "The input is not exactly one DER certificate: it carries trailing bytes, or an encoding OpenSSL had to rewrite."
+        },
+        {
+            "call": "der.truncated",
+            "error": "The certificate could not be read; it is not valid PEM or DER."
+        },
+        {
+            "call": "der.notCertificate",
+            "error": "The certificate could not be read; it is not valid PEM or DER."
+        },
+        {
+            "call": "der.huge",
+            "error": "The certificate is 65537 bytes, over the 65536-byte cap."
+        },
+        {
+            "call": "base64.url",
+            "error": "The value is not valid, padded standard base64."
+        },
+        {
+            "call": "base64.huge",
+            "error": "The certificate is 87386 bytes, over the 87385-byte cap."
+        },
+        {
+            "call": "chain.empty",
+            "error": "A certificate chain must hold at least one certificate."
+        },
+        {
+            "call": "chain.long",
+            "error": "The certificate chain holds 11 certificates, over the cap of 10."
+        },
+        {
+            "call": "chain.bundleEmpty",
+            "error": "A certificate chain must hold at least one certificate."
+        },
+        {
+            "call": "chain.outOfRange",
+            "error": "There is no certificate at index [3] in this chain."
+        },
+        {
+            "call": "validity.negative",
+            "error": "The leeway must be zero or positive seconds; got [-1]."
+        }
+    ]
+}

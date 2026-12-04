@@ -1,0 +1,1000 @@
+{
+    "hmacSecret": "30313233343536373839616263646566303132333435363738396162636465663031323334353637383961626364656630313233343536373839616263646566",
+    "compact": [
+        {
+            "alg": "HS256",
+            "header": "[]",
+            "payload": "{}",
+            "token": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.e30.xjhWuVukeUwHH6RpbOA23LQITeaxfYRedxDWmAqp0lQ"
+        },
+        {
+            "alg": "HS256",
+            "header": "{\"kid\":\"k1\"}",
+            "payload": "{\"sub\":\"alice\",\"exp\":1700000000,\"iat\":1690000000}",
+            "token": "eyJ0eXAiOiJKV1QiLCJraWQiOiJrMSIsImFsZyI6IkhTMjU2In0.eyJzdWIiOiJhbGljZSIsImV4cCI6MTcwMDAwMDAwMCwiaWF0IjoxNjkwMDAwMDAwfQ.9piWZBoyW0AwejnF848CrnxTOUbcdyBeqgqGk3che1o"
+        },
+        {
+            "alg": "HS256",
+            "header": "{\"typ\":\"at+jwt\",\"kid\":\"key/1\",\"alg\":\"none\",\"x5t#S256\":\"abc\"}",
+            "payload": "{\"iss\":\"https://example.com/a/b\",\"name\":\"J\\u00e1na Nov\\u00e1kov\\u00e1 \\ud83d\\ude00\",\"ctl\":\"tab\\there\\nnew\\u0001\\u001f\",\"html\":\"<a href=\\\"x\\\">&'</a>\",\"back\":\"c:\\\\path\"}",
+            "token": "eyJ0eXAiOiJhdCtqd3QiLCJraWQiOiJrZXkvMSIsImFsZyI6IkhTMjU2IiwieDV0I1MyNTYiOiJhYmMifQ.eyJpc3MiOiJodHRwczovL2V4YW1wbGUuY29tL2EvYiIsIm5hbWUiOiJKXHUwMGUxbmEgTm92XHUwMGUxa292XHUwMGUxIFx1ZDgzZFx1ZGUwMCIsImN0bCI6InRhYlx0aGVyZVxubmV3XHUwMDAxXHUwMDFmfyIsImh0bWwiOiI8YSBocmVmPVwieFwiPiYnPC9hPiIsImJhY2siOiJjOlxccGF0aCJ9.CclNJIfaUJkwh8V6oe85CFlhTGEXPQmfzV5Hn4KaRLM"
+        },
+        {
+            "alg": "HS256",
+            "header": "{\"cty\":\"JWT\",\"jku\":\"https://example.com/.well-known/jwks.json\"}",
+            "payload": "{\"f\":[1,0.1,1.0e+25,1.0e-7,1.5e+300,1.2345678901234568e+17,1000000000000000,10000000000000000,1.0e+17,1.0e-5,0.0001,-0,3.0e-5,1.0e+22,-2.5,100],\"i\":[0,-1,9223372036854775807,-9223372036854775808]}",
+            "token": "eyJ0eXAiOiJKV1QiLCJjdHkiOiJKV1QiLCJqa3UiOiJodHRwczovL2V4YW1wbGUuY29tLy53ZWxsLWtub3duL2p3a3MuanNvbiIsImFsZyI6IkhTMjU2In0.eyJmIjpbMSwwLjEsMS4wZSsyNSwxLjBlLTcsMS41ZSszMDAsMS4yMzQ1Njc4OTAxMjM0NTY4ZSsxNywxMDAwMDAwMDAwMDAwMDAwLDEwMDAwMDAwMDAwMDAwMDAwLDEuMGUrMTcsMS4wZS01LDAuMDAwMSwtMCwzLjBlLTUsMS4wZSsyMiwtMi41LDEwMF0sImkiOlswLC0xLDkyMjMzNzIwMzY4NTQ3NzU4MDcsLTkyMjMzNzIwMzY4NTQ3NzU4MDhdfQ.ZzRAimUROdJotb9BxmANveFu1LNrMoqEQWamGNBVTYw"
+        },
+        {
+            "alg": "HS256",
+            "header": "[]",
+            "payload": "{\"nested\":{\"b\":1,\"a\":[true,false,null],\"empty\":[],\"obj\":{\"z\":\"last\",\"y\":\"first\"}},\"list\":[\"x\",\"y\"]}",
+            "token": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJuZXN0ZWQiOnsiYiI6MSwiYSI6W3RydWUsZmFsc2UsbnVsbF0sImVtcHR5IjpbXSwib2JqIjp7InoiOiJsYXN0IiwieSI6ImZpcnN0In19LCJsaXN0IjpbIngiLCJ5Il19.VfV4yoRhqPU63zqAjZ-3YM4_icZmFqnEzx9IVJshE6E"
+        },
+        {
+            "alg": "HS256",
+            "header": "{\"kid\":\"k1\"}",
+            "payload": "{\"0\":\"zero\",\"1\":\"one\"}",
+            "token": "eyJ0eXAiOiJKV1QiLCJraWQiOiJrMSIsImFsZyI6IkhTMjU2In0.eyIwIjoiemVybyIsIjEiOiJvbmUifQ.6li1tBlVMWgPa3pZRJRm6ykfkrTTUhlMy1o90q53nOI"
+        },
+        {
+            "alg": "HS512",
+            "header": "[]",
+            "payload": "{}",
+            "token": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzUxMiJ9.e30.Khjg0U_Fyx_av5TQ2qqV-FgD_J08-Jdlznh8f_KJthNZ9ZX1rvlWUl_L23JKriRDsDJ7WtuGJh1fTOOfVT7rqA"
+        },
+        {
+            "alg": "HS512",
+            "header": "{\"kid\":\"k1\"}",
+            "payload": "{\"sub\":\"alice\",\"exp\":1700000000,\"iat\":1690000000}",
+            "token": "eyJ0eXAiOiJKV1QiLCJraWQiOiJrMSIsImFsZyI6IkhTNTEyIn0.eyJzdWIiOiJhbGljZSIsImV4cCI6MTcwMDAwMDAwMCwiaWF0IjoxNjkwMDAwMDAwfQ.cHjhm2YdiOuKw1uhT8WZgwJEBzJKKgBpmvUa99Sh8YkN7iP56pMzmZ59pxhEBiqMbf0Vb6olHSw9t9HRN_S7Eg"
+        },
+        {
+            "alg": "HS512",
+            "header": "{\"typ\":\"at+jwt\",\"kid\":\"key/1\",\"alg\":\"none\",\"x5t#S256\":\"abc\"}",
+            "payload": "{\"iss\":\"https://example.com/a/b\",\"name\":\"J\\u00e1na Nov\\u00e1kov\\u00e1 \\ud83d\\ude00\",\"ctl\":\"tab\\there\\nnew\\u0001\\u001f\",\"html\":\"<a href=\\\"x\\\">&'</a>\",\"back\":\"c:\\\\path\"}",
+            "token": "eyJ0eXAiOiJhdCtqd3QiLCJraWQiOiJrZXkvMSIsImFsZyI6IkhTNTEyIiwieDV0I1MyNTYiOiJhYmMifQ.eyJpc3MiOiJodHRwczovL2V4YW1wbGUuY29tL2EvYiIsIm5hbWUiOiJKXHUwMGUxbmEgTm92XHUwMGUxa292XHUwMGUxIFx1ZDgzZFx1ZGUwMCIsImN0bCI6InRhYlx0aGVyZVxubmV3XHUwMDAxXHUwMDFmfyIsImh0bWwiOiI8YSBocmVmPVwieFwiPiYnPC9hPiIsImJhY2siOiJjOlxccGF0aCJ9.QW2a8bXStqaENVeOqvyHqqpat4-Uv3F1-8bU18Oaye7YuFXgeGHr3-ZZXTV94hdVkoVxIThukzUkGUbXq4c2wA"
+        },
+        {
+            "alg": "HS512",
+            "header": "{\"cty\":\"JWT\",\"jku\":\"https://example.com/.well-known/jwks.json\"}",
+            "payload": "{\"f\":[1,0.1,1.0e+25,1.0e-7,1.5e+300,1.2345678901234568e+17,1000000000000000,10000000000000000,1.0e+17,1.0e-5,0.0001,-0,3.0e-5,1.0e+22,-2.5,100],\"i\":[0,-1,9223372036854775807,-9223372036854775808]}",
+            "token": "eyJ0eXAiOiJKV1QiLCJjdHkiOiJKV1QiLCJqa3UiOiJodHRwczovL2V4YW1wbGUuY29tLy53ZWxsLWtub3duL2p3a3MuanNvbiIsImFsZyI6IkhTNTEyIn0.eyJmIjpbMSwwLjEsMS4wZSsyNSwxLjBlLTcsMS41ZSszMDAsMS4yMzQ1Njc4OTAxMjM0NTY4ZSsxNywxMDAwMDAwMDAwMDAwMDAwLDEwMDAwMDAwMDAwMDAwMDAwLDEuMGUrMTcsMS4wZS01LDAuMDAwMSwtMCwzLjBlLTUsMS4wZSsyMiwtMi41LDEwMF0sImkiOlswLC0xLDkyMjMzNzIwMzY4NTQ3NzU4MDcsLTkyMjMzNzIwMzY4NTQ3NzU4MDhdfQ.KTCizetaliMqDH0ONNC2GUBaVZKoJf2mGSpxZ00GXdRT2nSn3YQt3RmTHJMv5l-siPTkle4k2cc8mHNQmRjXIA"
+        },
+        {
+            "alg": "HS512",
+            "header": "[]",
+            "payload": "{\"nested\":{\"b\":1,\"a\":[true,false,null],\"empty\":[],\"obj\":{\"z\":\"last\",\"y\":\"first\"}},\"list\":[\"x\",\"y\"]}",
+            "token": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzUxMiJ9.eyJuZXN0ZWQiOnsiYiI6MSwiYSI6W3RydWUsZmFsc2UsbnVsbF0sImVtcHR5IjpbXSwib2JqIjp7InoiOiJsYXN0IiwieSI6ImZpcnN0In19LCJsaXN0IjpbIngiLCJ5Il19.OQvoFotM_jft1BRK0EKt8mpYhNZmhDnOM3i8oxjELYHXYtQy-Kr3QXEdsvH8cwdGPSCQDyRYH4Xwf-b_Y9Uo4g"
+        },
+        {
+            "alg": "HS512",
+            "header": "{\"kid\":\"k1\"}",
+            "payload": "{\"0\":\"zero\",\"1\":\"one\"}",
+            "token": "eyJ0eXAiOiJKV1QiLCJraWQiOiJrMSIsImFsZyI6IkhTNTEyIn0.eyIwIjoiemVybyIsIjEiOiJvbmUifQ.p8wvJk1Zlbdxc_7Wb18ol1lM6HNFEXndZ2izK6rH_aaO4nq33lc2DqamR7gu5NHNn1rtPCJJ1odcogSq4jrdvg"
+        },
+        {
+            "alg": "RS256",
+            "header": "[]",
+            "payload": "{}",
+            "token": "eyJ0eXAiOiJKV1QiLCJhbGciOiJSUzI1NiJ9.e30.EcLXv2TMHK8rGX98yZN4DkbVYqgYwK4I5_7vJNytU9nL0Vvair9ThNCIwFvYc2b8va5WZJTAF3TuR67kL5mPKMQelXwWV-Sn7OkmFV09j7tsP6enKjxXb5KkxPFOTlTEoR2nI8xtjSnNPspFmUDGutc5Mn07-ldcsjz-aMj8XS7IO1a-fI7L3xY7TsD3S0y2tkGdOSBDjeOEAZcm_TN3dVmuYE2jspliyakHRk51RfWuOCJxLUw69rVg-VDg7-4LmUpRT1Z8lFsI9G7tdwALTduIAkVFyWRZOamZP1SQ6kvc1YztUczBgo20X24JXi0eqgdQ0GpaSONU2kb-m5nFYg"
+        },
+        {
+            "alg": "RS256",
+            "header": "{\"kid\":\"k1\"}",
+            "payload": "{\"sub\":\"alice\",\"exp\":1700000000,\"iat\":1690000000}",
+            "token": "eyJ0eXAiOiJKV1QiLCJraWQiOiJrMSIsImFsZyI6IlJTMjU2In0.eyJzdWIiOiJhbGljZSIsImV4cCI6MTcwMDAwMDAwMCwiaWF0IjoxNjkwMDAwMDAwfQ.EsapXRiTamYm5_JCQMNFa-nQg36334IeOajT17blb-lSsFDkIh0CNChSrU628wOSAaY5M9G7LW0NOKqWer2c5PxWtcQ8JWEDQbxe3Aaq8EXm3Exl2t5x4S9zs5GC1WAmfrhblLQ2rCoZb98p-EH9-vjJqBaGTnX2isRD4ojAeS7TKzJQjEwtP3nqnZkzNEf_KruLcFJxMcMKlPGTj6K35BbG9p39NxUKSviD9qZEN5avEDy5i5rfDAYPMYct_3_iqoCtCopHERJtO-WnZiZDyjwb6pBM-xvjzLher7VxzW-r1be5LDScBPRFdQ035s97pdy3qquHEKGpWIUwakGzyQ"
+        },
+        {
+            "alg": "RS256",
+            "header": "{\"typ\":\"at+jwt\",\"kid\":\"key/1\",\"alg\":\"none\",\"x5t#S256\":\"abc\"}",
+            "payload": "{\"iss\":\"https://example.com/a/b\",\"name\":\"J\\u00e1na Nov\\u00e1kov\\u00e1 \\ud83d\\ude00\",\"ctl\":\"tab\\there\\nnew\\u0001\\u001f\",\"html\":\"<a href=\\\"x\\\">&'</a>\",\"back\":\"c:\\\\path\"}",
+            "token": "eyJ0eXAiOiJhdCtqd3QiLCJraWQiOiJrZXkvMSIsImFsZyI6IlJTMjU2IiwieDV0I1MyNTYiOiJhYmMifQ.eyJpc3MiOiJodHRwczovL2V4YW1wbGUuY29tL2EvYiIsIm5hbWUiOiJKXHUwMGUxbmEgTm92XHUwMGUxa292XHUwMGUxIFx1ZDgzZFx1ZGUwMCIsImN0bCI6InRhYlx0aGVyZVxubmV3XHUwMDAxXHUwMDFmfyIsImh0bWwiOiI8YSBocmVmPVwieFwiPiYnPC9hPiIsImJhY2siOiJjOlxccGF0aCJ9.vj1Be9AieC4dRsBkpsV8Azo6hOw11htsbyJqJxGRLiNzJwaez5O93f1Ovdwo1g6Pp3hlufcnnOC1iF_Bx8bIVPed4-vwhMLOyhFgiXhqPjLsKN4E-Y7hF1mVUhiTUSITxpa9kAgKXlUkz4K3PeEI0MBnwFrjIokvAcMH6owAgB-jptvOyt4ux4KQDk0uO0Snq2E5e21nYtnyXHgkOY-5mNuXUAhOUxdzyCfRb6LKENEDf6Ik1AWKQiVHXWKrQxjzmuKc-DW1Sc4ZD2YIi2Yh8LOs3Cl5MhthG8WygVRzx1dpR65vTo_ewBFFYtUKnPDb-2ijMSXe8JTNUraWGvQ_4w"
+        },
+        {
+            "alg": "RS256",
+            "header": "{\"cty\":\"JWT\",\"jku\":\"https://example.com/.well-known/jwks.json\"}",
+            "payload": "{\"f\":[1,0.1,1.0e+25,1.0e-7,1.5e+300,1.2345678901234568e+17,1000000000000000,10000000000000000,1.0e+17,1.0e-5,0.0001,-0,3.0e-5,1.0e+22,-2.5,100],\"i\":[0,-1,9223372036854775807,-9223372036854775808]}",
+            "token": "eyJ0eXAiOiJKV1QiLCJjdHkiOiJKV1QiLCJqa3UiOiJodHRwczovL2V4YW1wbGUuY29tLy53ZWxsLWtub3duL2p3a3MuanNvbiIsImFsZyI6IlJTMjU2In0.eyJmIjpbMSwwLjEsMS4wZSsyNSwxLjBlLTcsMS41ZSszMDAsMS4yMzQ1Njc4OTAxMjM0NTY4ZSsxNywxMDAwMDAwMDAwMDAwMDAwLDEwMDAwMDAwMDAwMDAwMDAwLDEuMGUrMTcsMS4wZS01LDAuMDAwMSwtMCwzLjBlLTUsMS4wZSsyMiwtMi41LDEwMF0sImkiOlswLC0xLDkyMjMzNzIwMzY4NTQ3NzU4MDcsLTkyMjMzNzIwMzY4NTQ3NzU4MDhdfQ.YlTkBcr9FEbD1nstxKaA3Nuhr09iigKLIs6DXfTP0nk_PdtFzJ-mgBi5e_vfZf2WnkKPFff3nmG9TyfHapTLN8PRGMgWYZ4NfkInMCPAHwEHLObLkLYHDhuAv820u8CK1MeSpvw_z5FtodF-4JDMYp2F0j_SYm_i1o2OEUAv94-UojT7ageuh0qv8dBrsaSLMFXXG-rn-8L--pVbMjEwTa4MapDLVSI_HX7hyo7r3mh80iL7zVaJkEl-qwkm-er0Pg2ZRtc8tcynlpsyptyyG3Jtko3p7UR3xykrC2fNrDwLc6Mq8WMIO29TgEldzEHLjnPsDt98g5vYF3HR86qcAQ"
+        },
+        {
+            "alg": "RS256",
+            "header": "[]",
+            "payload": "{\"nested\":{\"b\":1,\"a\":[true,false,null],\"empty\":[],\"obj\":{\"z\":\"last\",\"y\":\"first\"}},\"list\":[\"x\",\"y\"]}",
+            "token": "eyJ0eXAiOiJKV1QiLCJhbGciOiJSUzI1NiJ9.eyJuZXN0ZWQiOnsiYiI6MSwiYSI6W3RydWUsZmFsc2UsbnVsbF0sImVtcHR5IjpbXSwib2JqIjp7InoiOiJsYXN0IiwieSI6ImZpcnN0In19LCJsaXN0IjpbIngiLCJ5Il19.Nu4cVhf4v-gO9xvf698RwCE0TbloihC5O_NleNP1YM06eXl7CFRCPMR39-Bek6lJ1TbBDWYe3bpjN0BBHqtsbO0Y1dygIeMEQx98ic_VMRWUdak0OLW-9M0bq2Zu32yrSN4O4ndy_Nif9NigTAiWK_FkRUlsoTK6aQGHAgkmGG60DVC4zidco0FqC-I2_WMghj8tAksW0AT9dH6EsZmuZWkXuz004GSBV9Ak5Vfa48ULTbwdEgNQX4IVQFcXmtn__S-KlBL7Tm1tWDYfTHpDJwxeo-5R1GL-c6N4zieQKA0P9CybvWiYqJeyn7ibt-uDAz6aUOugaBL5cdVJeqkwjg"
+        },
+        {
+            "alg": "RS256",
+            "header": "{\"kid\":\"k1\"}",
+            "payload": "{\"0\":\"zero\",\"1\":\"one\"}",
+            "token": "eyJ0eXAiOiJKV1QiLCJraWQiOiJrMSIsImFsZyI6IlJTMjU2In0.eyIwIjoiemVybyIsIjEiOiJvbmUifQ.gIUNSheh1Oz_FtQkbz-WcvTdK3Mf_8ZG-iIX0Lvr88dqrlreMA5ewnCHE7RkJbqR3-dq1mVbLk9e_5iF6aHd7S2P8if7KSWgWE8MEZCKDLmSxGr3ZG_v4NsT8iW_nxBYPgEcUoMQmkX7RPh58ffIl7Fu2icBzZuOAgyhTZFjernSy69BeiilG7vF6CprZ1b65u6mC5sBF2wmgNR9yCYEsZ45eu1vN2KeZjst2gRfwS3rrxMniPWCWTXOwBWdacRSf-HIfBv6oMPT0lCl8ViP1BXClgVEdvryBDAkqp_6ZbJob7BfqWBToGUkzioNuTnC8LmEX6INfHHLEbN9eHD4oA"
+        },
+        {
+            "alg": "RS384",
+            "header": "[]",
+            "payload": "{}",
+            "token": "eyJ0eXAiOiJKV1QiLCJhbGciOiJSUzM4NCJ9.e30.XbzvUzjVulWVDwaCSHTNHaOse23ZUgAmPA3fCQdYhP6cviHzLB2wI5gpzrwNIR0pGr7aE0gYi6axNTim9q7uL1ofSMJGb5h09BQkWe2_9URfuZlqw2frLvDYkWliecYc4zuJYqE58aEpkPYVLMM56XZf-EtLmYkWMgpvy7NeqE0I_GpNirw5KWPW6vylZrt4dsgw0EH9_AoOPTXfZE2s1AyZL5ky2WavxM7nBwGxvbtDb0MWB6iTgtWoCP9YBAE5X2TJC2oMVIPLjTihZr3JDTUbuGBs42uFLjgXVOjQ5hgAk1U6uVwqRYWdev9mv0sjGT_yaZFOhqJzidphjijDGQ"
+        },
+        {
+            "alg": "RS384",
+            "header": "{\"kid\":\"k1\"}",
+            "payload": "{\"sub\":\"alice\",\"exp\":1700000000,\"iat\":1690000000}",
+            "token": "eyJ0eXAiOiJKV1QiLCJraWQiOiJrMSIsImFsZyI6IlJTMzg0In0.eyJzdWIiOiJhbGljZSIsImV4cCI6MTcwMDAwMDAwMCwiaWF0IjoxNjkwMDAwMDAwfQ.MlW0ErctkR68tLTrj-fgjnHUjU4QjoJ5CDETkcIqBHsCy-0xSbVsGvd3kzoNVoNskJSsxTvEZfojw1gzJ00BUhj-JA1wF7-2Qgk4mBYERW0b8eoQp3Ro6Li_ENrGypyso2vl9sV6NX4JCvvA6JjrpVD2pnaDvekELyL2gyV_ezS6xJnUXz4JKsXP57FG3WvlU_ahvnI7e_mzfPW6mVx7q0Tqf--w5qYJg9jQSTSJ58oTJVE9EQBLBw5Pqr8d8skzKr9A5CJ0LG9Ha98GC3sAlYT1J8NU2RjPE8nQk0SnerPtnWID1o3ueJw_NCLoM40kQ8LvQJx4sajgwkZk4ltOvA"
+        },
+        {
+            "alg": "RS384",
+            "header": "{\"typ\":\"at+jwt\",\"kid\":\"key/1\",\"alg\":\"none\",\"x5t#S256\":\"abc\"}",
+            "payload": "{\"iss\":\"https://example.com/a/b\",\"name\":\"J\\u00e1na Nov\\u00e1kov\\u00e1 \\ud83d\\ude00\",\"ctl\":\"tab\\there\\nnew\\u0001\\u001f\",\"html\":\"<a href=\\\"x\\\">&'</a>\",\"back\":\"c:\\\\path\"}",
+            "token": "eyJ0eXAiOiJhdCtqd3QiLCJraWQiOiJrZXkvMSIsImFsZyI6IlJTMzg0IiwieDV0I1MyNTYiOiJhYmMifQ.eyJpc3MiOiJodHRwczovL2V4YW1wbGUuY29tL2EvYiIsIm5hbWUiOiJKXHUwMGUxbmEgTm92XHUwMGUxa292XHUwMGUxIFx1ZDgzZFx1ZGUwMCIsImN0bCI6InRhYlx0aGVyZVxubmV3XHUwMDAxXHUwMDFmfyIsImh0bWwiOiI8YSBocmVmPVwieFwiPiYnPC9hPiIsImJhY2siOiJjOlxccGF0aCJ9.E81puppjj5qdxRIqPdQU_wtk34RqybBDxSsL5R1fhf6T2e1vMt4KX2wuGB6h6KkkfUaNHStG1kPSf1iCdW9h4RR3WncvYPcQ4aigvUPoLOTLww3uscysqleeLnGLeHqk1X7IBKAldHAXHG3hAuY6FhYmIYQjA28o8ZP7Ba56lv7XD9ZhktpeIl_yvoM3tFa30NT2H3GQH03rVOZnfBuiwSNbPMW5EBPbyhQ9krLn7dMJoE6ZwHcpkSdy6E0NUW3m8Ife50d8xH6Y32mRjOx4zC9H4uokOHynAQfLeoTCwsMhlF5IhvBZbwWChmWXAHCmrOwoRBePWyN495ix14zbig"
+        },
+        {
+            "alg": "RS384",
+            "header": "{\"cty\":\"JWT\",\"jku\":\"https://example.com/.well-known/jwks.json\"}",
+            "payload": "{\"f\":[1,0.1,1.0e+25,1.0e-7,1.5e+300,1.2345678901234568e+17,1000000000000000,10000000000000000,1.0e+17,1.0e-5,0.0001,-0,3.0e-5,1.0e+22,-2.5,100],\"i\":[0,-1,9223372036854775807,-9223372036854775808]}",
+            "token": "eyJ0eXAiOiJKV1QiLCJjdHkiOiJKV1QiLCJqa3UiOiJodHRwczovL2V4YW1wbGUuY29tLy53ZWxsLWtub3duL2p3a3MuanNvbiIsImFsZyI6IlJTMzg0In0.eyJmIjpbMSwwLjEsMS4wZSsyNSwxLjBlLTcsMS41ZSszMDAsMS4yMzQ1Njc4OTAxMjM0NTY4ZSsxNywxMDAwMDAwMDAwMDAwMDAwLDEwMDAwMDAwMDAwMDAwMDAwLDEuMGUrMTcsMS4wZS01LDAuMDAwMSwtMCwzLjBlLTUsMS4wZSsyMiwtMi41LDEwMF0sImkiOlswLC0xLDkyMjMzNzIwMzY4NTQ3NzU4MDcsLTkyMjMzNzIwMzY4NTQ3NzU4MDhdfQ.dG9hhJuxB2Oyi34nr7pFOYzgKZ05YJnkcaDz0F-W_bhWbw_V8XshkVtVX00lkP7GQ5YBZs0uuOlyQvkBGZxZpKf9m5_ow3_ilvCbFvdq-bFUS23eW_hPWxMOIudf7pPsm9n3zBJUlJ2KHtX9PaB2p0yqPvymDM_9cnF3eZ_tkaIWxuoZiiN9pz-b0OkNHV0PiX_4Z3LTTeY_dAuXm229vNZUG3lVVHsrJRsY1bakcBgg46l2ExQGF7_i5jyyEfdp_KSVN_YR7FJFKbWJLtEZ1XudG-As_xVY-xmdKhDwEJHo8k3liUPY3QjmD-NLwKRDukCoSM1ySWsHkyhfyzcz_g"
+        },
+        {
+            "alg": "RS384",
+            "header": "[]",
+            "payload": "{\"nested\":{\"b\":1,\"a\":[true,false,null],\"empty\":[],\"obj\":{\"z\":\"last\",\"y\":\"first\"}},\"list\":[\"x\",\"y\"]}",
+            "token": "eyJ0eXAiOiJKV1QiLCJhbGciOiJSUzM4NCJ9.eyJuZXN0ZWQiOnsiYiI6MSwiYSI6W3RydWUsZmFsc2UsbnVsbF0sImVtcHR5IjpbXSwib2JqIjp7InoiOiJsYXN0IiwieSI6ImZpcnN0In19LCJsaXN0IjpbIngiLCJ5Il19.G9x748vtzool5cAfrwtht5RjFnSNstWi_ENpkuo2gliloQh9eDPCIsIZOjyLbrLcArpVaK4cyxszTNLqgc9qXyMaIa5I-szhn_vlE2FQd8Upw95slQEJK5gfQnVuU4MfJIm5JA44tXy_9qv0vnfTbNytt7wiunw5vbLRNKY4-aJ40Md88BVHNDJRpsA4Em6p9zfazoJujY8ShXFLGkLiOyXIyQJ7XLBMAK_dbSPY2DBzKJ8UVBlEmtvD-enXarqCgLtG-vVqhBlyMT1Wimia1AHnQSDCJgrsB9c9Ne-H0sBcMXVkHYDzlVQUgH7QVUSYvfskWIgZ01tjJPtsPrUU_Q"
+        },
+        {
+            "alg": "RS384",
+            "header": "{\"kid\":\"k1\"}",
+            "payload": "{\"0\":\"zero\",\"1\":\"one\"}",
+            "token": "eyJ0eXAiOiJKV1QiLCJraWQiOiJrMSIsImFsZyI6IlJTMzg0In0.eyIwIjoiemVybyIsIjEiOiJvbmUifQ.t3tPzZQp9Zjn1GNL2jMD5JEwzBkt34AJn5wAqnHKCJbjAhKhnnK4NpSArUbKyciYpyU6J3xbjm473pGvWEBPR3R4tqO_-56r-5DB0LYs7XWkHRJaP19y_pOHF6ObiAdbE2RLg6ccW1NIGLR7H_JfNyJCvQauzdFRiMQkrQzN2TxxsWK-n7pK5MNa5_-A63ySgbYoxnfVfrPjIteC7EkDDNc9KzoE54QMaX373E2o2HuhQz2v9i3o-h_VMX8xvCoHSId_-MpRylIZivo4rFqnlfDTISZQrvtwpfM4orL8HgUt5X15L9NSNS8enogNIyCTUMJPNaoR4MBWlg8aqQvbuw"
+        },
+        {
+            "alg": "EdDSA",
+            "header": "[]",
+            "payload": "{}",
+            "token": "eyJ0eXAiOiJKV1QiLCJhbGciOiJFZERTQSJ9.e30.VwkFI-0144sHVABCPlnvpqTNTClljMEP1WU6epc_lvwAsTaKBD4GH0loqRIT7U--mknMejI_xC4ZjxaOF-roDg"
+        },
+        {
+            "alg": "EdDSA",
+            "header": "{\"kid\":\"k1\"}",
+            "payload": "{\"sub\":\"alice\",\"exp\":1700000000,\"iat\":1690000000}",
+            "token": "eyJ0eXAiOiJKV1QiLCJraWQiOiJrMSIsImFsZyI6IkVkRFNBIn0.eyJzdWIiOiJhbGljZSIsImV4cCI6MTcwMDAwMDAwMCwiaWF0IjoxNjkwMDAwMDAwfQ.3q0Q1U2XZ3uIrlVsArdIqfKUJhQZRMVt_EBe0m8aQzje7Be2aJMMkIKqbf7Cm4swSusl9ncdRp8LOAHBKu9VBg"
+        },
+        {
+            "alg": "EdDSA",
+            "header": "{\"typ\":\"at+jwt\",\"kid\":\"key/1\",\"alg\":\"none\",\"x5t#S256\":\"abc\"}",
+            "payload": "{\"iss\":\"https://example.com/a/b\",\"name\":\"J\\u00e1na Nov\\u00e1kov\\u00e1 \\ud83d\\ude00\",\"ctl\":\"tab\\there\\nnew\\u0001\\u001f\",\"html\":\"<a href=\\\"x\\\">&'</a>\",\"back\":\"c:\\\\path\"}",
+            "token": "eyJ0eXAiOiJhdCtqd3QiLCJraWQiOiJrZXkvMSIsImFsZyI6IkVkRFNBIiwieDV0I1MyNTYiOiJhYmMifQ.eyJpc3MiOiJodHRwczovL2V4YW1wbGUuY29tL2EvYiIsIm5hbWUiOiJKXHUwMGUxbmEgTm92XHUwMGUxa292XHUwMGUxIFx1ZDgzZFx1ZGUwMCIsImN0bCI6InRhYlx0aGVyZVxubmV3XHUwMDAxXHUwMDFmfyIsImh0bWwiOiI8YSBocmVmPVwieFwiPiYnPC9hPiIsImJhY2siOiJjOlxccGF0aCJ9.4gAGlLOhML4ErLkiRfHQw8o0UKLzLZ9L7--Yt6YFGOxILOXOH9wqUmhznMBrllslZ-2qHMTEy-GNuLmf8AG4Cw"
+        },
+        {
+            "alg": "EdDSA",
+            "header": "{\"cty\":\"JWT\",\"jku\":\"https://example.com/.well-known/jwks.json\"}",
+            "payload": "{\"f\":[1,0.1,1.0e+25,1.0e-7,1.5e+300,1.2345678901234568e+17,1000000000000000,10000000000000000,1.0e+17,1.0e-5,0.0001,-0,3.0e-5,1.0e+22,-2.5,100],\"i\":[0,-1,9223372036854775807,-9223372036854775808]}",
+            "token": "eyJ0eXAiOiJKV1QiLCJjdHkiOiJKV1QiLCJqa3UiOiJodHRwczovL2V4YW1wbGUuY29tLy53ZWxsLWtub3duL2p3a3MuanNvbiIsImFsZyI6IkVkRFNBIn0.eyJmIjpbMSwwLjEsMS4wZSsyNSwxLjBlLTcsMS41ZSszMDAsMS4yMzQ1Njc4OTAxMjM0NTY4ZSsxNywxMDAwMDAwMDAwMDAwMDAwLDEwMDAwMDAwMDAwMDAwMDAwLDEuMGUrMTcsMS4wZS01LDAuMDAwMSwtMCwzLjBlLTUsMS4wZSsyMiwtMi41LDEwMF0sImkiOlswLC0xLDkyMjMzNzIwMzY4NTQ3NzU4MDcsLTkyMjMzNzIwMzY4NTQ3NzU4MDhdfQ.SXcYA92IISovMbKe60HrppYbM1K2kLteCMkPFXpSrkyD-Vx6K2dmv2H99jtEYhMcaoNT7TksNP-67tP3DIcpAA"
+        },
+        {
+            "alg": "EdDSA",
+            "header": "[]",
+            "payload": "{\"nested\":{\"b\":1,\"a\":[true,false,null],\"empty\":[],\"obj\":{\"z\":\"last\",\"y\":\"first\"}},\"list\":[\"x\",\"y\"]}",
+            "token": "eyJ0eXAiOiJKV1QiLCJhbGciOiJFZERTQSJ9.eyJuZXN0ZWQiOnsiYiI6MSwiYSI6W3RydWUsZmFsc2UsbnVsbF0sImVtcHR5IjpbXSwib2JqIjp7InoiOiJsYXN0IiwieSI6ImZpcnN0In19LCJsaXN0IjpbIngiLCJ5Il19.pFn_ppKNbQD9VGnnivkvgop4eslft62d3ZbQscOVDqVv-tysIfpFWXD9nX6O3jaC-kExfGaViJVroC-FLjYZBQ"
+        },
+        {
+            "alg": "EdDSA",
+            "header": "{\"kid\":\"k1\"}",
+            "payload": "{\"0\":\"zero\",\"1\":\"one\"}",
+            "token": "eyJ0eXAiOiJKV1QiLCJraWQiOiJrMSIsImFsZyI6IkVkRFNBIn0.eyIwIjoiemVybyIsIjEiOiJvbmUifQ.onTitOPDF52_0OE_-hGfetkko_tFMHzkDlq-BgSyOpAf-euWaI4N8ix0ATrqTdUTrlr7uLdtqtoEpT00hqa4DA"
+        }
+    ],
+    "ecdsaTokens": [
+        {
+            "curve": "P-256",
+            "token": "eyJ0eXAiOiJKV1QiLCJraWQiOiJQLTI1NiIsImFsZyI6IkVTMjU2In0.eyJzdWIiOiJhbGljZSIsImV4cCI6MTcwMDAwMDAwMCwiaWF0IjoxNjkwMDAwMDAwfQ.vUY1_9RhoQAZd7O-wi58iQ1CTH-edtlU7DlCLMpGJuTI1ZElDR5x-FNELbTjNf4yP-tu40l4jpvZseAmsBmi3A"
+        },
+        {
+            "curve": "P-384",
+            "token": "eyJ0eXAiOiJKV1QiLCJraWQiOiJQLTM4NCIsImFsZyI6IkVTMzg0In0.eyJzdWIiOiJhbGljZSIsImV4cCI6MTcwMDAwMDAwMCwiaWF0IjoxNjkwMDAwMDAwfQ.ofm_GVpU0qdSt3DzHUiHZ9enxVlwVKgStm5rWSaL8m3onEHzWKbsWhQ0JVw-4BHYQdTGj5jmNjJOd_1LuO1mWBuu4dL-TP4jZh0qIr5YYU-7fNthW4wl8AGW5l98cWE2"
+        },
+        {
+            "curve": "P-521",
+            "token": "eyJ0eXAiOiJKV1QiLCJraWQiOiJQLTUyMSIsImFsZyI6IkVTNTEyIn0.eyJzdWIiOiJhbGljZSIsImV4cCI6MTcwMDAwMDAwMCwiaWF0IjoxNjkwMDAwMDAwfQ.AMvkBWrYqyuT8FMu5ElO2tPdYDFQJVJnR1FqX3ZJA5RKU6TRb_R332wpxSYrOOJwYzs0Ca5Kfv2MrpF5uTTB3CCeAPIx-oplAMRF9L8Y1TCMhSRtnJGpU68GnadQu9Q-IQOu5NL-i_6QxYitGHadTtO4SJNv2Y1bYRLcPs7d8YPnrBKj"
+        }
+    ],
+    "flattened": [
+        {
+            "alg": "RS256",
+            "protected": "{\"nonce\":\"abc\",\"url\":\"https://acme.example/new-order\",\"jwk\":{\"e\":\"AQAB\",\"kty\":\"RSA\",\"n\":\"wmIzTC26DVXVQOY-LYllKD-Zgb5-G9suf8aU1aT1tC2XXdwEeg2Wlpj6Ak9u38QM6WnH0r4uCu7zLCzfODAMvCwV4y2BmL5f3jiFuovIRZOgzgFWVLW9qyNL05eCP6oBN2jmctl0T25JvWMrAkZzL6QFt-cg47mH64MylLzraX9xGNDTitfPi-vOejSfFdL0zBVQ8VmuuCKMYLRNrqX2DNZznVUl3En5x7ebKKp-XiqVgz9Qc5etxGJ-5bJ8kskX9LoMivmcwwuep71xHf-b2uMbKl8nGvpI5-o0MOsksyT2iMz4ZagEcD6xJs22W7cLxLVqOd9ZpcTWeX2IzQvE2w\"}}",
+            "payload": "7b226964656e74696669657273223a5b7b2274797065223a22646e73222c2276616c7565223a226578616d706c652e636f6d227d5d7d",
+            "jws": {
+                "protected": "eyJub25jZSI6ImFiYyIsInVybCI6Imh0dHBzOi8vYWNtZS5leGFtcGxlL25ldy1vcmRlciIsImp3ayI6eyJlIjoiQVFBQiIsImt0eSI6IlJTQSIsIm4iOiJ3bUl6VEMyNkRWWFZRT1ktTFlsbEtELVpnYjUtRzlzdWY4YVUxYVQxdEMyWFhkd0VlZzJXbHBqNkFrOXUzOFFNNlduSDByNHVDdTd6TEN6Zk9EQU12Q3dWNHkyQm1MNWYzamlGdW92SVJaT2d6Z0ZXVkxXOXF5TkwwNWVDUDZvQk4yam1jdGwwVDI1SnZXTXJBa1p6TDZRRnQtY2c0N21INjRNeWxMenJhWDl4R05EVGl0ZlBpLXZPZWpTZkZkTDB6QlZROFZtdXVDS01ZTFJOcnFYMkROWnpuVlVsM0VuNXg3ZWJLS3AtWGlxVmd6OVFjNWV0eEdKLTViSjhrc2tYOUxvTWl2bWN3d3VlcDcxeEhmLWIydU1iS2w4bkd2cEk1LW8wTU9za3N5VDJpTXo0WmFnRWNENnhKczIyVzdjTHhMVnFPZDlacGNUV2VYMkl6UXZFMncifSwiYWxnIjoiUlMyNTYifQ",
+                "payload": "eyJpZGVudGlmaWVycyI6W3sidHlwZSI6ImRucyIsInZhbHVlIjoiZXhhbXBsZS5jb20ifV19",
+                "signature": "VpG8uuLB8L-iRjiUglPL_njmdc2_GA2FFdINkfonni5ncg-quapPogljHtZtfYGBuHrcrvK7cNk507Qfo8n3bgJ7c8W4fceLqpuT9L_Kavy3J4HmejzMJ4L5nfwG-WeplLItG9A7-OFTgTpy7TnTduBSecI52Rf3L99UoOi8hBW5JnxEDjkX0jh-MJguZMoT0Jd5HjozA5hakrdOTnrJEsTKbL4w7KslFDt-aoG4eAh_m9nzyR3JNGAY9xlWYS61mL-TwxrsCHogl52FBuVlUGBjDIDEql03dwVwpo_EaVehDXUuozm4WM6TKundTpj9Wj18qI0bg6R2wXjS_IEQwQ"
+            }
+        },
+        {
+            "alg": "EdDSA",
+            "protected": "{\"kid\":\"https://acme.example/acct/1\",\"nonce\":\"n\",\"url\":\"https://acme.example/order/1\",\"alg\":\"HS256\"}",
+            "payload": "",
+            "jws": {
+                "protected": "eyJraWQiOiJodHRwczovL2FjbWUuZXhhbXBsZS9hY2N0LzEiLCJub25jZSI6Im4iLCJ1cmwiOiJodHRwczovL2FjbWUuZXhhbXBsZS9vcmRlci8xIiwiYWxnIjoiRWREU0EifQ",
+                "payload": "",
+                "signature": "iyQJRmCjPAoApx9g3TtUz0cT4ISghNtHnfsG7d64_o1avCqvvVd4B9ub2sWsr8PYOGhw1yHL_Q-R6IcbkWL8Ag"
+            }
+        },
+        {
+            "alg": "HS256",
+            "protected": "[]",
+            "payload": "62696e00617279",
+            "jws": {
+                "protected": "eyJhbGciOiJIUzI1NiJ9",
+                "payload": "YmluAGFyeQ",
+                "signature": "lickI-FsrhCX5wYzlIDz_WGRqRRzSMFwtoiSMUXJijY"
+            }
+        }
+    ],
+    "verifyErrors": [
+        {
+            "token": "eyJ0eXAiOiJKV1QiLCJraWQiOiJrIiwiYWxnIjoiSFMyNTYifQ.eyJzdWIiOiJhIn0.8pCNKmRtnmNtoJq7tP6hxBYKgxHtr9ki5Upc4XtGAvM",
+            "alg": "HS512",
+            "error": "The key type is not valid for algorithm [HS512]."
+        },
+        {
+            "token": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "alg": "HS256",
+            "error": "The token exceeds the maximum permitted length."
+        },
+        {
+            "token": "eyJ0eXAiOiJKV1QiLCJraWQiOiJrIiwiYWxnIjoiSFMyNTYifQ.eyJzdWIiOiJhIn0",
+            "alg": "HS256",
+            "error": "A compact JWS must have exactly three segments."
+        },
+        {
+            "token": "eyJ0eXAiOiJKV1QiLCJraWQiOiJrIiwiYWxnIjoiSFMyNTYifQ.eyJzdWIiOiJhIn0.8pCNKmRtnmNtoJq7tP6hxBYKgxHtr9ki5Upc4XtGAvM.x",
+            "alg": "HS256",
+            "error": "A compact JWS must have exactly three segments."
+        },
+        {
+            "token": "!!.eyJzdWIiOiJhIn0.8pCNKmRtnmNtoJq7tP6hxBYKgxHtr9ki5Upc4XtGAvM",
+            "alg": "HS256",
+            "error": "The value is not valid, unpadded base64url."
+        },
+        {
+            "token": "bm90IGpzb24.eyJzdWIiOiJhIn0.8pCNKmRtnmNtoJq7tP6hxBYKgxHtr9ki5Upc4XtGAvM",
+            "alg": "HS256",
+            "error": "The token header is not valid JSON."
+        },
+        {
+            "token": "WzFd.eyJzdWIiOiJhIn0.8pCNKmRtnmNtoJq7tP6hxBYKgxHtr9ki5Upc4XtGAvM",
+            "alg": "HS256",
+            "error": "The token header must be a JSON object."
+        },
+        {
+            "token": "eyJhbGciOiJIUzI1NiIsImNyaXQiOlsiYjY0Il19.eyJzdWIiOiJhIn0.8pCNKmRtnmNtoJq7tP6hxBYKgxHtr9ki5Upc4XtGAvM",
+            "alg": "HS256",
+            "error": "The `crit` header is not supported."
+        },
+        {
+            "token": "eyJhbGciOiJub25lIn0.eyJzdWIiOiJhIn0.8pCNKmRtnmNtoJq7tP6hxBYKgxHtr9ki5Upc4XtGAvM",
+            "alg": "HS256",
+            "error": "The token algorithm does not match the pinned algorithm."
+        },
+        {
+            "token": "eyJhbGciOiJoczI1NiJ9.eyJzdWIiOiJhIn0.8pCNKmRtnmNtoJq7tP6hxBYKgxHtr9ki5Upc4XtGAvM",
+            "alg": "HS256",
+            "error": "The token algorithm does not match the pinned algorithm."
+        },
+        {
+            "token": "eyJhbGciOlsiSFMyNTYiXX0.eyJzdWIiOiJhIn0.8pCNKmRtnmNtoJq7tP6hxBYKgxHtr9ki5Upc4XtGAvM",
+            "alg": "HS256",
+            "error": "The token algorithm does not match the pinned algorithm."
+        },
+        {
+            "token": "eyJ0eXAiOiJKV1QiLCJraWQiOiJrIiwiYWxnIjoiSFMyNTYifQ.InN0cmluZyI.8pCNKmRtnmNtoJq7tP6hxBYKgxHtr9ki5Upc4XtGAvM",
+            "alg": "HS256",
+            "error": "The token payload must be a JSON object."
+        },
+        {
+            "token": "eyJ0eXAiOiJKV1QiLCJraWQiOiJrIiwiYWxnIjoiSFMyNTYifQ.IFtd.8pCNKmRtnmNtoJq7tP6hxBYKgxHtr9ki5Upc4XtGAvM",
+            "alg": "HS256",
+            "error": "The token payload must be a JSON object."
+        },
+        {
+            "token": "eyJ0eXAiOiJKV1QiLCJraWQiOiJrIiwiYWxnIjoiSFMyNTYifQ.eyJzdWIiOiJhIn0.Zm9yZ2Vk",
+            "alg": "HS256",
+            "error": "Signature verification failed."
+        },
+        {
+            "token": "eyJ0eXAiOiJKV1QiLCJraWQiOiJrIiwiYWxnIjoiSFMyNTYifQ.eyJzdWIiOiJhIn0.",
+            "alg": "HS256",
+            "error": "The value is not valid, unpadded base64url."
+        }
+    ],
+    "claims": [
+        {
+            "claims": "{\"n\":5}",
+            "has": true,
+            "string": {
+                "error": "Claim [n] is not a string."
+            },
+            "int": {
+                "value": 5
+            },
+            "list": {
+                "error": "Claim [n] is not a list."
+            }
+        },
+        {
+            "claims": "{\"n\":5.0}",
+            "has": true,
+            "string": {
+                "error": "Claim [n] is not a string."
+            },
+            "int": {
+                "value": 5
+            },
+            "list": {
+                "error": "Claim [n] is not a list."
+            }
+        },
+        {
+            "claims": "{\"n\":5.5}",
+            "has": true,
+            "string": {
+                "error": "Claim [n] is not a string."
+            },
+            "int": {
+                "error": "Claim [n] is not an integer."
+            },
+            "list": {
+                "error": "Claim [n] is not a list."
+            }
+        },
+        {
+            "claims": "{\"n\":\"5\"}",
+            "has": true,
+            "string": {
+                "value": "5"
+            },
+            "int": {
+                "error": "Claim [n] is not an integer."
+            },
+            "list": {
+                "error": "Claim [n] is not a list."
+            }
+        },
+        {
+            "claims": "{\"n\":1e19}",
+            "has": true,
+            "string": {
+                "error": "Claim [n] is not a string."
+            },
+            "int": {
+                "error": "Claim [n] is not an integer within the 64-bit integer range."
+            },
+            "list": {
+                "error": "Claim [n] is not a list."
+            }
+        },
+        {
+            "claims": "{\"n\":-9223372036854775808}",
+            "has": true,
+            "string": {
+                "error": "Claim [n] is not a string."
+            },
+            "int": {
+                "value": -9223372036854775808
+            },
+            "list": {
+                "error": "Claim [n] is not a list."
+            }
+        },
+        {
+            "claims": "{\"n\":9223372036854775807}",
+            "has": true,
+            "string": {
+                "error": "Claim [n] is not a string."
+            },
+            "int": {
+                "value": 9223372036854775807
+            },
+            "list": {
+                "error": "Claim [n] is not a list."
+            }
+        },
+        {
+            "claims": "{\"n\":9223372036854775808}",
+            "has": true,
+            "string": {
+                "error": "Claim [n] is not a string."
+            },
+            "int": {
+                "error": "Claim [n] is not an integer within the 64-bit integer range."
+            },
+            "list": {
+                "error": "Claim [n] is not a list."
+            }
+        },
+        {
+            "claims": "{\"n\":-1e300}",
+            "has": true,
+            "string": {
+                "error": "Claim [n] is not a string."
+            },
+            "int": {
+                "error": "Claim [n] is not an integer within the 64-bit integer range."
+            },
+            "list": {
+                "error": "Claim [n] is not a list."
+            }
+        },
+        {
+            "claims": "{\"n\":true}",
+            "has": true,
+            "string": {
+                "error": "Claim [n] is not a string."
+            },
+            "int": {
+                "error": "Claim [n] is not an integer."
+            },
+            "list": {
+                "error": "Claim [n] is not a list."
+            }
+        },
+        {
+            "claims": "{\"n\":null}",
+            "has": true,
+            "string": {
+                "error": "Claim [n] is not a string."
+            },
+            "int": {
+                "error": "Claim [n] is not an integer."
+            },
+            "list": {
+                "error": "Claim [n] is not a list."
+            }
+        },
+        {
+            "claims": "{}",
+            "has": false,
+            "string": {
+                "error": "Required claim [n] is missing."
+            },
+            "int": {
+                "error": "Required claim [n] is missing."
+            },
+            "list": {
+                "error": "Required claim [n] is missing."
+            }
+        },
+        {
+            "claims": "{\"n\":[\"a\",\"b\"]}",
+            "has": true,
+            "string": {
+                "error": "Claim [n] is not a string."
+            },
+            "int": {
+                "error": "Claim [n] is not an integer."
+            },
+            "list": {
+                "value": [
+                    "a",
+                    "b"
+                ]
+            }
+        },
+        {
+            "claims": "{\"n\":[\"a\",1]}",
+            "has": true,
+            "string": {
+                "error": "Claim [n] is not a string."
+            },
+            "int": {
+                "error": "Claim [n] is not an integer."
+            },
+            "list": {
+                "error": "Claim [n] is not a list of strings."
+            }
+        },
+        {
+            "claims": "{\"n\":{\"a\":\"b\"}}",
+            "has": true,
+            "string": {
+                "error": "Claim [n] is not a string."
+            },
+            "int": {
+                "error": "Claim [n] is not an integer."
+            },
+            "list": {
+                "error": "Claim [n] is not a list."
+            }
+        },
+        {
+            "claims": "{\"n\":[]}",
+            "has": true,
+            "string": {
+                "error": "Claim [n] is not a string."
+            },
+            "int": {
+                "error": "Claim [n] is not an integer."
+            },
+            "list": {
+                "value": []
+            }
+        },
+        {
+            "claims": "{\"n\":\"text\"}",
+            "has": true,
+            "string": {
+                "value": "text"
+            },
+            "int": {
+                "error": "Claim [n] is not an integer."
+            },
+            "list": {
+                "error": "Claim [n] is not a list."
+            }
+        }
+    ],
+    "temporal": [
+        {
+            "claims": "{\"exp\":1700000001}",
+            "now": 1700000000,
+            "leeway": 0,
+            "error": null
+        },
+        {
+            "claims": "{\"exp\":1700000001}",
+            "now": 1700000000,
+            "leeway": 5,
+            "error": null
+        },
+        {
+            "claims": "{\"exp\":1700000000}",
+            "now": 1700000000,
+            "leeway": 0,
+            "error": "The token has expired."
+        },
+        {
+            "claims": "{\"exp\":1700000000}",
+            "now": 1700000000,
+            "leeway": 5,
+            "error": null
+        },
+        {
+            "claims": "{\"exp\":1699999995}",
+            "now": 1700000000,
+            "leeway": 0,
+            "error": "The token has expired."
+        },
+        {
+            "claims": "{\"exp\":1699999995}",
+            "now": 1700000000,
+            "leeway": 5,
+            "error": "The token has expired."
+        },
+        {
+            "claims": "{\"exp\":1700000010,\"nbf\":1700000001}",
+            "now": 1700000000,
+            "leeway": 0,
+            "error": "The token is not valid yet (nbf)."
+        },
+        {
+            "claims": "{\"exp\":1700000010,\"nbf\":1700000001}",
+            "now": 1700000000,
+            "leeway": 5,
+            "error": null
+        },
+        {
+            "claims": "{\"exp\":1700000010,\"nbf\":1700000005}",
+            "now": 1700000000,
+            "leeway": 0,
+            "error": "The token is not valid yet (nbf)."
+        },
+        {
+            "claims": "{\"exp\":1700000010,\"nbf\":1700000005}",
+            "now": 1700000000,
+            "leeway": 5,
+            "error": null
+        },
+        {
+            "claims": "{\"exp\":1700000010,\"iat\":1700000001}",
+            "now": 1700000000,
+            "leeway": 0,
+            "error": "The token was issued in the future (iat)."
+        },
+        {
+            "claims": "{\"exp\":1700000010,\"iat\":1700000001}",
+            "now": 1700000000,
+            "leeway": 5,
+            "error": null
+        },
+        {
+            "claims": "{\"exp\":1700000010,\"iat\":1700000006}",
+            "now": 1700000000,
+            "leeway": 0,
+            "error": "The token was issued in the future (iat)."
+        },
+        {
+            "claims": "{\"exp\":1700000010,\"iat\":1700000006}",
+            "now": 1700000000,
+            "leeway": 5,
+            "error": "The token was issued in the future (iat)."
+        },
+        {
+            "claims": "{}",
+            "now": 1700000000,
+            "leeway": 0,
+            "error": "Required claim [exp] is missing."
+        },
+        {
+            "claims": "{}",
+            "now": 1700000000,
+            "leeway": 5,
+            "error": "Required claim [exp] is missing."
+        },
+        {
+            "claims": "{\"exp\":\"1\"}",
+            "now": 1700000000,
+            "leeway": 0,
+            "error": "Claim [exp] is not an integer."
+        },
+        {
+            "claims": "{\"exp\":\"1\"}",
+            "now": 1700000000,
+            "leeway": 5,
+            "error": "Claim [exp] is not an integer."
+        },
+        {
+            "claims": "{\"exp\":1700000010,\"nbf\":\"soon\"}",
+            "now": 1700000000,
+            "leeway": 0,
+            "error": "Claim [nbf] is not an integer."
+        },
+        {
+            "claims": "{\"exp\":1700000010,\"nbf\":\"soon\"}",
+            "now": 1700000000,
+            "leeway": 5,
+            "error": "Claim [nbf] is not an integer."
+        }
+    ],
+    "jwkAccept": [
+        {
+            "json": "{\n  \"kty\": \"RSA\",\n  \"n\": \"0vx7agoebGcQSuuPiLJXZptN9nndrQmbXEps2aiAFbWhM78LhWx4cbbfAAtVT86zwu1RK7aPFFxuhDR1L6tSoc_BJECPebWKRXjBZCiFV4n3oknjhMstn64tZ_2W-5JsGY4Hc5n9yBXArwl93lqt7_RN5w6Cf0h4QyQ5v-65YGjQR0_FDW2QvzqY368QQMicAtaSqzs8KJZgnYb9c7d0zgdAZHzu6qMQvRL5hajrn1n91CbOpbISD08qNLyrdkt-bFTWhAI4vMQFh6WeZu0fM4lFd2NcRwr3XPksINHaQ-G_xBniIqbw0Ls1jF44-csFCur-kEgU8awapJzKnqDKgw\",\n  \"e\": \"AQAB\",\n  \"alg\": \"RS256\",\n  \"kid\": \"2011-04-29\"\n}\n",
+            "members": {
+                "alg": "RS256",
+                "e": "AQAB",
+                "kid": "2011-04-29",
+                "kty": "RSA",
+                "n": "0vx7agoebGcQSuuPiLJXZptN9nndrQmbXEps2aiAFbWhM78LhWx4cbbfAAtVT86zwu1RK7aPFFxuhDR1L6tSoc_BJECPebWKRXjBZCiFV4n3oknjhMstn64tZ_2W-5JsGY4Hc5n9yBXArwl93lqt7_RN5w6Cf0h4QyQ5v-65YGjQR0_FDW2QvzqY368QQMicAtaSqzs8KJZgnYb9c7d0zgdAZHzu6qMQvRL5hajrn1n91CbOpbISD08qNLyrdkt-bFTWhAI4vMQFh6WeZu0fM4lFd2NcRwr3XPksINHaQ-G_xBniIqbw0Ls1jF44-csFCur-kEgU8awapJzKnqDKgw"
+            },
+            "required": {
+                "e": "AQAB",
+                "kty": "RSA",
+                "n": "0vx7agoebGcQSuuPiLJXZptN9nndrQmbXEps2aiAFbWhM78LhWx4cbbfAAtVT86zwu1RK7aPFFxuhDR1L6tSoc_BJECPebWKRXjBZCiFV4n3oknjhMstn64tZ_2W-5JsGY4Hc5n9yBXArwl93lqt7_RN5w6Cf0h4QyQ5v-65YGjQR0_FDW2QvzqY368QQMicAtaSqzs8KJZgnYb9c7d0zgdAZHzu6qMQvRL5hajrn1n91CbOpbISD08qNLyrdkt-bFTWhAI4vMQFh6WeZu0fM4lFd2NcRwr3XPksINHaQ-G_xBniIqbw0Ls1jF44-csFCur-kEgU8awapJzKnqDKgw"
+            },
+            "algorithm": "RS256",
+            "thumbprint": "NzbLsXh8uDCcd-6MNwXF4W_7noWXFZAfHkxZsRGC9Xs",
+            "thumbprintSha512": "DpvEwocfn3FjeWWQjcJHzWrpKTIymKwgoL1xVgQcud48-qZDSRCr1zfWZQdHAJn_ciqXqPTSARyg-L-NyNGpVA",
+            "keyJwk": {
+                "e": "AQAB",
+                "kty": "RSA",
+                "n": "0vx7agoebGcQSuuPiLJXZptN9nndrQmbXEps2aiAFbWhM78LhWx4cbbfAAtVT86zwu1RK7aPFFxuhDR1L6tSoc_BJECPebWKRXjBZCiFV4n3oknjhMstn64tZ_2W-5JsGY4Hc5n9yBXArwl93lqt7_RN5w6Cf0h4QyQ5v-65YGjQR0_FDW2QvzqY368QQMicAtaSqzs8KJZgnYb9c7d0zgdAZHzu6qMQvRL5hajrn1n91CbOpbISD08qNLyrdkt-bFTWhAI4vMQFh6WeZu0fM4lFd2NcRwr3XPksINHaQ-G_xBniIqbw0Ls1jF44-csFCur-kEgU8awapJzKnqDKgw"
+            }
+        },
+        {
+            "json": "{\"alg\":\"ES256\",\"crv\":\"P-256\",\"kid\":\"ec-1\",\"kty\":\"EC\",\"use\":\"sig\",\"x\":\"kNi4_tSS7eS37opZ7VVJ73y6HS5wAOIoCwW4qNxvark\",\"y\":\"V91kLJ8bI0Ryl-oBYz-nTF6tzLfyGekXNrfSO9r8MGw\"}",
+            "members": {
+                "alg": "ES256",
+                "crv": "P-256",
+                "kid": "ec-1",
+                "kty": "EC",
+                "use": "sig",
+                "x": "kNi4_tSS7eS37opZ7VVJ73y6HS5wAOIoCwW4qNxvark",
+                "y": "V91kLJ8bI0Ryl-oBYz-nTF6tzLfyGekXNrfSO9r8MGw"
+            },
+            "required": {
+                "crv": "P-256",
+                "kty": "EC",
+                "x": "kNi4_tSS7eS37opZ7VVJ73y6HS5wAOIoCwW4qNxvark",
+                "y": "V91kLJ8bI0Ryl-oBYz-nTF6tzLfyGekXNrfSO9r8MGw"
+            },
+            "algorithm": "ES256",
+            "thumbprint": "QhS9TqyKNLbCKqktqoFR-Xc0pzs3y7K79CdNgazchbQ",
+            "thumbprintSha512": "PELRujV1N6dp1q5SGFPEh5sihKZe3ZDEk0KkKTWpxoXztzKGTm8ml9b2QbfqilEqrXR7ruvWpMAAUgyjMeEU3A",
+            "keyJwk": {
+                "crv": "P-256",
+                "kty": "EC",
+                "x": "kNi4_tSS7eS37opZ7VVJ73y6HS5wAOIoCwW4qNxvark",
+                "y": "V91kLJ8bI0Ryl-oBYz-nTF6tzLfyGekXNrfSO9r8MGw"
+            }
+        },
+        {
+            "json": "{\"crv\":\"P-384\",\"kty\":\"EC\",\"x\":\"jbVe0wRRwpiUjcT7L7e36L29juey8lQu8e8-LHlPHlW8YUVpoBFDYYHXT4NnLN13\",\"y\":\"AXjoDM7qGOnxzh2vdSLILTEbMs_PQx0aQgugj_vqz5gPM5XHmDp9EsU5A--WpVU5\"}",
+            "members": {
+                "crv": "P-384",
+                "kty": "EC",
+                "x": "jbVe0wRRwpiUjcT7L7e36L29juey8lQu8e8-LHlPHlW8YUVpoBFDYYHXT4NnLN13",
+                "y": "AXjoDM7qGOnxzh2vdSLILTEbMs_PQx0aQgugj_vqz5gPM5XHmDp9EsU5A--WpVU5"
+            },
+            "required": {
+                "crv": "P-384",
+                "kty": "EC",
+                "x": "jbVe0wRRwpiUjcT7L7e36L29juey8lQu8e8-LHlPHlW8YUVpoBFDYYHXT4NnLN13",
+                "y": "AXjoDM7qGOnxzh2vdSLILTEbMs_PQx0aQgugj_vqz5gPM5XHmDp9EsU5A--WpVU5"
+            },
+            "algorithm": "ES384",
+            "thumbprint": "nZJ1y4DPHYFzPR6hAgnxayLDsOJcSAtfIO9hG2GxPa8",
+            "thumbprintSha512": "QZLyAkRZW83kdoIO7wWH52becLFBlamC1_gYLYPVK9uq6kZRV6kVg8OSUo5QpVOX9ybZzNFvIh2FW-QvElHw9w",
+            "keyJwk": {
+                "crv": "P-384",
+                "kty": "EC",
+                "x": "jbVe0wRRwpiUjcT7L7e36L29juey8lQu8e8-LHlPHlW8YUVpoBFDYYHXT4NnLN13",
+                "y": "AXjoDM7qGOnxzh2vdSLILTEbMs_PQx0aQgugj_vqz5gPM5XHmDp9EsU5A--WpVU5"
+            }
+        },
+        {
+            "json": "{\"crv\":\"P-521\",\"kty\":\"EC\",\"x\":\"ABLNcqviI6Sws2vhYd5QoccigVSBDSO_9DMuP0f9-H_BWYNTgcjQdeu-vygsrkB3eNeHWWRGWpmp3QnEx3CUrHsq\",\"y\":\"AZAZ_ks5ex_-N8ZtZ71GVoi9VQELO85-Vpwu7xRDdubL7m-6eBLM-BlcmuHhv8dM8qzMx1RvdsM6ZVXx4sOuIdBl\"}",
+            "members": {
+                "crv": "P-521",
+                "kty": "EC",
+                "x": "ABLNcqviI6Sws2vhYd5QoccigVSBDSO_9DMuP0f9-H_BWYNTgcjQdeu-vygsrkB3eNeHWWRGWpmp3QnEx3CUrHsq",
+                "y": "AZAZ_ks5ex_-N8ZtZ71GVoi9VQELO85-Vpwu7xRDdubL7m-6eBLM-BlcmuHhv8dM8qzMx1RvdsM6ZVXx4sOuIdBl"
+            },
+            "required": {
+                "crv": "P-521",
+                "kty": "EC",
+                "x": "ABLNcqviI6Sws2vhYd5QoccigVSBDSO_9DMuP0f9-H_BWYNTgcjQdeu-vygsrkB3eNeHWWRGWpmp3QnEx3CUrHsq",
+                "y": "AZAZ_ks5ex_-N8ZtZ71GVoi9VQELO85-Vpwu7xRDdubL7m-6eBLM-BlcmuHhv8dM8qzMx1RvdsM6ZVXx4sOuIdBl"
+            },
+            "algorithm": "ES512",
+            "thumbprint": "4Y4JZkjAuigTiojlz41xNI01GdKZi6edprnl_xFiTPA",
+            "thumbprintSha512": "LBT1JAf94fNAM6dOobAQpiu2FZezIn74Of_lKP4MgSk_ZnYyN08rRW8tws39sng9fPDgRq9wveYEw30UqMCbiA",
+            "keyJwk": {
+                "crv": "P-521",
+                "kty": "EC",
+                "x": "ABLNcqviI6Sws2vhYd5QoccigVSBDSO_9DMuP0f9-H_BWYNTgcjQdeu-vygsrkB3eNeHWWRGWpmp3QnEx3CUrHsq",
+                "y": "AZAZ_ks5ex_-N8ZtZ71GVoi9VQELO85-Vpwu7xRDdubL7m-6eBLM-BlcmuHhv8dM8qzMx1RvdsM6ZVXx4sOuIdBl"
+            }
+        },
+        {
+            "json": "{\"kty\":\"OKP\",\"crv\":\"Ed25519\",\"x\":\"PySlKvwAv8AuQ-UGNJyeIcXqfBpfxplO74cw3a4hdHw\"}",
+            "members": {
+                "crv": "Ed25519",
+                "kty": "OKP",
+                "x": "PySlKvwAv8AuQ-UGNJyeIcXqfBpfxplO74cw3a4hdHw"
+            },
+            "required": {
+                "crv": "Ed25519",
+                "kty": "OKP",
+                "x": "PySlKvwAv8AuQ-UGNJyeIcXqfBpfxplO74cw3a4hdHw"
+            },
+            "algorithm": "EdDSA",
+            "thumbprint": "tOf6XJviiN0ZTp_O0tu23XhkNy6IJn8el8uXoZVK3Xk",
+            "thumbprintSha512": "BBjjRxMYIihyDFw2OQpDWK_ZVhIxqna3LRNL2rC178CzmudI6xhBy_9sclkm8MzOXEbGIYCmNA9B0Sa1UFqwvA",
+            "keyJwk": {
+                "crv": "Ed25519",
+                "kty": "OKP",
+                "x": "PySlKvwAv8AuQ-UGNJyeIcXqfBpfxplO74cw3a4hdHw"
+            }
+        },
+        {
+            "json": "{\"kty\":\"RSA\",\"n\":\"wmIzTC26DVXVQOY-LYllKD-Zgb5-G9suf8aU1aT1tC2XXdwEeg2Wlpj6Ak9u38QM6WnH0r4uCu7zLCzfODAMvCwV4y2BmL5f3jiFuovIRZOgzgFWVLW9qyNL05eCP6oBN2jmctl0T25JvWMrAkZzL6QFt-cg47mH64MylLzraX9xGNDTitfPi-vOejSfFdL0zBVQ8VmuuCKMYLRNrqX2DNZznVUl3En5x7ebKKp-XiqVgz9Qc5etxGJ-5bJ8kskX9LoMivmcwwuep71xHf-b2uMbKl8nGvpI5-o0MOsksyT2iMz4ZagEcD6xJs22W7cLxLVqOd9ZpcTWeX2IzQvE2w\",\"e\":\"AQAB\",\"alg\":\"RS512\"}",
+            "members": {
+                "alg": "RS512",
+                "e": "AQAB",
+                "kty": "RSA",
+                "n": "wmIzTC26DVXVQOY-LYllKD-Zgb5-G9suf8aU1aT1tC2XXdwEeg2Wlpj6Ak9u38QM6WnH0r4uCu7zLCzfODAMvCwV4y2BmL5f3jiFuovIRZOgzgFWVLW9qyNL05eCP6oBN2jmctl0T25JvWMrAkZzL6QFt-cg47mH64MylLzraX9xGNDTitfPi-vOejSfFdL0zBVQ8VmuuCKMYLRNrqX2DNZznVUl3En5x7ebKKp-XiqVgz9Qc5etxGJ-5bJ8kskX9LoMivmcwwuep71xHf-b2uMbKl8nGvpI5-o0MOsksyT2iMz4ZagEcD6xJs22W7cLxLVqOd9ZpcTWeX2IzQvE2w"
+            },
+            "required": {
+                "e": "AQAB",
+                "kty": "RSA",
+                "n": "wmIzTC26DVXVQOY-LYllKD-Zgb5-G9suf8aU1aT1tC2XXdwEeg2Wlpj6Ak9u38QM6WnH0r4uCu7zLCzfODAMvCwV4y2BmL5f3jiFuovIRZOgzgFWVLW9qyNL05eCP6oBN2jmctl0T25JvWMrAkZzL6QFt-cg47mH64MylLzraX9xGNDTitfPi-vOejSfFdL0zBVQ8VmuuCKMYLRNrqX2DNZznVUl3En5x7ebKKp-XiqVgz9Qc5etxGJ-5bJ8kskX9LoMivmcwwuep71xHf-b2uMbKl8nGvpI5-o0MOsksyT2iMz4ZagEcD6xJs22W7cLxLVqOd9ZpcTWeX2IzQvE2w"
+            },
+            "algorithm": "RS512",
+            "thumbprint": "VvkJfUlYHV8N7Je_hNvMvUNrpiOcKYkpa_xGsXx6s3s",
+            "thumbprintSha512": "NZOQxU4GdB4uoPSAztLAuKTRSoxJZaKci-j_y6gVC6OyRa-DoSUzJEQ7yytN6R8xM6YxfcBcW0j6Hi1CL7OGCw",
+            "keyJwk": {
+                "e": "AQAB",
+                "kty": "RSA",
+                "n": "wmIzTC26DVXVQOY-LYllKD-Zgb5-G9suf8aU1aT1tC2XXdwEeg2Wlpj6Ak9u38QM6WnH0r4uCu7zLCzfODAMvCwV4y2BmL5f3jiFuovIRZOgzgFWVLW9qyNL05eCP6oBN2jmctl0T25JvWMrAkZzL6QFt-cg47mH64MylLzraX9xGNDTitfPi-vOejSfFdL0zBVQ8VmuuCKMYLRNrqX2DNZznVUl3En5x7ebKKp-XiqVgz9Qc5etxGJ-5bJ8kskX9LoMivmcwwuep71xHf-b2uMbKl8nGvpI5-o0MOsksyT2iMz4ZagEcD6xJs22W7cLxLVqOd9ZpcTWeX2IzQvE2w"
+            }
+        },
+        {
+            "json": "{\"kty\":\"RSA\",\"n\":\"wmIzTC26DVXVQOY-LYllKD-Zgb5-G9suf8aU1aT1tC2XXdwEeg2Wlpj6Ak9u38QM6WnH0r4uCu7zLCzfODAMvCwV4y2BmL5f3jiFuovIRZOgzgFWVLW9qyNL05eCP6oBN2jmctl0T25JvWMrAkZzL6QFt-cg47mH64MylLzraX9xGNDTitfPi-vOejSfFdL0zBVQ8VmuuCKMYLRNrqX2DNZznVUl3En5x7ebKKp-XiqVgz9Qc5etxGJ-5bJ8kskX9LoMivmcwwuep71xHf-b2uMbKl8nGvpI5-o0MOsksyT2iMz4ZagEcD6xJs22W7cLxLVqOd9ZpcTWeX2IzQvE2w\",\"e\":\"AQAB\",\"kid\":\"a\",\"kid\":\"b\"}",
+            "members": {
+                "e": "AQAB",
+                "kid": "b",
+                "kty": "RSA",
+                "n": "wmIzTC26DVXVQOY-LYllKD-Zgb5-G9suf8aU1aT1tC2XXdwEeg2Wlpj6Ak9u38QM6WnH0r4uCu7zLCzfODAMvCwV4y2BmL5f3jiFuovIRZOgzgFWVLW9qyNL05eCP6oBN2jmctl0T25JvWMrAkZzL6QFt-cg47mH64MylLzraX9xGNDTitfPi-vOejSfFdL0zBVQ8VmuuCKMYLRNrqX2DNZznVUl3En5x7ebKKp-XiqVgz9Qc5etxGJ-5bJ8kskX9LoMivmcwwuep71xHf-b2uMbKl8nGvpI5-o0MOsksyT2iMz4ZagEcD6xJs22W7cLxLVqOd9ZpcTWeX2IzQvE2w"
+            },
+            "required": {
+                "e": "AQAB",
+                "kty": "RSA",
+                "n": "wmIzTC26DVXVQOY-LYllKD-Zgb5-G9suf8aU1aT1tC2XXdwEeg2Wlpj6Ak9u38QM6WnH0r4uCu7zLCzfODAMvCwV4y2BmL5f3jiFuovIRZOgzgFWVLW9qyNL05eCP6oBN2jmctl0T25JvWMrAkZzL6QFt-cg47mH64MylLzraX9xGNDTitfPi-vOejSfFdL0zBVQ8VmuuCKMYLRNrqX2DNZznVUl3En5x7ebKKp-XiqVgz9Qc5etxGJ-5bJ8kskX9LoMivmcwwuep71xHf-b2uMbKl8nGvpI5-o0MOsksyT2iMz4ZagEcD6xJs22W7cLxLVqOd9ZpcTWeX2IzQvE2w"
+            },
+            "algorithm": "RS256",
+            "thumbprint": "VvkJfUlYHV8N7Je_hNvMvUNrpiOcKYkpa_xGsXx6s3s",
+            "thumbprintSha512": "NZOQxU4GdB4uoPSAztLAuKTRSoxJZaKci-j_y6gVC6OyRa-DoSUzJEQ7yytN6R8xM6YxfcBcW0j6Hi1CL7OGCw",
+            "keyJwk": {
+                "e": "AQAB",
+                "kty": "RSA",
+                "n": "wmIzTC26DVXVQOY-LYllKD-Zgb5-G9suf8aU1aT1tC2XXdwEeg2Wlpj6Ak9u38QM6WnH0r4uCu7zLCzfODAMvCwV4y2BmL5f3jiFuovIRZOgzgFWVLW9qyNL05eCP6oBN2jmctl0T25JvWMrAkZzL6QFt-cg47mH64MylLzraX9xGNDTitfPi-vOejSfFdL0zBVQ8VmuuCKMYLRNrqX2DNZznVUl3En5x7ebKKp-XiqVgz9Qc5etxGJ-5bJ8kskX9LoMivmcwwuep71xHf-b2uMbKl8nGvpI5-o0MOsksyT2iMz4ZagEcD6xJs22W7cLxLVqOd9ZpcTWeX2IzQvE2w"
+            }
+        }
+    ],
+    "jwkReject": [
+        {
+            "json": "",
+            "error": "The JWK document is not valid JSON: Syntax error."
+        },
+        {
+            "json": "[]",
+            "error": "The JWK key type [missing] is not supported; expected one of RSA, EC, OKP."
+        },
+        {
+            "json": "5",
+            "error": "The JWK document is not valid JSON: the document is not a JSON object."
+        },
+        {
+            "json": "\"x\"",
+            "error": "The JWK document is not valid JSON: the document is not a JSON object."
+        },
+        {
+            "json": "{",
+            "error": "The JWK document is not valid JSON: Syntax error."
+        },
+        {
+            "json": "{\"kty\":\"RSA\"",
+            "error": "The JWK document is not valid JSON: Syntax error."
+        },
+        {
+            "json": "{\"a\":{\"b\":{\"c\":{\"d\":1}}}}",
+            "error": "The JWK document is not valid JSON: Maximum stack depth exceeded."
+        },
+        {
+            "json": "{\"kty\":\"oct\",\"k\":\"AAAA\"}",
+            "error": "The JWK key type [oct] is not supported; expected one of RSA, EC, OKP."
+        },
+        {
+            "json": "{\"kty\":\"ec\",\"crv\":\"P-256\",\"x\":\"AQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQE\",\"y\":\"AQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQE\"}",
+            "error": "The JWK key type [ec] is not supported; expected one of RSA, EC, OKP."
+        },
+        {
+            "json": "{\"kty\":\"RSA\",\"n\":\"wmIzTC26DVXVQOY-LYllKD-Zgb5-G9suf8aU1aT1tC2XXdwEeg2Wlpj6Ak9u38QM6WnH0r4uCu7zLCzfODAMvCwV4y2BmL5f3jiFuovIRZOgzgFWVLW9qyNL05eCP6oBN2jmctl0T25JvWMrAkZzL6QFt-cg47mH64MylLzraX9xGNDTitfPi-vOejSfFdL0zBVQ8VmuuCKMYLRNrqX2DNZznVUl3En5x7ebKKp-XiqVgz9Qc5etxGJ-5bJ8kskX9LoMivmcwwuep71xHf-b2uMbKl8nGvpI5-o0MOsksyT2iMz4ZagEcD6xJs22W7cLxLVqOd9ZpcTWeX2IzQvE2w\",\"e\":\"AQAB\",\"d\":\"AAAA\"}",
+            "error": "The JWK carries private member(s) \"d\" \u2014 only public JWKs are accepted."
+        },
+        {
+            "json": "{\"kty\":\"EC\",\"crv\":\"P-256\",\"x\":\"AQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQE\",\"y\":\"AQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQE\",\"d\":\"AA\",\"p\":\"AA\"}",
+            "error": "The JWK carries private member(s) \"d\", \"p\" \u2014 only public JWKs are accepted."
+        },
+        {
+            "json": "{\"kty\":\"RSA\",\"n\":\"wmIzTC26DVXVQOY-LYllKD-Zgb5-G9suf8aU1aT1tC2XXdwEeg2Wlpj6Ak9u38QM6WnH0r4uCu7zLCzfODAMvCwV4y2BmL5f3jiFuovIRZOgzgFWVLW9qyNL05eCP6oBN2jmctl0T25JvWMrAkZzL6QFt-cg47mH64MylLzraX9xGNDTitfPi-vOejSfFdL0zBVQ8VmuuCKMYLRNrqX2DNZznVUl3En5x7ebKKp-XiqVgz9Qc5etxGJ-5bJ8kskX9LoMivmcwwuep71xHf-b2uMbKl8nGvpI5-o0MOsksyT2iMz4ZagEcD6xJs22W7cLxLVqOd9ZpcTWeX2IzQvE2w\",\"e\":\"AQAB\",\"x5c\":[\"AAAA\"]}",
+            "error": "The JWK member \"x5c\" is not recognised for this key type and is rejected."
+        },
+        {
+            "json": "{\"kty\":\"RSA\",\"n\":\"wmIzTC26DVXVQOY-LYllKD-Zgb5-G9suf8aU1aT1tC2XXdwEeg2Wlpj6Ak9u38QM6WnH0r4uCu7zLCzfODAMvCwV4y2BmL5f3jiFuovIRZOgzgFWVLW9qyNL05eCP6oBN2jmctl0T25JvWMrAkZzL6QFt-cg47mH64MylLzraX9xGNDTitfPi-vOejSfFdL0zBVQ8VmuuCKMYLRNrqX2DNZznVUl3En5x7ebKKp-XiqVgz9Qc5etxGJ-5bJ8kskX9LoMivmcwwuep71xHf-b2uMbKl8nGvpI5-o0MOsksyT2iMz4ZagEcD6xJs22W7cLxLVqOd9ZpcTWeX2IzQvE2w\"}",
+            "error": "The JWK is missing the required member \"e\"."
+        },
+        {
+            "json": "{\"kty\":\"RSA\",\"n\":\"wmIzTC26DVXVQOY-LYllKD-Zgb5-G9suf8aU1aT1tC2XXdwEeg2Wlpj6Ak9u38QM6WnH0r4uCu7zLCzfODAMvCwV4y2BmL5f3jiFuovIRZOgzgFWVLW9qyNL05eCP6oBN2jmctl0T25JvWMrAkZzL6QFt-cg47mH64MylLzraX9xGNDTitfPi-vOejSfFdL0zBVQ8VmuuCKMYLRNrqX2DNZznVUl3En5x7ebKKp-XiqVgz9Qc5etxGJ-5bJ8kskX9LoMivmcwwuep71xHf-b2uMbKl8nGvpI5-o0MOsksyT2iMz4ZagEcD6xJs22W7cLxLVqOd9ZpcTWeX2IzQvE2w\",\"e\":65537}",
+            "error": "The JWK member \"e\" must be a string."
+        },
+        {
+            "json": "{\"kty\":\"RSA\",\"n\":\"AAEC\",\"e\":\"AQAB\"}",
+            "error": "The JWK member \"n\" is not a minimal big-endian integer (it has a leading zero octet)."
+        },
+        {
+            "json": "{\"kty\":\"RSA\",\"n\":\"wmIzTC26DVXVQOY-LYllKD-Zgb5-G9suf8aU1aT1tC2XXdwEeg2Wlpj6Ak9u38QM6WnH0r4uCu7zLCzfODAMvCwV4y2BmL5f3jiFuovIRZOgzgFWVLW9qyNL05eCP6oBN2jmctl0T25JvWMrAkZzL6QFt-cg47mH64MylLzraX9xGNDTitfPi-vOejSfFdL0zBVQ8VmuuCKMYLRNrqX2DNZznVUl3En5x7ebKKp-XiqVgz9Qc5etxGJ-5bJ8kskX9LoMivmcwwuep71xHf-b2uMbKl8nGvpI5-o0MOsksyT2iMz4ZagEcD6xJs22W7cLxLVqOd9ZpcTWeX2IzQvE2w\",\"e\":\"AQAB+\"}",
+            "error": "The JWK member \"e\" is not valid base64url."
+        },
+        {
+            "json": "{\"kty\":\"RSA\",\"n\":\"wmIzTC26DVXVQOY-LYllKD-Zgb5-G9suf8aU1aT1tC2XXdwEeg2Wlpj6Ak9u38QM6WnH0r4uCu7zLCzfODAMvCwV4y2BmL5f3jiFuovIRZOgzgFWVLW9qyNL05eCP6oBN2jmctl0T25JvWMrAkZzL6QFt-cg47mH64MylLzraX9xGNDTitfPi-vOejSfFdL0zBVQ8VmuuCKMYLRNrqX2DNZznVUl3En5x7ebKKp-XiqVgz9Qc5etxGJ-5bJ8kskX9LoMivmcwwuep71xHf-b2uMbKl8nGvpI5-o0MOsksyT2iMz4ZagEcD6xJs22W7cLxLVqOd9ZpcTWeX2IzQvE2w\",\"e\":\"AQAB\",\"alg\":\"ES256\"}",
+            "error": "The JWK member \"alg\" is ES256, which does not match this key (expected RS256, RS384 or RS512)."
+        },
+        {
+            "json": "{\"kty\":\"RSA\",\"n\":\"wmIzTC26DVXVQOY-LYllKD-Zgb5-G9suf8aU1aT1tC2XXdwEeg2Wlpj6Ak9u38QM6WnH0r4uCu7zLCzfODAMvCwV4y2BmL5f3jiFuovIRZOgzgFWVLW9qyNL05eCP6oBN2jmctl0T25JvWMrAkZzL6QFt-cg47mH64MylLzraX9xGNDTitfPi-vOejSfFdL0zBVQ8VmuuCKMYLRNrqX2DNZznVUl3En5x7ebKKp-XiqVgz9Qc5etxGJ-5bJ8kskX9LoMivmcwwuep71xHf-b2uMbKl8nGvpI5-o0MOsksyT2iMz4ZagEcD6xJs22W7cLxLVqOd9ZpcTWeX2IzQvE2w\",\"e\":\"AQAB\",\"use\":\"enc\"}",
+            "error": "The JWK member \"use\" is [enc]; only 'sig' keys are usable here."
+        },
+        {
+            "json": "{\"kty\":\"RSA\",\"n\":\"wmIzTC26DVXVQOY-LYllKD-Zgb5-G9suf8aU1aT1tC2XXdwEeg2Wlpj6Ak9u38QM6WnH0r4uCu7zLCzfODAMvCwV4y2BmL5f3jiFuovIRZOgzgFWVLW9qyNL05eCP6oBN2jmctl0T25JvWMrAkZzL6QFt-cg47mH64MylLzraX9xGNDTitfPi-vOejSfFdL0zBVQ8VmuuCKMYLRNrqX2DNZznVUl3En5x7ebKKp-XiqVgz9Qc5etxGJ-5bJ8kskX9LoMivmcwwuep71xHf-b2uMbKl8nGvpI5-o0MOsksyT2iMz4ZagEcD6xJs22W7cLxLVqOd9ZpcTWeX2IzQvE2w\",\"e\":\"AQAB\",\"kid\":\"\"}",
+            "error": "The JWK member \"kid\" must not be empty."
+        },
+        {
+            "json": "{\"kty\":\"EC\",\"crv\":\"P-384\",\"x\":\"AQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQE\",\"y\":\"AQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQE\"}",
+            "error": "The JWK member \"x\" must be exactly 48 bytes for P-384, got 32."
+        },
+        {
+            "json": "{\"kty\":\"EC\",\"crv\":\"secp256k1\",\"x\":\"AQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQE\",\"y\":\"AQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQE\"}",
+            "error": "The JWK curve [secp256k1] is not supported; expected one of P-256, P-384, P-521 (EC) or Ed25519 (OKP)."
+        },
+        {
+            "json": "{\"kty\":\"OKP\",\"crv\":\"X25519\",\"x\":\"AQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQE\"}",
+            "error": "The JWK curve [X25519] is not supported; expected one of P-256, P-384, P-521 (EC) or Ed25519 (OKP)."
+        },
+        {
+            "json": "{\"kty\":\"OKP\",\"crv\":\"Ed25519\",\"x\":\"AAEC\"}",
+            "error": "The JWK member \"x\" must be exactly 32 bytes for Ed25519, got 3."
+        },
+        {
+            "json": "{\"kty\":\"EC\",\"crv\":\"P-256\",\"x\":\"AQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQE\",\"y\":\"AQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQE\",\"alg\":\"ES384\"}",
+            "error": "The JWK member \"alg\" is ES384, which does not match this key (expected ES256)."
+        },
+        {
+            "json": "{\"kty\":\"RSA\",\"n\":\"wmIzTC26DVXVQOY-LYllKD-Zgb5-G9suf8aU1aT1tC2XXdwEeg2Wlpj6Ak9u38QM6WnH0r4uCu7zLCzfODAMvCwV4y2BmL5f3jiFuovIRZOgzgFWVLW9qyNL05eCP6oBN2jmctl0T25JvWMrAkZzL6QFt-cg47mH64MylLzraX9xGNDTitfPi-vOejSfFdL0zBVQ8VmuuCKMYLRNrqX2DNZznVUl3En5x7ebKKp-XiqVgz9Qc5etxGJ-5bJ8kskX9LoMivmcwwuep71xHf-b2uMbKl8nGvpI5-o0MOsksyT2iMz4ZagEcD6xJs22W7cLxLVqOd9ZpcTWeX2IzQvE2w\",\"e\":\"AQAB\",\"kid\":7}",
+            "error": "The JWK member \"kid\" must be a string."
+        },
+        {
+            "json": "{\"kty\":1}",
+            "error": "The JWK key type [1] is not supported; expected one of RSA, EC, OKP."
+        },
+        {
+            "json": "{\"kty\":true}",
+            "error": "The JWK key type [1] is not supported; expected one of RSA, EC, OKP."
+        },
+        {
+            "json": "{\"kty\":null}",
+            "error": "The JWK key type [missing] is not supported; expected one of RSA, EC, OKP."
+        },
+        {
+            "json": "{\"kty\":[\"RSA\"]}",
+            "error": "The JWK key type [missing] is not supported; expected one of RSA, EC, OKP."
+        },
+        {
+            "json": "{\"kty\":\"RSA\",\"n\":\"AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA\",\"e\":\"AQAB\"}",
+            "error": "The JWK input is 8193 bytes, over the 8192-byte cap."
+        },
+        {
+            "json": "{\"kty\":\"RSA\",\"n\":\"wmIzTC26DVXVQOY-LYllKD-Zgb5-G9suf8aU1aT1tC2XXdwEeg2Wlpj6Ak9u38QM6WnH0r4uCu7zLCzfODAMvCwV4y2BmL5f3jiFuovIRZOgzgFWVLW9qyNL05eCP6oBN2jmctl0T25JvWMrAkZzL6QFt-cg47mH64MylLzraX9xGNDTitfPi-vOejSfFdL0zBVQ8VmuuCKMYLRNrqX2DNZznVUl3En5x7ebKKp-XiqVgz9Qc5etxGJ-5bJ8kskX9LoMivmcwwuep71xHf-b2uMbKl8nGvpI5-o0MOsksyT2iMz4ZagEcD6xJs22W7cLxLVqOd9ZpcTWeX2IzQvE2w\",\"e\":\"AQAB\",\"n2\":\"x\"}",
+            "error": "The JWK member \"n2\" is not recognised for this key type and is rejected."
+        },
+        {
+            "json": "{\"0\":\"RSA\"}",
+            "error": "The JWK key type [missing] is not supported; expected one of RSA, EC, OKP."
+        },
+        {
+            "json": "{\"kty\":\"EC\",\"crv\":\"P-256\",\"x\":\"AQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQE\",\"y\":\"AQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEB\"}",
+            "error": "The JWK member \"y\" must be exactly 32 bytes for P-256, got 33."
+        },
+        {
+            "json": "{\"kty\":\"RSA\",\"n\":\"AQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQE\",\"e\":\"AQAB\"}",
+            "error": "The RSA key must be at least 2048 bits; got [1017]."
+        },
+        {
+            "json": "{\"kty\":\"EC\",\"crv\":\"P-256\",\"x\":\"AQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQE\",\"y\":\"AQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQE\"}",
+            "error": "The public key could not be read."
+        },
+        {
+            "json": "{\"kty\":\"RSA\",\"n\":\"wmIzTC26DVXVQOY-LYllKD-Zgb5-G9suf8aU1aT1tC2XXdwEeg2Wlpj6Ak9u38QM6WnH0r4uCu7zLCzfODAMvCwV4y2BmL5f3jiFuovIRZOgzgFWVLW9qyNL05eCP6oBN2jmctl0T25JvWMrAkZzL6QFt-cg47mH64MylLzraX9xGNDTitfPi-vOejSfFdL0zBVQ8VmuuCKMYLRNrqX2DNZznVUl3En5x7ebKKp-XiqVgz9Qc5etxGJ-5bJ8kskX9LoMivmcwwuep71xHf-b2uMbKl8nGvpI5-o0MOsksyT2iMz4ZagEcD6xJs22W7cLxLVqOd9ZpcTWeX2IzQvE2w\",\"e\":\"AQAB\",\"alg\":\"RS1\"}",
+            "error": "The JWK member \"alg\" is RS1, which does not match this key (expected RS256, RS384 or RS512)."
+        },
+        {
+            "json": "                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                 ",
+            "error": "The JWK input is 16385 bytes, over the 16384-byte cap."
+        }
+    ],
+    "jwkErrors": [
+        {
+            "call": "withKid.empty",
+            "error": "The JWK member \"kid\" must not be empty."
+        },
+        {
+            "call": "withUse.enc",
+            "error": "The JWK member \"use\" is [enc]; only 'sig' keys are usable here."
+        },
+        {
+            "call": "withAlg.ES256",
+            "error": "The JWK member \"alg\" is ES256, which does not match this key (expected RS256, RS384 or RS512)."
+        },
+        {
+            "call": "withAlg.ec.ES384",
+            "error": "The JWK member \"alg\" is ES384, which does not match this key (expected ES256)."
+        },
+        {
+            "call": "withAlg.okp.RS256",
+            "error": "The JWK member \"alg\" is RS256, which does not match this key (expected EdDSA)."
+        }
+    ],
+    "jwkWith": {
+        "alg": "RS384",
+        "e": "AQAB",
+        "kty": "RSA",
+        "n": "wmIzTC26DVXVQOY-LYllKD-Zgb5-G9suf8aU1aT1tC2XXdwEeg2Wlpj6Ak9u38QM6WnH0r4uCu7zLCzfODAMvCwV4y2BmL5f3jiFuovIRZOgzgFWVLW9qyNL05eCP6oBN2jmctl0T25JvWMrAkZzL6QFt-cg47mH64MylLzraX9xGNDTitfPi-vOejSfFdL0zBVQ8VmuuCKMYLRNrqX2DNZznVUl3En5x7ebKKp-XiqVgz9Qc5etxGJ-5bJ8kskX9LoMivmcwwuep71xHf-b2uMbKl8nGvpI5-o0MOsksyT2iMz4ZagEcD6xJs22W7cLxLVqOd9ZpcTWeX2IzQvE2w",
+        "use": "sig"
+    }
+}

@@ -1,0 +1,384 @@
+{
+    "encode": [
+        {
+            "bytes": "",
+            "base64url": "",
+            "base64": "",
+            "base32": "",
+            "hex": ""
+        },
+        {
+            "bytes": "00",
+            "base64url": "AA",
+            "base64": "AA==",
+            "base32": "AA",
+            "hex": "00"
+        },
+        {
+            "bytes": "ff",
+            "base64url": "_w",
+            "base64": "/w==",
+            "base32": "74",
+            "hex": "ff"
+        },
+        {
+            "bytes": "66",
+            "base64url": "Zg",
+            "base64": "Zg==",
+            "base32": "MY",
+            "hex": "66"
+        },
+        {
+            "bytes": "666f",
+            "base64url": "Zm8",
+            "base64": "Zm8=",
+            "base32": "MZXQ",
+            "hex": "666f"
+        },
+        {
+            "bytes": "666f6f",
+            "base64url": "Zm9v",
+            "base64": "Zm9v",
+            "base32": "MZXW6",
+            "hex": "666f6f"
+        },
+        {
+            "bytes": "666f6f62",
+            "base64url": "Zm9vYg",
+            "base64": "Zm9vYg==",
+            "base32": "MZXW6YQ",
+            "hex": "666f6f62"
+        },
+        {
+            "bytes": "666f6f6261",
+            "base64url": "Zm9vYmE",
+            "base64": "Zm9vYmE=",
+            "base32": "MZXW6YTB",
+            "hex": "666f6f6261"
+        },
+        {
+            "bytes": "666f6f626172",
+            "base64url": "Zm9vYmFy",
+            "base64": "Zm9vYmFy",
+            "base32": "MZXW6YTBOI",
+            "hex": "666f6f626172"
+        },
+        {
+            "bytes": "fbff",
+            "base64url": "-_8",
+            "base64": "+/8=",
+            "base32": "7P7Q",
+            "hex": "fbff"
+        },
+        {
+            "bytes": "fbffbf",
+            "base64url": "-_-_",
+            "base64": "+/+/",
+            "base32": "7P736",
+            "hex": "fbffbf"
+        },
+        {
+            "bytes": "000102030405060708090a0b0c0d0e0f101112131415161718191a1b1c1d1e1f",
+            "base64url": "AAECAwQFBgcICQoLDA0ODxAREhMUFRYXGBkaGxwdHh8",
+            "base64": "AAECAwQFBgcICQoLDA0ODxAREhMUFRYXGBkaGxwdHh8=",
+            "base32": "AAAQEAYEAUDAOCAJBIFQYDIOB4IBCEQTCQKRMFYYDENBWHA5DYPQ",
+            "hex": "000102030405060708090a0b0c0d0e0f101112131415161718191a1b1c1d1e1f"
+        },
+        {
+            "bytes": "deadbeefcafebabe00ff7f80",
+            "base64url": "3q2-78r-ur4A_3-A",
+            "base64": "3q2+78r+ur4A/3+A",
+            "base32": "32W3536K725L4AH7P6AA",
+            "hex": "deadbeefcafebabe00ff7f80"
+        },
+        {
+            "bytes": "a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5",
+            "base64url": "paWlpaWlpaWlpaWlpaWlpaWlpaWlpaWlpaWlpaWlpaWlpaWlpaWlpaWlpaWlpaWlpaWlpaWlpaWlpaWlpQ",
+            "base64": "paWlpaWlpaWlpaWlpaWlpaWlpaWlpaWlpaWlpaWlpaWlpaWlpaWlpaWlpaWlpaWlpaWlpaWlpaWlpaWlpQ==",
+            "base32": "UWS2LJNFUWS2LJNFUWS2LJNFUWS2LJNFUWS2LJNFUWS2LJNFUWS2LJNFUWS2LJNFUWS2LJNFUWS2LJNFUWS2LJNFUWS2LJNFUU",
+            "hex": "a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5"
+        }
+    ],
+    "decode": {
+        "base64url": [
+            {
+                "text": "Zg",
+                "bytes": "66"
+            },
+            {
+                "text": "Zm8",
+                "bytes": "666f"
+            },
+            {
+                "text": "Zm9v",
+                "bytes": "666f6f"
+            },
+            {
+                "text": "Zm9vYg",
+                "bytes": "666f6f62"
+            },
+            {
+                "text": "-_8",
+                "bytes": "fbff"
+            },
+            {
+                "text": "AAEC",
+                "bytes": "000102"
+            },
+            {
+                "text": "",
+                "error": "The value is not valid, unpadded base64url."
+            },
+            {
+                "text": "Zg==",
+                "error": "The value is not valid, unpadded base64url."
+            },
+            {
+                "text": "Zm9v+",
+                "error": "The value is not valid, unpadded base64url."
+            },
+            {
+                "text": "Zm9v/",
+                "error": "The value is not valid, unpadded base64url."
+            },
+            {
+                "text": "Z",
+                "error": "The value is not valid, unpadded base64url."
+            },
+            {
+                "text": "QR",
+                "error": "The value is not valid, unpadded base64url."
+            },
+            {
+                "text": "QQ",
+                "bytes": "41"
+            },
+            {
+                "text": "Zm9vY",
+                "error": "The value is not valid, unpadded base64url."
+            },
+            {
+                "text": "Zh",
+                "error": "The value is not valid, unpadded base64url."
+            },
+            {
+                "text": " Zg",
+                "error": "The value is not valid, unpadded base64url."
+            },
+            {
+                "text": "Zg ",
+                "error": "The value is not valid, unpadded base64url."
+            },
+            {
+                "text": "Zm9v.",
+                "error": "The value is not valid, unpadded base64url."
+            },
+            {
+                "text": "Zg\n",
+                "error": "The value is not valid, unpadded base64url."
+            },
+            {
+                "text": "\u00e9",
+                "error": "The value is not valid, unpadded base64url."
+            }
+        ],
+        "base64": [
+            {
+                "text": "Zg==",
+                "bytes": "66"
+            },
+            {
+                "text": "Zm8=",
+                "bytes": "666f"
+            },
+            {
+                "text": "Zm9v",
+                "bytes": "666f6f"
+            },
+            {
+                "text": "+/8=",
+                "bytes": "fbff"
+            },
+            {
+                "text": "AAEC",
+                "bytes": "000102"
+            },
+            {
+                "text": "",
+                "error": "The value is not valid, padded standard base64."
+            },
+            {
+                "text": "Zg",
+                "error": "The value is not valid, padded standard base64."
+            },
+            {
+                "text": "Zg=",
+                "error": "The value is not valid, padded standard base64."
+            },
+            {
+                "text": "Zh==",
+                "error": "The value is not valid, padded standard base64."
+            },
+            {
+                "text": "Zm9=",
+                "error": "The value is not valid, padded standard base64."
+            },
+            {
+                "text": "Zm9v====",
+                "error": "The value is not valid, padded standard base64."
+            },
+            {
+                "text": "-_8=",
+                "error": "The value is not valid, padded standard base64."
+            },
+            {
+                "text": "Zm 9v",
+                "error": "The value is not valid, padded standard base64."
+            },
+            {
+                "text": "Zm9v\n",
+                "error": "The value is not valid, padded standard base64."
+            },
+            {
+                "text": "Z===",
+                "error": "The value is not valid, padded standard base64."
+            },
+            {
+                "text": "=Zm9",
+                "error": "The value is not valid, padded standard base64."
+            },
+            {
+                "text": "Zm=v",
+                "error": "The value is not valid, padded standard base64."
+            }
+        ],
+        "base32": [
+            {
+                "text": "",
+                "bytes": ""
+            },
+            {
+                "text": "MY======",
+                "bytes": "66"
+            },
+            {
+                "text": "MZXQ====",
+                "bytes": "666f"
+            },
+            {
+                "text": "MZXW6===",
+                "bytes": "666f6f"
+            },
+            {
+                "text": "MZXW6YQ=",
+                "bytes": "666f6f62"
+            },
+            {
+                "text": "MZXW6YTB",
+                "bytes": "666f6f6261"
+            },
+            {
+                "text": "MZXW6YTBOI======",
+                "bytes": "666f6f626172"
+            },
+            {
+                "text": "mzxw6ytboi",
+                "bytes": "666f6f626172"
+            },
+            {
+                "text": "MZXW6YTBOI",
+                "bytes": "666f6f626172"
+            },
+            {
+                "text": "ABCDEFGHIJKLMNOP",
+                "bytes": "00443214c74254b635cf"
+            },
+            {
+                "text": "MZXW6YTB01",
+                "error": "The value contains a character outside the base32 alphabet: [0]."
+            },
+            {
+                "text": "MZXW 6YTB",
+                "error": "The value contains a character outside the base32 alphabet: [ ]."
+            },
+            {
+                "text": "MZ==XW6Y",
+                "error": "The value contains a character outside the base32 alphabet: [=]."
+            },
+            {
+                "text": "MZXW6YTBOI==",
+                "error": "The value contains a character outside the base32 alphabet: [=]."
+            },
+            {
+                "text": "MZXW6YTBOJ",
+                "error": "The base32 value has a non-zero sub-byte remainder and is not canonical."
+            },
+            {
+                "text": "MZXW6YTBO",
+                "error": "The value contains a character outside the base32 alphabet: [O]."
+            },
+            {
+                "text": "======",
+                "error": "The value contains a character outside the base32 alphabet: [=]."
+            },
+            {
+                "text": "M",
+                "error": "The value contains a character outside the base32 alphabet: [M]."
+            },
+            {
+                "text": "MZ=",
+                "error": "The value contains a character outside the base32 alphabet: [=]."
+            },
+            {
+                "text": "MZXW6YT!",
+                "error": "The value contains a character outside the base32 alphabet: [!]."
+            }
+        ],
+        "hex": [
+            {
+                "text": "",
+                "bytes": ""
+            },
+            {
+                "text": "00",
+                "bytes": "00"
+            },
+            {
+                "text": "ff",
+                "bytes": "ff"
+            },
+            {
+                "text": "FF",
+                "bytes": "ff"
+            },
+            {
+                "text": "deadBEEF",
+                "bytes": "deadbeef"
+            },
+            {
+                "text": "0",
+                "error": "The value is not valid hexadecimal."
+            },
+            {
+                "text": "abc",
+                "error": "The value is not valid hexadecimal."
+            },
+            {
+                "text": "zz",
+                "error": "The value is not valid hexadecimal."
+            },
+            {
+                "text": "0x00",
+                "error": "The value is not valid hexadecimal."
+            },
+            {
+                "text": " 00",
+                "error": "The value is not valid hexadecimal."
+            },
+            {
+                "text": "\u00e9\u00e9",
+                "error": "The value is not valid hexadecimal."
+            }
+        ]
+    }
+}
