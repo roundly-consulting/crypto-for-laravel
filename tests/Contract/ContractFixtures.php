@@ -28,6 +28,10 @@ use RoundlyConsulting\Crypto\Otp\Hotp;
 use RoundlyConsulting\Crypto\Otp\OtpAlgorithm;
 use RoundlyConsulting\Crypto\Otp\ProvisioningUri;
 use RoundlyConsulting\Crypto\Otp\Totp;
+use RoundlyConsulting\Crypto\Random\Bytes;
+use RoundlyConsulting\Crypto\Random\Csprng;
+use RoundlyConsulting\Crypto\Random\Secret;
+use RoundlyConsulting\Crypto\Random\Token;
 use RoundlyConsulting\Crypto\Signature\Algorithm;
 use RoundlyConsulting\Crypto\Signature\Ec\Der;
 use RoundlyConsulting\Crypto\Signature\EdDSA;
@@ -147,7 +151,25 @@ final class ContractFixtures
                 '0x00', ' 00', 'éé']),
         ];
 
-        return ['encode' => $encode, 'decode' => $decode];
+        $random = [];
+        $csprng = new Csprng;
+
+        foreach ([
+            'bytes.zero' => static fn (): mixed => $csprng->bytes(0),
+            'bytes.huge' => static fn (): mixed => $csprng->bytes(Bytes::MAXIMUM_LENGTH + 1),
+            'token.short' => static fn (): mixed => $csprng->token(Token::MINIMUM_LENGTH - 1),
+            'token.long' => static fn (): mixed => $csprng->token(Token::MAXIMUM_LENGTH + 1),
+            'numeric.zero' => static fn (): mixed => $csprng->numeric(0),
+            'alphanumeric.long' => static fn (): mixed => $csprng->alphanumeric(Token::MAXIMUM_LENGTH + 1),
+            'alphabet.empty' => static fn (): mixed => $csprng->fromAlphabet('', 8),
+            'alphabet.zero' => static fn (): mixed => $csprng->fromAlphabet('ab', 0),
+            'secret.zero' => static fn (): mixed => $csprng->secret(0),
+            'secret.long' => static fn (): mixed => $csprng->secret(Secret::MAXIMUM_CHARS + 1),
+        ] as $call => $run) {
+            $random[] = ['call' => $call, 'error' => self::error($run)];
+        }
+
+        return ['encode' => $encode, 'decode' => $decode, 'random' => $random];
     }
 
     /**
@@ -850,6 +872,9 @@ final class ContractFixtures
             '{"kty":"EC","crv":"P-256","x":"'.$x.'","y":"'.$x.'"}',
             '{"kty":"RSA","n":"'.$n.'","e":"AQAB","alg":"RS1"}',
             str_repeat(' ', 16385),
+            "{\"kty\":\"RSA\x01\"}", '{"kty":"\ud800"}', '{"kty":"\ud83d\ude00\u00e9\n\/"}', '{"kty":1.5e3}', '{"kty":-0}', '{"kty":"RSA","kty":"EC"}',
+            '{"kty":"RSA",}', '{"kty":"RSA"} x', "\t{ \"kty\" : [ true , false , null , { } ] }\r\n", '{"kty":"\x"}', '{"kty":01}', '{"kty":1.}', '{"kty":.5}', '{"kty":1e}',
+            '{"kty":tru}', '{"kty":"RSA"', '{"kty"}', '{"kty":"a\u12"}', '{"a":[[[1]]]}',
         ] as $json) {
             $jwkReject[] = ['json' => $json, 'error' => self::error(static fn (): mixed => Jwk::fromJson($json)->publicKey())];
         }
@@ -1045,6 +1070,11 @@ final class ContractFixtures
     // ── X.509 ───────────────────────────────────────────────────────────────
 
     /**
+     * Self-signed certificates, one per signature algorithm the verifier must agree on.
+     */
+    private const array ALGORITHM_FIXTURES = ['alg-rsa-sha1', 'alg-rsa-sha384', 'alg-rsa-sha512', 'alg-rsa-pss-sha256', 'alg-rsa-pss-sha512', 'alg-ec-p256-sha384', 'alg-ec-p384-sha256', 'alg-ec-p384-sha384'];
+
+    /**
      * @param  array<string, mixed>|null  $previous
      * @return array<string, mixed>
      */
@@ -1076,7 +1106,7 @@ final class ContractFixtures
 
         $inputs = $minted;
 
-        foreach (['ed25519', 'multi-cn', 'unknown-key-algorithm', 'v1', 'weak-1024'] as $name) {
+        foreach (['ed25519', 'multi-cn', 'unknown-key-algorithm', 'v1', 'weak-1024', ...self::ALGORITHM_FIXTURES, 'names-bmp', 'names-t61', 'time-generalized'] as $name) {
             $inputs['fixture:'.$name] = (string) file_get_contents(__DIR__.'/../Fixtures/x509/'.$name.'.pem');
         }
 
@@ -1117,7 +1147,7 @@ final class ContractFixtures
 
         $signedBy = [];
 
-        foreach ([['leaf', 'intermediate'], ['intermediate', 'root'], ['leaf', 'root'], ['root', 'root'], ['tpmLeaf', 'tpmRoot'], ['tpmLeaf', 'root'], ['fixture:weak-1024', 'fixture:weak-1024'], ['fixture:ed25519', 'fixture:ed25519'], ['fixture:v1', 'fixture:v1']] as [$subject, $issuer]) {
+        foreach ([['leaf', 'intermediate'], ['intermediate', 'root'], ['leaf', 'root'], ['root', 'root'], ['tpmLeaf', 'tpmRoot'], ['tpmLeaf', 'root'], ['fixture:weak-1024', 'fixture:weak-1024'], ['fixture:ed25519', 'fixture:ed25519'], ['fixture:v1', 'fixture:v1'], ...array_map(static fn (string $name): array => ['fixture:'.$name, 'fixture:'.$name], self::ALGORITHM_FIXTURES), ['fixture:alg-rsa-sha384', 'fixture:alg-rsa-sha512']] as [$subject, $issuer]) {
             $signedBy[] = ['certificate' => $subject, 'issuer' => $issuer, 'signed' => $parsed[$subject]->isSignedBy($parsed[$issuer])];
         }
 

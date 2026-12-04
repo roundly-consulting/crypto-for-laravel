@@ -380,5 +380,47 @@
                 "error": "The value is not valid hexadecimal."
             }
         ]
-    }
+    },
+    "random": [
+        {
+            "call": "bytes.zero",
+            "error": "A length of [0] is below the minimum of [1]."
+        },
+        {
+            "call": "bytes.huge",
+            "error": "A length of [1048577] is above the maximum of [1048576]."
+        },
+        {
+            "call": "token.short",
+            "error": "A length of [31] is below the minimum of [32]."
+        },
+        {
+            "call": "token.long",
+            "error": "A length of [4097] is above the maximum of [4096]."
+        },
+        {
+            "call": "numeric.zero",
+            "error": "A length of [0] is below the minimum of [1]."
+        },
+        {
+            "call": "alphanumeric.long",
+            "error": "A length of [4097] is above the maximum of [4096]."
+        },
+        {
+            "call": "alphabet.empty",
+            "error": "The alphabet must contain at least one character."
+        },
+        {
+            "call": "alphabet.zero",
+            "error": "A length of [0] is below the minimum of [1]."
+        },
+        {
+            "call": "secret.zero",
+            "error": "A length of [0] is below the minimum of [1]."
+        },
+        {
+            "call": "secret.long",
+            "error": "A length of [4097] is above the maximum of [4096]."
+        }
+    ]
 }
