@@ -151,6 +151,26 @@ it('rejects an oversize token', function (): void {
     (new Jws)->verify(str_repeat('a', Jws::MAX_ENCODED_BYTES + 1), hsSigner(), Algorithm::HS256);
 })->throws(MalformedTokenException::class);
 
+/*
+ * The cap is the caller's: a signed payload larger than 8 KiB (Apple's App Store
+ * notifications carry three certificates and two nested tokens) verifies under a larger
+ * cap, and a caller may tighten it below the default.
+ */
+it('verifies a token past the default cap under a larger caller cap', function (): void {
+    $compact = (new Jws)->sign([], ['blob' => str_repeat('x', Jws::MAX_ENCODED_BYTES)], hsSigner());
+
+    expect(strlen($compact))->toBeGreaterThan(Jws::MAX_ENCODED_BYTES)
+        ->and(fn () => (new Jws)->verify($compact, hsSigner(), Algorithm::HS256))->toThrow(MalformedTokenException::class)
+        ->and((new Jws)->verify($compact, hsSigner(), Algorithm::HS256, maxEncodedBytes: 65536)->get('blob'))
+        ->toBe(str_repeat('x', Jws::MAX_ENCODED_BYTES));
+});
+
+it('refuses a token past a tighter caller cap', function (): void {
+    $compact = (new Jws)->sign([], ['sub' => 'x'], hsSigner());
+
+    (new Jws)->verify($compact, hsSigner(), Algorithm::HS256, maxEncodedBytes: strlen($compact) - 1);
+})->throws(MalformedTokenException::class, 'The token exceeds the maximum permitted length.');
+
 it('rejects a token without three segments', function (): void {
     (new Jws)->verify('only.two', hsSigner(), Algorithm::HS256);
 })->throws(MalformedTokenException::class);

@@ -26,9 +26,9 @@ use SensitiveParameter;
 final class Jws
 {
     /**
-     * Upper bound on a compact JWS we will even attempt to decode. RS256 tokens
-     * with a full claim set stay well under 2 KB; 8 KB leaves generous headroom
-     * while capping decode effort.
+     * Default upper bound on a compact JWS we will even attempt to decode. RS256
+     * tokens with a full claim set stay well under 2 KB; 8 KB leaves generous
+     * headroom while capping decode effort. {@see verify()} takes a caller's own.
      */
     public const int MAX_ENCODED_BYTES = 8192;
 
@@ -68,16 +68,25 @@ final class Jws
      * The compact token is `#[SensitiveParameter]`: a JWS is usually a bearer
      * credential, so it never belongs in a stack trace.
      *
+     * $maxEncodedBytes caps the token's length before anything is decoded. The
+     * default fits bearer tokens; a caller verifying a larger signed document
+     * (an App Store notification carries three certificates and two nested
+     * tokens) passes its own bound.
+     *
      * @throws MalformedTokenException|AlgorithmMismatchException|InvalidEncodingException
      * @throws \RoundlyConsulting\Crypto\Signature\InvalidSignatureException
      */
-    public function verify(#[SensitiveParameter] string $compact, Verifier $verifier, Algorithm $expected): Claims
-    {
+    public function verify(
+        #[SensitiveParameter] string $compact,
+        Verifier $verifier,
+        Algorithm $expected,
+        int $maxEncodedBytes = self::MAX_ENCODED_BYTES,
+    ): Claims {
         if ($verifier->algorithm() !== $expected) {
             throw AlgorithmMismatchException::keyForAlgorithm($expected);
         }
 
-        if (strlen($compact) > self::MAX_ENCODED_BYTES) {
+        if (strlen($compact) > $maxEncodedBytes) {
             throw MalformedTokenException::make('The token exceeds the maximum permitted length.');
         }
 
