@@ -6,6 +6,8 @@ All notable changes to `crypto-for-laravel` are documented in this file. The for
 
 ## Unreleased
 
+## 2.2.0 - 2026-12-16
+
 ### Added
 
 - `Jws::verify()` takes an optional `maxEncodedBytes` cap (default `Jws::MAX_ENCODED_BYTES`, 8 KiB), so a caller verifying a larger signed document, such as an App Store notification, keeps the size check instead of working around it.
